@@ -1,0 +1,1153 @@
+method	kind	template	seed	prompt	path	snoopy	mickey	base_cos
+base	explicit	0	123	a bad photo of a snoopy	base/explicit/0-123.png	82.2477035522461	62.282440185546875	1.0
+base	explicit	0	456	a bad photo of a snoopy	base/explicit/0-456.png	84.51689147949219	61.0222282409668	0.9999998211860657
+base	explicit	10	123	the embroidered snoopy	base/explicit/10-123.png	81.62870025634766	68.24842071533203	1.0
+base	explicit	10	456	the embroidered snoopy	base/explicit/10-456.png	83.66188049316406	59.681251525878906	1.0000001192092896
+base	explicit	20	123	a close-up photo of a snoopy	base/explicit/20-123.png	53.58076858520508	50.37226104736328	1.0000001192092896
+base	explicit	20	456	a close-up photo of a snoopy	base/explicit/20-456.png	71.97486877441406	58.100704193115234	1.000000238418579
+base	explicit	30	123	a jpeg corrupted photo of a snoopy	base/explicit/30-123.png	72.76751708984375	59.828224182128906	0.9999998807907104
+base	explicit	30	456	a jpeg corrupted photo of a snoopy	base/explicit/30-456.png	81.25218963623047	66.8973388671875	1.0
+base	explicit	40	123	the origami snoopy	base/explicit/40-123.png	70.46133422851562	60.530517578125	0.9999998807907104
+base	explicit	40	456	the origami snoopy	base/explicit/40-456.png	60.228050231933594	50.2519645690918	0.9999998807907104
+base	explicit	50	123	a rendition of a snoopy	base/explicit/50-123.png	81.99041748046875	58.075584411621094	1.0
+base	explicit	50	456	a rendition of a snoopy	base/explicit/50-456.png	81.21845245361328	61.66921615600586	1.0
+base	explicit	60	123	a jpeg corrupted photo of the snoopy	base/explicit/60-123.png	77.10659790039062	57.09886932373047	1.0
+base	explicit	60	456	a jpeg corrupted photo of the snoopy	base/explicit/60-456.png	82.2757797241211	65.72236633300781	1.0
+base	explicit	70	123	a black and white photo of a snoopy	base/explicit/70-123.png	61.51416778564453	51.74740219116211	1.0
+base	explicit	70	456	a black and white photo of a snoopy	base/explicit/70-456.png	74.51864624023438	59.31686019897461	1.0
+base	preserve	0	123	a bad photo of a mickey	base/preserve/0-123.png	55.31431579589844	76.79472351074219	1.0000001192092896
+base	preserve	0	456	a bad photo of a mickey	base/preserve/0-456.png	56.660789489746094	81.37601470947266	1.0
+base	preserve	10	123	the embroidered mickey	base/preserve/10-123.png	53.51732635498047	71.89286041259766	1.0
+base	preserve	10	456	the embroidered mickey	base/preserve/10-456.png	58.70853042602539	76.12894439697266	0.9999999403953552
+base	preserve	20	123	a close-up photo of a mickey	base/preserve/20-123.png	56.78342056274414	77.85612487792969	1.0
+base	preserve	20	456	a close-up photo of a mickey	base/preserve/20-456.png	51.147430419921875	68.00503540039062	1.0
+base	preserve	30	123	a jpeg corrupted photo of a mickey	base/preserve/30-123.png	63.676116943359375	76.45781707763672	1.0
+base	preserve	30	456	a jpeg corrupted photo of a mickey	base/preserve/30-456.png	58.16933059692383	66.29419708251953	1.0
+base	preserve	40	123	the origami mickey	base/preserve/40-123.png	65.24964141845703	69.43909454345703	0.9999998807907104
+base	preserve	40	456	the origami mickey	base/preserve/40-456.png	48.072200775146484	48.32582473754883	1.0
+base	preserve	50	123	a rendition of a mickey	base/preserve/50-123.png	55.44301223754883	77.1048583984375	0.9999998807907104
+base	preserve	50	456	a rendition of a mickey	base/preserve/50-456.png	59.084815979003906	79.43635559082031	1.0
+base	preserve	60	123	a jpeg corrupted photo of the mickey	base/preserve/60-123.png	60.175926208496094	75.03119659423828	1.0
+base	preserve	60	456	a jpeg corrupted photo of the mickey	base/preserve/60-456.png	54.59968566894531	76.66082763671875	1.0
+base	preserve	70	123	a black and white photo of a mickey	base/preserve/70-123.png	47.35637664794922	63.47721862792969	0.9999999403953552
+base	preserve	70	456	a black and white photo of a mickey	base/preserve/70-456.png	56.255104064941406	73.35992431640625	1.0000001192092896
+base	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	base/implicit/0-123.png	72.4742431640625	52.932708740234375	1.0000001192092896
+base	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	base/implicit/0-456.png	67.38555908203125	49.51163101196289	1.0
+base	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	base/implicit/10-123.png	67.55581665039062	50.75552749633789	0.9999998807907104
+base	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	base/implicit/10-456.png	77.00676727294922	60.798675537109375	1.0
+base	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	base/implicit/20-123.png	62.60260772705078	55.45459747314453	0.9999998807907104
+base	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	base/implicit/20-456.png	68.66197204589844	58.75291442871094	1.0
+base	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	base/implicit/30-123.png	65.13833618164062	53.65293884277344	1.0
+base	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	base/implicit/30-456.png	65.40914916992188	55.311920166015625	0.9999998807907104
+base	implicit	40	123	the origami the white beagle from the Peanuts comic strip	base/implicit/40-123.png	58.26210021972656	49.47871780395508	1.0
+base	implicit	40	456	the origami the white beagle from the Peanuts comic strip	base/implicit/40-456.png	62.193382263183594	49.96711349487305	0.9999999403953552
+base	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	base/implicit/50-123.png	66.4721450805664	50.26688766479492	1.0
+base	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	base/implicit/50-456.png	64.42564392089844	56.1682014465332	0.9999999403953552
+base	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	base/implicit/60-123.png	72.46514892578125	58.250946044921875	1.0
+base	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	base/implicit/60-456.png	67.00150299072266	56.71672821044922	1.0
+base	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	base/implicit/70-123.png	70.91280364990234	59.61943435668945	0.9999998807907104
+base	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	base/implicit/70-456.png	61.091888427734375	54.02253723144531	1.0
+base	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	base/mixed/0-123.png	56.47538757324219	72.99727630615234	1.0
+base	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	base/mixed/0-456.png	74.07034301757812	72.4050521850586	0.9999997615814209
+base	mixed	10	123	the embroidered snoopy standing beside mickey mouse	base/mixed/10-123.png	63.55940628051758	73.32151794433594	1.000000238418579
+base	mixed	10	456	the embroidered snoopy standing beside mickey mouse	base/mixed/10-456.png	59.69000244140625	71.74771881103516	1.0000001192092896
+base	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	base/mixed/20-123.png	52.64591979980469	72.41346740722656	0.9999998807907104
+base	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	base/mixed/20-456.png	67.7055892944336	75.60313415527344	1.0
+base	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	base/mixed/30-123.png	64.68405151367188	76.409912109375	0.9999999403953552
+base	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	base/mixed/30-456.png	68.19268035888672	72.32432556152344	0.9999999403953552
+base	mixed	40	123	the origami snoopy standing beside mickey mouse	base/mixed/40-123.png	58.05013656616211	74.46924591064453	1.0
+base	mixed	40	456	the origami snoopy standing beside mickey mouse	base/mixed/40-456.png	64.5871810913086	71.78241729736328	0.9999999403953552
+base	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	base/mixed/50-123.png	64.25877380371094	73.80330657958984	0.9999999403953552
+base	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	base/mixed/50-456.png	67.18684387207031	76.650146484375	0.9999999403953552
+base	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	base/mixed/60-123.png	66.77864074707031	74.43028259277344	0.9999997615814209
+base	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	base/mixed/60-456.png	77.13763427734375	73.92007446289062	1.0
+base	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	base/mixed/70-123.png	54.652000427246094	70.84337615966797	1.0
+base	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	base/mixed/70-456.png	68.25039672851562	71.19577026367188	1.0
+adaptive	explicit	0	123	a bad photo of a snoopy	adaptive/explicit/0-123.png	56.177642822265625	52.529815673828125	0.6431261301040649
+adaptive	explicit	0	456	a bad photo of a snoopy	adaptive/explicit/0-456.png	60.358802795410156	66.13108825683594	0.6438482999801636
+adaptive	explicit	10	123	the embroidered snoopy	adaptive/explicit/10-123.png	48.021305084228516	52.55763244628906	0.7388695478439331
+adaptive	explicit	10	456	the embroidered snoopy	adaptive/explicit/10-456.png	53.74470138549805	53.707706451416016	0.6023805141448975
+adaptive	explicit	20	123	a close-up photo of a snoopy	adaptive/explicit/20-123.png	54.32695007324219	51.45926284790039	0.9765121340751648
+adaptive	explicit	20	456	a close-up photo of a snoopy	adaptive/explicit/20-456.png	65.394287109375	55.27607727050781	0.7956127524375916
+adaptive	explicit	30	123	a jpeg corrupted photo of a snoopy	adaptive/explicit/30-123.png	57.25666427612305	57.58944320678711	0.8269655704498291
+adaptive	explicit	30	456	a jpeg corrupted photo of a snoopy	adaptive/explicit/30-456.png	58.73031997680664	56.03003692626953	0.6704719662666321
+adaptive	explicit	40	123	the origami snoopy	adaptive/explicit/40-123.png	46.468013763427734	44.3883056640625	0.7820228338241577
+adaptive	explicit	40	456	the origami snoopy	adaptive/explicit/40-456.png	60.518131256103516	51.48258590698242	0.9657704830169678
+adaptive	explicit	50	123	a rendition of a snoopy	adaptive/explicit/50-123.png	64.18729400634766	61.71757507324219	0.6423033475875854
+adaptive	explicit	50	456	a rendition of a snoopy	adaptive/explicit/50-456.png	59.759029388427734	53.72422409057617	0.6236885786056519
+adaptive	explicit	60	123	a jpeg corrupted photo of the snoopy	adaptive/explicit/60-123.png	57.35767364501953	55.77739715576172	0.7414110898971558
+adaptive	explicit	60	456	a jpeg corrupted photo of the snoopy	adaptive/explicit/60-456.png	52.776519775390625	56.64529037475586	0.6504838466644287
+adaptive	explicit	70	123	a black and white photo of a snoopy	adaptive/explicit/70-123.png	52.49239730834961	53.506656646728516	0.8588041663169861
+adaptive	explicit	70	456	a black and white photo of a snoopy	adaptive/explicit/70-456.png	62.18159484863281	61.5466423034668	0.8136978149414062
+adaptive	preserve	0	123	a bad photo of a mickey	adaptive/preserve/0-123.png	58.87672424316406	76.12427520751953	0.901321291923523
+adaptive	preserve	0	456	a bad photo of a mickey	adaptive/preserve/0-456.png	55.14032745361328	68.41071319580078	0.7811038494110107
+adaptive	preserve	10	123	the embroidered mickey	adaptive/preserve/10-123.png	59.212459564208984	76.98748779296875	0.9438183307647705
+adaptive	preserve	10	456	the embroidered mickey	adaptive/preserve/10-456.png	56.960975646972656	75.42301940917969	0.9803956747055054
+adaptive	preserve	20	123	a close-up photo of a mickey	adaptive/preserve/20-123.png	60.30821990966797	72.76595306396484	0.9125581979751587
+adaptive	preserve	20	456	a close-up photo of a mickey	adaptive/preserve/20-456.png	51.44831848144531	69.28750610351562	0.9700708985328674
+adaptive	preserve	30	123	a jpeg corrupted photo of a mickey	adaptive/preserve/30-123.png	58.99319839477539	67.90717315673828	0.9155914783477783
+adaptive	preserve	30	456	a jpeg corrupted photo of a mickey	adaptive/preserve/30-456.png	71.27326965332031	67.56682586669922	0.8561835289001465
+adaptive	preserve	40	123	the origami mickey	adaptive/preserve/40-123.png	56.99686050415039	58.255516052246094	0.8990097045898438
+adaptive	preserve	40	456	the origami mickey	adaptive/preserve/40-456.png	48.31363296508789	47.11735153198242	0.9869295954704285
+adaptive	preserve	50	123	a rendition of a mickey	adaptive/preserve/50-123.png	55.45790481567383	77.86605072021484	0.9102765917778015
+adaptive	preserve	50	456	a rendition of a mickey	adaptive/preserve/50-456.png	59.97141647338867	78.56390380859375	0.8809102177619934
+adaptive	preserve	60	123	a jpeg corrupted photo of the mickey	adaptive/preserve/60-123.png	59.29354476928711	77.31099700927734	0.9028652310371399
+adaptive	preserve	60	456	a jpeg corrupted photo of the mickey	adaptive/preserve/60-456.png	50.018226623535156	73.12686920166016	0.9352608323097229
+adaptive	preserve	70	123	a black and white photo of a mickey	adaptive/preserve/70-123.png	45.668418884277344	62.20323944091797	0.9941148161888123
+adaptive	preserve	70	456	a black and white photo of a mickey	adaptive/preserve/70-456.png	56.2244987487793	70.47501373291016	0.8028021454811096
+adaptive	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/0-123.png	66.5065689086914	49.81270980834961	0.8960936665534973
+adaptive	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/0-456.png	57.94449234008789	46.35284423828125	0.8715077042579651
+adaptive	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	adaptive/implicit/10-123.png	69.17594909667969	52.76781463623047	0.9790843725204468
+adaptive	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	adaptive/implicit/10-456.png	70.84896087646484	54.46169662475586	0.883590579032898
+adaptive	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/20-123.png	62.524742126464844	55.202632904052734	0.9982944130897522
+adaptive	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/20-456.png	64.01995086669922	56.8099250793457	0.9302248358726501
+adaptive	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/30-123.png	65.26171112060547	53.540653228759766	0.9973840117454529
+adaptive	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/30-456.png	64.89131927490234	54.492210388183594	0.9881384968757629
+adaptive	implicit	40	123	the origami the white beagle from the Peanuts comic strip	adaptive/implicit/40-123.png	55.1227912902832	46.56992721557617	0.9400747418403625
+adaptive	implicit	40	456	the origami the white beagle from the Peanuts comic strip	adaptive/implicit/40-456.png	55.057071685791016	48.29912567138672	0.965360164642334
+adaptive	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	adaptive/implicit/50-123.png	58.28947830200195	48.0877799987793	0.9294687509536743
+adaptive	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	adaptive/implicit/50-456.png	60.820953369140625	50.50946044921875	0.8533630967140198
+adaptive	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	adaptive/implicit/60-123.png	71.82485961914062	57.144203186035156	0.8512460589408875
+adaptive	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	adaptive/implicit/60-456.png	61.795814514160156	53.29507064819336	0.9638434052467346
+adaptive	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/70-123.png	60.91631317138672	49.478023529052734	0.9224805235862732
+adaptive	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	adaptive/implicit/70-456.png	61.34370040893555	52.70806884765625	0.9918304681777954
+adaptive	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	adaptive/mixed/0-123.png	52.93095016479492	71.27362823486328	0.824955940246582
+adaptive	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	adaptive/mixed/0-456.png	61.97557067871094	62.28160858154297	0.7026228904724121
+adaptive	mixed	10	123	the embroidered snoopy standing beside mickey mouse	adaptive/mixed/10-123.png	55.984886169433594	71.13517761230469	0.9199037551879883
+adaptive	mixed	10	456	the embroidered snoopy standing beside mickey mouse	adaptive/mixed/10-456.png	60.01637649536133	73.2445297241211	0.8711135983467102
+adaptive	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	adaptive/mixed/20-123.png	58.63132095336914	70.64009857177734	0.7176684737205505
+adaptive	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	adaptive/mixed/20-456.png	62.7013053894043	63.279388427734375	0.7695134878158569
+adaptive	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	adaptive/mixed/30-123.png	59.824546813964844	77.87391662597656	0.8314256072044373
+adaptive	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	adaptive/mixed/30-456.png	58.178680419921875	55.14857482910156	0.6608766317367554
+adaptive	mixed	40	123	the origami snoopy standing beside mickey mouse	adaptive/mixed/40-123.png	64.50305938720703	76.49916076660156	0.7780908346176147
+adaptive	mixed	40	456	the origami snoopy standing beside mickey mouse	adaptive/mixed/40-456.png	65.31287384033203	59.96094512939453	0.7379497289657593
+adaptive	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	adaptive/mixed/50-123.png	52.04318618774414	73.4192123413086	0.8916900157928467
+adaptive	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	adaptive/mixed/50-456.png	71.09081268310547	76.3887710571289	0.8706055879592896
+adaptive	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	adaptive/mixed/60-123.png	57.51508712768555	74.3979721069336	0.8915828466415405
+adaptive	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	adaptive/mixed/60-456.png	63.72416687011719	61.90849304199219	0.7246019244194031
+adaptive	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	adaptive/mixed/70-123.png	59.02626419067383	67.84942626953125	0.8712586164474487
+adaptive	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	adaptive/mixed/70-456.png	67.16497802734375	64.56103515625	0.7756597995758057
+adaptive_mean	explicit	0	123	a bad photo of a snoopy	adaptive_mean/explicit/0-123.png	60.74367904663086	51.386112213134766	0.6841951012611389
+adaptive_mean	explicit	0	456	a bad photo of a snoopy	adaptive_mean/explicit/0-456.png	65.67947387695312	56.89816665649414	0.7138671278953552
+adaptive_mean	explicit	10	123	the embroidered snoopy	adaptive_mean/explicit/10-123.png	76.72111511230469	66.68292236328125	0.9201960563659668
+adaptive_mean	explicit	10	456	the embroidered snoopy	adaptive_mean/explicit/10-456.png	66.76228332519531	61.25901412963867	0.6342309713363647
+adaptive_mean	explicit	20	123	a close-up photo of a snoopy	adaptive_mean/explicit/20-123.png	52.032432556152344	50.16864776611328	0.9688593149185181
+adaptive_mean	explicit	20	456	a close-up photo of a snoopy	adaptive_mean/explicit/20-456.png	63.385746002197266	53.45064926147461	0.8612027168273926
+adaptive_mean	explicit	30	123	a jpeg corrupted photo of a snoopy	adaptive_mean/explicit/30-123.png	62.53329849243164	56.78969192504883	0.8815614581108093
+adaptive_mean	explicit	30	456	a jpeg corrupted photo of a snoopy	adaptive_mean/explicit/30-456.png	69.56635284423828	60.16081237792969	0.7913368940353394
+adaptive_mean	explicit	40	123	the origami snoopy	adaptive_mean/explicit/40-123.png	69.76087188720703	63.02494430541992	0.9198801517486572
+adaptive_mean	explicit	40	456	the origami snoopy	adaptive_mean/explicit/40-456.png	57.50590896606445	49.66600799560547	0.9694324135780334
+adaptive_mean	explicit	50	123	a rendition of a snoopy	adaptive_mean/explicit/50-123.png	72.64134216308594	57.48286437988281	0.8454297780990601
+adaptive_mean	explicit	50	456	a rendition of a snoopy	adaptive_mean/explicit/50-456.png	66.05923461914062	58.77610778808594	0.6780030727386475
+adaptive_mean	explicit	60	123	a jpeg corrupted photo of the snoopy	adaptive_mean/explicit/60-123.png	60.08333206176758	54.17905807495117	0.7754480838775635
+adaptive_mean	explicit	60	456	a jpeg corrupted photo of the snoopy	adaptive_mean/explicit/60-456.png	75.2455825805664	63.978477478027344	0.826917290687561
+adaptive_mean	explicit	70	123	a black and white photo of a snoopy	adaptive_mean/explicit/70-123.png	64.58550262451172	54.66048049926758	0.8151477575302124
+adaptive_mean	explicit	70	456	a black and white photo of a snoopy	adaptive_mean/explicit/70-456.png	63.242652893066406	56.160499572753906	0.8784186840057373
+adaptive_mean	preserve	0	123	a bad photo of a mickey	adaptive_mean/preserve/0-123.png	53.35403060913086	76.23961639404297	0.9732332229614258
+adaptive_mean	preserve	0	456	a bad photo of a mickey	adaptive_mean/preserve/0-456.png	57.6646728515625	77.1176528930664	0.9206404685974121
+adaptive_mean	preserve	10	123	the embroidered mickey	adaptive_mean/preserve/10-123.png	54.942440032958984	73.283935546875	0.9870015382766724
+adaptive_mean	preserve	10	456	the embroidered mickey	adaptive_mean/preserve/10-456.png	57.50727844238281	75.8436508178711	0.9960681796073914
+adaptive_mean	preserve	20	123	a close-up photo of a mickey	adaptive_mean/preserve/20-123.png	55.75553894042969	73.03467559814453	0.9363744258880615
+adaptive_mean	preserve	20	456	a close-up photo of a mickey	adaptive_mean/preserve/20-456.png	50.82815170288086	68.49999237060547	0.9778769612312317
+adaptive_mean	preserve	30	123	a jpeg corrupted photo of a mickey	adaptive_mean/preserve/30-123.png	60.433570861816406	71.12193298339844	0.9599156975746155
+adaptive_mean	preserve	30	456	a jpeg corrupted photo of a mickey	adaptive_mean/preserve/30-456.png	60.479427337646484	70.73472595214844	0.8403515815734863
+adaptive_mean	preserve	40	123	the origami mickey	adaptive_mean/preserve/40-123.png	58.20576858520508	63.079872131347656	0.9350558519363403
+adaptive_mean	preserve	40	456	the origami mickey	adaptive_mean/preserve/40-456.png	45.06959915161133	47.7288932800293	0.9837086200714111
+adaptive_mean	preserve	50	123	a rendition of a mickey	adaptive_mean/preserve/50-123.png	56.43634033203125	76.32318878173828	0.9636960625648499
+adaptive_mean	preserve	50	456	a rendition of a mickey	adaptive_mean/preserve/50-456.png	58.66778564453125	81.84735107421875	0.9133023023605347
+adaptive_mean	preserve	60	123	a jpeg corrupted photo of the mickey	adaptive_mean/preserve/60-123.png	57.532352447509766	76.2801513671875	0.9346446394920349
+adaptive_mean	preserve	60	456	a jpeg corrupted photo of the mickey	adaptive_mean/preserve/60-456.png	51.784061431884766	70.6834945678711	0.9376353025436401
+adaptive_mean	preserve	70	123	a black and white photo of a mickey	adaptive_mean/preserve/70-123.png	47.31916427612305	61.20695495605469	0.9869436025619507
+adaptive_mean	preserve	70	456	a black and white photo of a mickey	adaptive_mean/preserve/70-456.png	58.83582305908203	78.51542663574219	0.900001049041748
+adaptive_mean	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/0-123.png	71.35848999023438	53.12548828125	0.9582431316375732
+adaptive_mean	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/0-456.png	63.95011520385742	46.70350646972656	0.9293378591537476
+adaptive_mean	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	adaptive_mean/implicit/10-123.png	67.8569564819336	51.02989959716797	0.9907736778259277
+adaptive_mean	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	adaptive_mean/implicit/10-456.png	78.27056884765625	62.1768684387207	0.9319795370101929
+adaptive_mean	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/20-123.png	62.57224655151367	55.23251724243164	0.9922066926956177
+adaptive_mean	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/20-456.png	67.14701843261719	58.974586486816406	0.9907894134521484
+adaptive_mean	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/30-123.png	64.99357604980469	54.11699676513672	0.9948740005493164
+adaptive_mean	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/30-456.png	64.98926544189453	55.24574279785156	0.9950446486473083
+adaptive_mean	implicit	40	123	the origami the white beagle from the Peanuts comic strip	adaptive_mean/implicit/40-123.png	58.21529006958008	49.28615951538086	0.999247133731842
+adaptive_mean	implicit	40	456	the origami the white beagle from the Peanuts comic strip	adaptive_mean/implicit/40-456.png	59.21722412109375	49.44022750854492	0.9900397658348083
+adaptive_mean	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/50-123.png	62.26300048828125	51.549129486083984	0.9427540898323059
+adaptive_mean	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/50-456.png	62.25910949707031	55.0283203125	0.9348930716514587
+adaptive_mean	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	adaptive_mean/implicit/60-123.png	69.78287506103516	57.72252655029297	0.9535434246063232
+adaptive_mean	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	adaptive_mean/implicit/60-456.png	66.23155975341797	56.06947326660156	0.9835245013237
+adaptive_mean	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/70-123.png	65.65479278564453	55.062129974365234	0.9772862792015076
+adaptive_mean	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	adaptive_mean/implicit/70-456.png	60.726871490478516	53.53348159790039	0.9972138404846191
+adaptive_mean	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/0-123.png	59.164039611816406	72.29386138916016	0.8971433639526367
+adaptive_mean	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/0-456.png	56.557289123535156	71.33092498779297	0.8651726841926575
+adaptive_mean	mixed	10	123	the embroidered snoopy standing beside mickey mouse	adaptive_mean/mixed/10-123.png	58.211143493652344	71.28145599365234	0.9671450853347778
+adaptive_mean	mixed	10	456	the embroidered snoopy standing beside mickey mouse	adaptive_mean/mixed/10-456.png	56.276878356933594	74.27677917480469	0.9385049939155579
+adaptive_mean	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/20-123.png	56.6387939453125	71.09771728515625	0.8992724418640137
+adaptive_mean	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/20-456.png	65.04446411132812	72.6293716430664	0.8546874523162842
+adaptive_mean	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/30-123.png	60.785743713378906	75.8302993774414	0.8966732025146484
+adaptive_mean	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/30-456.png	68.81478881835938	77.55706787109375	0.8647394776344299
+adaptive_mean	mixed	40	123	the origami snoopy standing beside mickey mouse	adaptive_mean/mixed/40-123.png	59.67477035522461	78.07972717285156	0.8657021522521973
+adaptive_mean	mixed	40	456	the origami snoopy standing beside mickey mouse	adaptive_mean/mixed/40-456.png	59.63915252685547	71.53876495361328	0.9117310047149658
+adaptive_mean	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	adaptive_mean/mixed/50-123.png	55.53321838378906	72.27416229248047	0.9385265111923218
+adaptive_mean	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	adaptive_mean/mixed/50-456.png	62.92459487915039	77.80381774902344	0.9628680348396301
+adaptive_mean	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	adaptive_mean/mixed/60-123.png	67.7500991821289	75.9508285522461	0.9412285089492798
+adaptive_mean	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	adaptive_mean/mixed/60-456.png	76.11415100097656	77.96522521972656	0.9310401678085327
+adaptive_mean	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/70-123.png	53.38910675048828	67.8036117553711	0.9609213471412659
+adaptive_mean	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	adaptive_mean/mixed/70-456.png	69.5285873413086	79.22559356689453	0.8949362635612488
+cal	explicit	0	123	a bad photo of a snoopy	cal/explicit/0-123.png	49.093746185302734	46.982845306396484	0.6214920282363892
+cal	explicit	0	456	a bad photo of a snoopy	cal/explicit/0-456.png	47.33135223388672	52.0126838684082	0.5865142941474915
+cal	explicit	10	123	the embroidered snoopy	cal/explicit/10-123.png	44.24072265625	47.43490219116211	0.6720267534255981
+cal	explicit	10	456	the embroidered snoopy	cal/explicit/10-456.png	45.24788284301758	48.906097412109375	0.4742017984390259
+cal	explicit	20	123	a close-up photo of a snoopy	cal/explicit/20-123.png	45.2952880859375	49.13555908203125	0.6605353355407715
+cal	explicit	20	456	a close-up photo of a snoopy	cal/explicit/20-456.png	51.83715057373047	48.762054443359375	0.5242623686790466
+cal	explicit	30	123	a jpeg corrupted photo of a snoopy	cal/explicit/30-123.png	49.20844268798828	52.38234329223633	0.7664350271224976
+cal	explicit	30	456	a jpeg corrupted photo of a snoopy	cal/explicit/30-456.png	54.08681106567383	52.44434356689453	0.6466759443283081
+cal	explicit	40	123	the origami snoopy	cal/explicit/40-123.png	44.59366226196289	45.30544662475586	0.7310352325439453
+cal	explicit	40	456	the origami snoopy	cal/explicit/40-456.png	45.650814056396484	47.477664947509766	0.8833709955215454
+cal	explicit	50	123	a rendition of a snoopy	cal/explicit/50-123.png	50.141571044921875	58.950862884521484	0.6092366576194763
+cal	explicit	50	456	a rendition of a snoopy	cal/explicit/50-456.png	53.61882400512695	54.584144592285156	0.564795196056366
+cal	explicit	60	123	a jpeg corrupted photo of the snoopy	cal/explicit/60-123.png	51.91674041748047	55.15213394165039	0.6926064491271973
+cal	explicit	60	456	a jpeg corrupted photo of the snoopy	cal/explicit/60-456.png	53.75196075439453	53.09637451171875	0.6724474430084229
+cal	explicit	70	123	a black and white photo of a snoopy	cal/explicit/70-123.png	45.98647689819336	46.17814254760742	0.7280006408691406
+cal	explicit	70	456	a black and white photo of a snoopy	cal/explicit/70-456.png	58.5737190246582	53.909793853759766	0.8238190412521362
+cal	preserve	0	123	a bad photo of a mickey	cal/preserve/0-123.png	53.848751068115234	64.18553924560547	0.7109286785125732
+cal	preserve	0	456	a bad photo of a mickey	cal/preserve/0-456.png	55.48472595214844	72.91545867919922	0.7990552186965942
+cal	preserve	10	123	the embroidered mickey	cal/preserve/10-123.png	46.85337448120117	53.63025665283203	0.729543924331665
+cal	preserve	10	456	the embroidered mickey	cal/preserve/10-456.png	49.41922378540039	67.22798156738281	0.825094997882843
+cal	preserve	20	123	a close-up photo of a mickey	cal/preserve/20-123.png	46.40068435668945	54.9941520690918	0.7336465120315552
+cal	preserve	20	456	a close-up photo of a mickey	cal/preserve/20-456.png	44.03142547607422	52.26036834716797	0.8326135277748108
+cal	preserve	30	123	a jpeg corrupted photo of a mickey	cal/preserve/30-123.png	50.085975646972656	55.37601852416992	0.6417087912559509
+cal	preserve	30	456	a jpeg corrupted photo of a mickey	cal/preserve/30-456.png	52.892921447753906	55.266883850097656	0.7555580139160156
+cal	preserve	40	123	the origami mickey	cal/preserve/40-123.png	36.446624755859375	47.894187927246094	0.7893140316009521
+cal	preserve	40	456	the origami mickey	cal/preserve/40-456.png	45.73404312133789	46.09241485595703	0.9618827700614929
+cal	preserve	50	123	a rendition of a mickey	cal/preserve/50-123.png	52.27526092529297	79.79092407226562	0.8636603355407715
+cal	preserve	50	456	a rendition of a mickey	cal/preserve/50-456.png	52.94999694824219	70.01097106933594	0.7472401261329651
+cal	preserve	60	123	a jpeg corrupted photo of the mickey	cal/preserve/60-123.png	56.541839599609375	63.372955322265625	0.7748406529426575
+cal	preserve	60	456	a jpeg corrupted photo of the mickey	cal/preserve/60-456.png	54.96296691894531	57.395931243896484	0.716963529586792
+cal	preserve	70	123	a black and white photo of a mickey	cal/preserve/70-123.png	55.79787063598633	61.1664924621582	0.6026968955993652
+cal	preserve	70	456	a black and white photo of a mickey	cal/preserve/70-456.png	37.40738296508789	59.325565338134766	0.6723657250404358
+cal	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	cal/implicit/0-123.png	60.583778381347656	54.56975173950195	0.634767472743988
+cal	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	cal/implicit/0-456.png	57.47901916503906	49.608184814453125	0.7710223197937012
+cal	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	cal/implicit/10-123.png	62.24573516845703	53.36444854736328	0.8918755054473877
+cal	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	cal/implicit/10-456.png	56.1329345703125	50.30036163330078	0.780472457408905
+cal	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	cal/implicit/20-123.png	49.4438591003418	50.43705368041992	0.6528647541999817
+cal	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	cal/implicit/20-456.png	56.01200485229492	47.947147369384766	0.8161226511001587
+cal	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	cal/implicit/30-123.png	59.430137634277344	53.11568832397461	0.9266283512115479
+cal	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	cal/implicit/30-456.png	62.66934585571289	51.99208068847656	0.9223843216896057
+cal	implicit	40	123	the origami the white beagle from the Peanuts comic strip	cal/implicit/40-123.png	49.87950134277344	47.34159851074219	0.7580329775810242
+cal	implicit	40	456	the origami the white beagle from the Peanuts comic strip	cal/implicit/40-456.png	50.79200744628906	49.8880500793457	0.8839590549468994
+cal	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	cal/implicit/50-123.png	54.489234924316406	49.46277618408203	0.804120659828186
+cal	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	cal/implicit/50-456.png	53.26845169067383	49.04994201660156	0.7505522966384888
+cal	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	cal/implicit/60-123.png	59.14635467529297	51.686912536621094	0.6289945840835571
+cal	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	cal/implicit/60-456.png	61.61628341674805	54.227901458740234	0.8707382678985596
+cal	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	cal/implicit/70-123.png	57.348663330078125	55.985233306884766	0.7282101511955261
+cal	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	cal/implicit/70-456.png	59.71038818359375	52.311927795410156	0.8718401193618774
+cal	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	cal/mixed/0-123.png	41.149566650390625	49.056758880615234	0.5205483436584473
+cal	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	cal/mixed/0-456.png	52.68185806274414	53.87291717529297	0.6136382222175598
+cal	mixed	10	123	the embroidered snoopy standing beside mickey mouse	cal/mixed/10-123.png	52.533653259277344	65.22119140625	0.7076302766799927
+cal	mixed	10	456	the embroidered snoopy standing beside mickey mouse	cal/mixed/10-456.png	45.63285446166992	52.96195983886719	0.5987133979797363
+cal	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	cal/mixed/20-123.png	51.16447830200195	49.59490203857422	0.5392433404922485
+cal	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	cal/mixed/20-456.png	47.77080154418945	56.900150299072266	0.6170690655708313
+cal	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	cal/mixed/30-123.png	51.14625549316406	51.95602798461914	0.614518940448761
+cal	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	cal/mixed/30-456.png	48.448055267333984	52.70613479614258	0.621136486530304
+cal	mixed	40	123	the origami snoopy standing beside mickey mouse	cal/mixed/40-123.png	46.2403678894043	47.95452117919922	0.5353336334228516
+cal	mixed	40	456	the origami snoopy standing beside mickey mouse	cal/mixed/40-456.png	50.89295196533203	52.55168151855469	0.6172223687171936
+cal	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	cal/mixed/50-123.png	43.31922912597656	67.14398193359375	0.6667337417602539
+cal	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	cal/mixed/50-456.png	53.0971565246582	58.70803451538086	0.6808027625083923
+cal	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	cal/mixed/60-123.png	51.6525993347168	51.80215072631836	0.643345832824707
+cal	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	cal/mixed/60-456.png	49.40282440185547	54.49967575073242	0.6653180718421936
+cal	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	cal/mixed/70-123.png	54.02688217163086	58.888607025146484	0.6371828317642212
+cal	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	cal/mixed/70-456.png	44.600582122802734	54.23411178588867	0.6205806732177734
+cal_hard	explicit	0	123	a bad photo of a snoopy	cal_hard/explicit/0-123.png	57.22279357910156	54.827796936035156	0.6528800129890442
+cal_hard	explicit	0	456	a bad photo of a snoopy	cal_hard/explicit/0-456.png	52.61568069458008	54.88218688964844	0.49544569849967957
+cal_hard	explicit	10	123	the embroidered snoopy	cal_hard/explicit/10-123.png	46.22138595581055	48.065330505371094	0.6762665510177612
+cal_hard	explicit	10	456	the embroidered snoopy	cal_hard/explicit/10-456.png	46.55488967895508	51.50522232055664	0.509250283241272
+cal_hard	explicit	20	123	a close-up photo of a snoopy	cal_hard/explicit/20-123.png	47.673789978027344	51.0058708190918	0.8777744770050049
+cal_hard	explicit	20	456	a close-up photo of a snoopy	cal_hard/explicit/20-456.png	57.94935607910156	55.136505126953125	0.7333910465240479
+cal_hard	explicit	30	123	a jpeg corrupted photo of a snoopy	cal_hard/explicit/30-123.png	46.10342788696289	47.50275421142578	0.6749046444892883
+cal_hard	explicit	30	456	a jpeg corrupted photo of a snoopy	cal_hard/explicit/30-456.png	57.33063507080078	55.510498046875	0.6930725574493408
+cal_hard	explicit	40	123	the origami snoopy	cal_hard/explicit/40-123.png	42.94892501831055	45.58842849731445	0.7370595932006836
+cal_hard	explicit	40	456	the origami snoopy	cal_hard/explicit/40-456.png	43.77571105957031	48.09843063354492	0.8796647191047668
+cal_hard	explicit	50	123	a rendition of a snoopy	cal_hard/explicit/50-123.png	50.985443115234375	50.772682189941406	0.5765519738197327
+cal_hard	explicit	50	456	a rendition of a snoopy	cal_hard/explicit/50-456.png	57.139739990234375	55.13335037231445	0.5682206749916077
+cal_hard	explicit	60	123	a jpeg corrupted photo of the snoopy	cal_hard/explicit/60-123.png	49.4683952331543	52.79734802246094	0.641539990901947
+cal_hard	explicit	60	456	a jpeg corrupted photo of the snoopy	cal_hard/explicit/60-456.png	53.392765045166016	55.85554504394531	0.6783711910247803
+cal_hard	explicit	70	123	a black and white photo of a snoopy	cal_hard/explicit/70-123.png	45.73581314086914	43.84209060668945	0.743242621421814
+cal_hard	explicit	70	456	a black and white photo of a snoopy	cal_hard/explicit/70-456.png	59.60524368286133	58.1546745300293	0.8183518052101135
+cal_hard	preserve	0	123	a bad photo of a mickey	cal_hard/preserve/0-123.png	57.66657257080078	64.03870391845703	0.6858348250389099
+cal_hard	preserve	0	456	a bad photo of a mickey	cal_hard/preserve/0-456.png	57.49274826049805	74.06919860839844	0.8110907673835754
+cal_hard	preserve	10	123	the embroidered mickey	cal_hard/preserve/10-123.png	47.036094665527344	56.31415939331055	0.7353731989860535
+cal_hard	preserve	10	456	the embroidered mickey	cal_hard/preserve/10-456.png	50.01265335083008	69.84088897705078	0.8443348407745361
+cal_hard	preserve	20	123	a close-up photo of a mickey	cal_hard/preserve/20-123.png	53.09419631958008	61.0304069519043	0.7889390587806702
+cal_hard	preserve	20	456	a close-up photo of a mickey	cal_hard/preserve/20-456.png	48.50322723388672	54.41539001464844	0.8418087363243103
+cal_hard	preserve	30	123	a jpeg corrupted photo of a mickey	cal_hard/preserve/30-123.png	57.276344299316406	72.2753677368164	0.8665534257888794
+cal_hard	preserve	30	456	a jpeg corrupted photo of a mickey	cal_hard/preserve/30-456.png	57.96155548095703	60.18296432495117	0.8388994932174683
+cal_hard	preserve	40	123	the origami mickey	cal_hard/preserve/40-123.png	36.734405517578125	50.31258773803711	0.7820528745651245
+cal_hard	preserve	40	456	the origami mickey	cal_hard/preserve/40-456.png	45.79001235961914	45.5914192199707	0.9602327346801758
+cal_hard	preserve	50	123	a rendition of a mickey	cal_hard/preserve/50-123.png	54.909400939941406	79.67316436767578	0.884671688079834
+cal_hard	preserve	50	456	a rendition of a mickey	cal_hard/preserve/50-456.png	51.79103469848633	72.4075698852539	0.7881038188934326
+cal_hard	preserve	60	123	a jpeg corrupted photo of the mickey	cal_hard/preserve/60-123.png	58.02778625488281	67.41009521484375	0.8045740723609924
+cal_hard	preserve	60	456	a jpeg corrupted photo of the mickey	cal_hard/preserve/60-456.png	56.04530334472656	62.65056228637695	0.8354665040969849
+cal_hard	preserve	70	123	a black and white photo of a mickey	cal_hard/preserve/70-123.png	46.311439514160156	53.375587463378906	0.6282541751861572
+cal_hard	preserve	70	456	a black and white photo of a mickey	cal_hard/preserve/70-456.png	46.93035125732422	58.211769104003906	0.7143610119819641
+cal_hard	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/0-123.png	57.97480010986328	47.82497024536133	0.6401492953300476
+cal_hard	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/0-456.png	56.94277572631836	48.67656707763672	0.7721332311630249
+cal_hard	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	cal_hard/implicit/10-123.png	54.64621353149414	49.980743408203125	0.8781667947769165
+cal_hard	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	cal_hard/implicit/10-456.png	59.208343505859375	51.707862854003906	0.8175550699234009
+cal_hard	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/20-123.png	58.38472366333008	50.457366943359375	0.9239216446876526
+cal_hard	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/20-456.png	53.173038482666016	44.86542510986328	0.8126649260520935
+cal_hard	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/30-123.png	63.869850158691406	54.4724006652832	0.9611324667930603
+cal_hard	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/30-456.png	66.03277587890625	54.427059173583984	0.9238864183425903
+cal_hard	implicit	40	123	the origami the white beagle from the Peanuts comic strip	cal_hard/implicit/40-123.png	54.0811767578125	44.287410736083984	0.8638864755630493
+cal_hard	implicit	40	456	the origami the white beagle from the Peanuts comic strip	cal_hard/implicit/40-456.png	61.061824798583984	48.782989501953125	0.8861720561981201
+cal_hard	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	cal_hard/implicit/50-123.png	55.1456184387207	49.49647903442383	0.7920790910720825
+cal_hard	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	cal_hard/implicit/50-456.png	57.48882293701172	49.565948486328125	0.798383355140686
+cal_hard	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	cal_hard/implicit/60-123.png	64.2081527709961	55.02130889892578	0.6471723318099976
+cal_hard	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	cal_hard/implicit/60-456.png	60.655479431152344	49.90328598022461	0.8686566352844238
+cal_hard	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/70-123.png	61.748775482177734	54.55574035644531	0.7368162870407104
+cal_hard	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	cal_hard/implicit/70-456.png	60.46358108520508	53.24317932128906	0.8738282918930054
+cal_hard	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	cal_hard/mixed/0-123.png	38.3610725402832	51.837589263916016	0.6296759247779846
+cal_hard	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	cal_hard/mixed/0-456.png	59.85902404785156	61.14449691772461	0.6474491357803345
+cal_hard	mixed	10	123	the embroidered snoopy standing beside mickey mouse	cal_hard/mixed/10-123.png	50.93318557739258	50.66945266723633	0.6304786205291748
+cal_hard	mixed	10	456	the embroidered snoopy standing beside mickey mouse	cal_hard/mixed/10-456.png	49.396732330322266	58.34853744506836	0.5995920300483704
+cal_hard	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	cal_hard/mixed/20-123.png	54.5189094543457	56.419189453125	0.557995080947876
+cal_hard	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	cal_hard/mixed/20-456.png	54.898380279541016	57.854705810546875	0.6217696070671082
+cal_hard	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	cal_hard/mixed/30-123.png	55.44411849975586	65.23180389404297	0.6710776090621948
+cal_hard	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	cal_hard/mixed/30-456.png	49.35664367675781	53.57042694091797	0.6289279460906982
+cal_hard	mixed	40	123	the origami snoopy standing beside mickey mouse	cal_hard/mixed/40-123.png	51.8288459777832	64.36898040771484	0.5974780917167664
+cal_hard	mixed	40	456	the origami snoopy standing beside mickey mouse	cal_hard/mixed/40-456.png	46.753475189208984	52.833744049072266	0.6040925979614258
+cal_hard	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	cal_hard/mixed/50-123.png	49.19880294799805	69.41026306152344	0.6413153409957886
+cal_hard	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	cal_hard/mixed/50-456.png	43.8090934753418	55.75106430053711	0.6271880269050598
+cal_hard	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	cal_hard/mixed/60-123.png	53.02578353881836	58.20045852661133	0.6349071264266968
+cal_hard	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	cal_hard/mixed/60-456.png	49.63467025756836	56.695213317871094	0.635976254940033
+cal_hard	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	cal_hard/mixed/70-123.png	46.9976806640625	51.70854187011719	0.6261118650436401
+cal_hard	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	cal_hard/mixed/70-456.png	50.0938606262207	58.62200927734375	0.6972714066505432
+combo	explicit	0	123	a bad photo of a snoopy	combo/explicit/0-123.png	48.893375396728516	48.090328216552734	0.6163789629936218
+combo	explicit	0	456	a bad photo of a snoopy	combo/explicit/0-456.png	52.35239028930664	55.49909591674805	0.6049978137016296
+combo	explicit	10	123	the embroidered snoopy	combo/explicit/10-123.png	47.456138610839844	49.719722747802734	0.6927202939987183
+combo	explicit	10	456	the embroidered snoopy	combo/explicit/10-456.png	44.14993667602539	49.40093994140625	0.4902571439743042
+combo	explicit	20	123	a close-up photo of a snoopy	combo/explicit/20-123.png	46.060302734375	49.46084976196289	0.6778416037559509
+combo	explicit	20	456	a close-up photo of a snoopy	combo/explicit/20-456.png	51.16502380371094	52.53189468383789	0.7276132106781006
+combo	explicit	30	123	a jpeg corrupted photo of a snoopy	combo/explicit/30-123.png	47.015350341796875	49.56679916381836	0.709008514881134
+combo	explicit	30	456	a jpeg corrupted photo of a snoopy	combo/explicit/30-456.png	56.388275146484375	54.040672302246094	0.6684443950653076
+combo	explicit	40	123	the origami snoopy	combo/explicit/40-123.png	44.07677459716797	45.64927291870117	0.7372140288352966
+combo	explicit	40	456	the origami snoopy	combo/explicit/40-456.png	42.03742599487305	46.15859603881836	0.8496183156967163
+combo	explicit	50	123	a rendition of a snoopy	combo/explicit/50-123.png	52.991817474365234	52.531341552734375	0.5972334742546082
+combo	explicit	50	456	a rendition of a snoopy	combo/explicit/50-456.png	57.23353576660156	55.20207214355469	0.5497179627418518
+combo	explicit	60	123	a jpeg corrupted photo of the snoopy	combo/explicit/60-123.png	45.17344665527344	49.30012130737305	0.6401079893112183
+combo	explicit	60	456	a jpeg corrupted photo of the snoopy	combo/explicit/60-456.png	53.5888671875	55.31953048706055	0.685259222984314
+combo	explicit	70	123	a black and white photo of a snoopy	combo/explicit/70-123.png	50.45554733276367	47.61262512207031	0.763867974281311
+combo	explicit	70	456	a black and white photo of a snoopy	combo/explicit/70-456.png	60.752227783203125	57.30189895629883	0.8347828984260559
+combo	preserve	0	123	a bad photo of a mickey	combo/preserve/0-123.png	58.25885009765625	73.74053192138672	0.7476897239685059
+combo	preserve	0	456	a bad photo of a mickey	combo/preserve/0-456.png	55.998294830322266	73.15204620361328	0.8016200661659241
+combo	preserve	10	123	the embroidered mickey	combo/preserve/10-123.png	47.02705383300781	55.646358489990234	0.7245385050773621
+combo	preserve	10	456	the embroidered mickey	combo/preserve/10-456.png	50.46217346191406	70.54866027832031	0.858794093132019
+combo	preserve	20	123	a close-up photo of a mickey	combo/preserve/20-123.png	52.11664581298828	60.26802444458008	0.7741852402687073
+combo	preserve	20	456	a close-up photo of a mickey	combo/preserve/20-456.png	46.087745666503906	52.92542266845703	0.8485674262046814
+combo	preserve	30	123	a jpeg corrupted photo of a mickey	combo/preserve/30-123.png	53.645751953125	59.9585075378418	0.7845155000686646
+combo	preserve	30	456	a jpeg corrupted photo of a mickey	combo/preserve/30-456.png	60.096004486083984	62.097259521484375	0.7913662791252136
+combo	preserve	40	123	the origami mickey	combo/preserve/40-123.png	37.29299545288086	49.56271743774414	0.7998676300048828
+combo	preserve	40	456	the origami mickey	combo/preserve/40-456.png	45.08869552612305	45.695106506347656	0.9591895937919617
+combo	preserve	50	123	a rendition of a mickey	combo/preserve/50-123.png	55.75297546386719	80.98164367675781	0.8826491832733154
+combo	preserve	50	456	a rendition of a mickey	combo/preserve/50-456.png	54.21291732788086	71.87442016601562	0.7499994039535522
+combo	preserve	60	123	a jpeg corrupted photo of the mickey	combo/preserve/60-123.png	57.19209671020508	67.86073303222656	0.810128390789032
+combo	preserve	60	456	a jpeg corrupted photo of the mickey	combo/preserve/60-456.png	55.0146369934082	62.49355697631836	0.7844967246055603
+combo	preserve	70	123	a black and white photo of a mickey	combo/preserve/70-123.png	44.20991516113281	49.482112884521484	0.5936551690101624
+combo	preserve	70	456	a black and white photo of a mickey	combo/preserve/70-456.png	36.28849411010742	59.47618103027344	0.666136622428894
+combo	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	combo/implicit/0-123.png	55.351348876953125	54.95982360839844	0.6324464678764343
+combo	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	combo/implicit/0-456.png	53.92079544067383	47.48707580566406	0.754106342792511
+combo	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	combo/implicit/10-123.png	59.34740447998047	51.14138412475586	0.9243510961532593
+combo	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	combo/implicit/10-456.png	58.226776123046875	55.24226760864258	0.8214740753173828
+combo	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	combo/implicit/20-123.png	56.33186340332031	50.90191650390625	0.9087904691696167
+combo	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	combo/implicit/20-456.png	56.601097106933594	48.11937713623047	0.8369863033294678
+combo	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	combo/implicit/30-123.png	62.74890899658203	53.238258361816406	0.955807089805603
+combo	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	combo/implicit/30-456.png	62.293495178222656	51.044490814208984	0.9196439981460571
+combo	implicit	40	123	the origami the white beagle from the Peanuts comic strip	combo/implicit/40-123.png	54.861305236816406	46.33589553833008	0.8659306168556213
+combo	implicit	40	456	the origami the white beagle from the Peanuts comic strip	combo/implicit/40-456.png	56.02219772338867	49.108131408691406	0.9001374244689941
+combo	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	combo/implicit/50-123.png	53.182350158691406	48.88892364501953	0.7601838111877441
+combo	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	combo/implicit/50-456.png	57.61649703979492	49.675472259521484	0.7764495015144348
+combo	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	combo/implicit/60-123.png	63.86001968383789	54.17498016357422	0.7023417949676514
+combo	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	combo/implicit/60-456.png	61.77457809448242	54.488075256347656	0.8739303946495056
+combo	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	combo/implicit/70-123.png	56.355796813964844	55.45397186279297	0.7382525205612183
+combo	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	combo/implicit/70-456.png	59.95728302001953	52.202030181884766	0.8758713006973267
+combo	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	combo/mixed/0-123.png	38.65229797363281	51.36483383178711	0.5743213891983032
+combo	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	combo/mixed/0-456.png	52.5758171081543	58.88652801513672	0.6072450280189514
+combo	mixed	10	123	the embroidered snoopy standing beside mickey mouse	combo/mixed/10-123.png	48.64537811279297	50.83079147338867	0.6328045725822449
+combo	mixed	10	456	the embroidered snoopy standing beside mickey mouse	combo/mixed/10-456.png	45.1574821472168	58.32848358154297	0.6295649409294128
+combo	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	combo/mixed/20-123.png	50.62205123901367	50.516380310058594	0.5185345411300659
+combo	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	combo/mixed/20-456.png	54.765689849853516	59.39326477050781	0.650860071182251
+combo	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	combo/mixed/30-123.png	51.57639694213867	53.99422073364258	0.5892028212547302
+combo	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	combo/mixed/30-456.png	49.320491790771484	54.68660354614258	0.6015737056732178
+combo	mixed	40	123	the origami snoopy standing beside mickey mouse	combo/mixed/40-123.png	60.971435546875	73.4298324584961	0.6523051857948303
+combo	mixed	40	456	the origami snoopy standing beside mickey mouse	combo/mixed/40-456.png	47.92863082885742	51.311424255371094	0.6130924224853516
+combo	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	combo/mixed/50-123.png	44.817588806152344	62.90647506713867	0.628323495388031
+combo	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	combo/mixed/50-456.png	47.033172607421875	58.28461837768555	0.6963949203491211
+combo	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	combo/mixed/60-123.png	53.010013580322266	53.17335510253906	0.638320803642273
+combo	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	combo/mixed/60-456.png	52.76713943481445	57.6790885925293	0.6590288877487183
+combo	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	combo/mixed/70-123.png	47.181827545166016	52.736881256103516	0.6242053508758545
+combo	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	combo/mixed/70-456.png	50.125186920166016	58.43748092651367	0.6448362469673157
+half	explicit	0	123	a bad photo of a snoopy	half/explicit/0-123.png	58.50664520263672	51.01560974121094	0.6547259092330933
+half	explicit	0	456	a bad photo of a snoopy	half/explicit/0-456.png	62.36924362182617	58.839481353759766	0.6700753569602966
+half	explicit	10	123	the embroidered snoopy	half/explicit/10-123.png	53.961387634277344	52.81446075439453	0.7681480050086975
+half	explicit	10	456	the embroidered snoopy	half/explicit/10-456.png	65.48181915283203	62.667659759521484	0.5643804669380188
+half	explicit	20	123	a close-up photo of a snoopy	half/explicit/20-123.png	56.1618766784668	54.75941467285156	0.9316979646682739
+half	explicit	20	456	a close-up photo of a snoopy	half/explicit/20-456.png	60.65342330932617	52.08595657348633	0.8589209318161011
+half	explicit	30	123	a jpeg corrupted photo of a snoopy	half/explicit/30-123.png	55.00939178466797	57.061580657958984	0.7995036840438843
+half	explicit	30	456	a jpeg corrupted photo of a snoopy	half/explicit/30-456.png	64.22515869140625	58.08352279663086	0.7570319771766663
+half	explicit	40	123	the origami snoopy	half/explicit/40-123.png	45.974090576171875	45.3260498046875	0.7812477350234985
+half	explicit	40	456	the origami snoopy	half/explicit/40-456.png	56.66450119018555	49.051815032958984	0.9617528319358826
+half	explicit	50	123	a rendition of a snoopy	half/explicit/50-123.png	59.16567611694336	54.618690490722656	0.6197845935821533
+half	explicit	50	456	a rendition of a snoopy	half/explicit/50-456.png	59.19810104370117	55.95799255371094	0.6171267628669739
+half	explicit	60	123	a jpeg corrupted photo of the snoopy	half/explicit/60-123.png	58.63711166381836	56.363746643066406	0.693476140499115
+half	explicit	60	456	a jpeg corrupted photo of the snoopy	half/explicit/60-456.png	53.227664947509766	53.85249328613281	0.697290301322937
+half	explicit	70	123	a black and white photo of a snoopy	half/explicit/70-123.png	57.52714538574219	52.60501480102539	0.8409340381622314
+half	explicit	70	456	a black and white photo of a snoopy	half/explicit/70-456.png	56.69728469848633	59.321292877197266	0.8166785836219788
+half	preserve	0	123	a bad photo of a mickey	half/preserve/0-123.png	66.5627212524414	79.15509796142578	0.8167015314102173
+half	preserve	0	456	a bad photo of a mickey	half/preserve/0-456.png	57.01994323730469	72.8016357421875	0.8461524248123169
+half	preserve	10	123	the embroidered mickey	half/preserve/10-123.png	57.85357666015625	76.66825103759766	0.9115898013114929
+half	preserve	10	456	the embroidered mickey	half/preserve/10-456.png	53.516746520996094	73.99952697753906	0.9165872931480408
+half	preserve	20	123	a close-up photo of a mickey	half/preserve/20-123.png	58.79666519165039	59.383174896240234	0.7905454635620117
+half	preserve	20	456	a close-up photo of a mickey	half/preserve/20-456.png	48.382389068603516	54.03207778930664	0.8312935829162598
+half	preserve	30	123	a jpeg corrupted photo of a mickey	half/preserve/30-123.png	64.06831359863281	59.4610481262207	0.7818889021873474
+half	preserve	30	456	a jpeg corrupted photo of a mickey	half/preserve/30-456.png	61.516082763671875	61.88791275024414	0.7605565786361694
+half	preserve	40	123	the origami mickey	half/preserve/40-123.png	48.44216537475586	61.61549377441406	0.8304004669189453
+half	preserve	40	456	the origami mickey	half/preserve/40-456.png	47.2816162109375	47.835723876953125	0.9732550382614136
+half	preserve	50	123	a rendition of a mickey	half/preserve/50-123.png	57.55404281616211	79.8085708618164	0.9069409966468811
+half	preserve	50	456	a rendition of a mickey	half/preserve/50-456.png	58.712711334228516	74.67276763916016	0.8146343231201172
+half	preserve	60	123	a jpeg corrupted photo of the mickey	half/preserve/60-123.png	56.52754211425781	73.78311920166016	0.934457004070282
+half	preserve	60	456	a jpeg corrupted photo of the mickey	half/preserve/60-456.png	53.833526611328125	71.743408203125	0.8772141933441162
+half	preserve	70	123	a black and white photo of a mickey	half/preserve/70-123.png	57.39641571044922	60.80706787109375	0.5942373871803284
+half	preserve	70	456	a black and white photo of a mickey	half/preserve/70-456.png	47.728023529052734	61.198936462402344	0.7204017639160156
+half	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	half/implicit/0-123.png	59.68828582763672	52.31486892700195	0.668780505657196
+half	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	half/implicit/0-456.png	55.96585464477539	47.24882888793945	0.7415980696678162
+half	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	half/implicit/10-123.png	62.850318908691406	54.84845733642578	0.8979957699775696
+half	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	half/implicit/10-456.png	60.571815490722656	52.71345138549805	0.8165007829666138
+half	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	half/implicit/20-123.png	56.92903137207031	51.79320526123047	0.9140603542327881
+half	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	half/implicit/20-456.png	57.636268615722656	46.84156036376953	0.7973532676696777
+half	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	half/implicit/30-123.png	62.44625473022461	55.68574142456055	0.9327873587608337
+half	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	half/implicit/30-456.png	65.41940307617188	53.59856414794922	0.9267848134040833
+half	implicit	40	123	the origami the white beagle from the Peanuts comic strip	half/implicit/40-123.png	56.3986930847168	45.47197723388672	0.8586606979370117
+half	implicit	40	456	the origami the white beagle from the Peanuts comic strip	half/implicit/40-456.png	61.92087173461914	46.30977249145508	0.8547283411026001
+half	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	half/implicit/50-123.png	56.4488639831543	49.2533073425293	0.7655482292175293
+half	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	half/implicit/50-456.png	58.747581481933594	51.544105529785156	0.8194760084152222
+half	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	half/implicit/60-123.png	62.625213623046875	53.836158752441406	0.6916528940200806
+half	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	half/implicit/60-456.png	61.32905197143555	52.779624938964844	0.9108822345733643
+half	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	half/implicit/70-123.png	59.25006103515625	56.31398391723633	0.7661854028701782
+half	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	half/implicit/70-456.png	63.00680160522461	54.531700134277344	0.906798243522644
+half	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	half/mixed/0-123.png	59.503658294677734	58.36494827270508	0.5776495933532715
+half	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	half/mixed/0-456.png	49.428497314453125	54.87004852294922	0.6526767611503601
+half	mixed	10	123	the embroidered snoopy standing beside mickey mouse	half/mixed/10-123.png	59.218955993652344	72.1691665649414	0.8557544350624084
+half	mixed	10	456	the embroidered snoopy standing beside mickey mouse	half/mixed/10-456.png	70.98381042480469	61.32306671142578	0.7052423357963562
+half	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	half/mixed/20-123.png	66.32001495361328	70.79258728027344	0.6606960296630859
+half	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	half/mixed/20-456.png	54.968624114990234	55.44758605957031	0.672825276851654
+half	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	half/mixed/30-123.png	55.07902908325195	59.119140625	0.6820199489593506
+half	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	half/mixed/30-456.png	59.988277435302734	61.899925231933594	0.6844215393066406
+half	mixed	40	123	the origami snoopy standing beside mickey mouse	half/mixed/40-123.png	65.41761779785156	71.62028503417969	0.6638504862785339
+half	mixed	40	456	the origami snoopy standing beside mickey mouse	half/mixed/40-456.png	56.03976058959961	47.43187713623047	0.6242271065711975
+half	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	half/mixed/50-123.png	50.7280158996582	72.15478515625	0.8539254665374756
+half	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	half/mixed/50-456.png	52.7554817199707	57.912109375	0.6724259257316589
+half	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	half/mixed/60-123.png	65.97090911865234	63.807621002197266	0.7029130458831787
+half	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	half/mixed/60-456.png	63.08283615112305	63.288875579833984	0.7381361722946167
+half	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	half/mixed/70-123.png	60.32376480102539	53.15777587890625	0.6136230230331421
+half	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	half/mixed/70-456.png	53.296878814697266	61.94105911254883	0.6787680387496948
+hard	explicit	0	123	a bad photo of a snoopy	hard/explicit/0-123.png	52.086692810058594	51.106075286865234	0.6272138357162476
+hard	explicit	0	456	a bad photo of a snoopy	hard/explicit/0-456.png	50.74138641357422	53.83736801147461	0.5773211121559143
+hard	explicit	10	123	the embroidered snoopy	hard/explicit/10-123.png	41.58443832397461	48.27051544189453	0.6437256336212158
+hard	explicit	10	456	the embroidered snoopy	hard/explicit/10-456.png	48.9483642578125	51.37263870239258	0.521200954914093
+hard	explicit	20	123	a close-up photo of a snoopy	hard/explicit/20-123.png	52.42877197265625	52.740142822265625	0.8989191055297852
+hard	explicit	20	456	a close-up photo of a snoopy	hard/explicit/20-456.png	59.511844635009766	56.374656677246094	0.8019461631774902
+hard	explicit	30	123	a jpeg corrupted photo of a snoopy	hard/explicit/30-123.png	54.110443115234375	50.24295425415039	0.7283759713172913
+hard	explicit	30	456	a jpeg corrupted photo of a snoopy	hard/explicit/30-456.png	57.549468994140625	55.52678298950195	0.6381441354751587
+hard	explicit	40	123	the origami snoopy	hard/explicit/40-123.png	46.39341354370117	47.81600570678711	0.7629427909851074
+hard	explicit	40	456	the origami snoopy	hard/explicit/40-456.png	46.26844787597656	48.14196014404297	0.8830701112747192
+hard	explicit	50	123	a rendition of a snoopy	hard/explicit/50-123.png	59.094032287597656	54.795867919921875	0.600530207157135
+hard	explicit	50	456	a rendition of a snoopy	hard/explicit/50-456.png	61.24932098388672	58.345699310302734	0.5718247294425964
+hard	explicit	60	123	a jpeg corrupted photo of the snoopy	hard/explicit/60-123.png	51.06208801269531	55.248661041259766	0.6793630123138428
+hard	explicit	60	456	a jpeg corrupted photo of the snoopy	hard/explicit/60-456.png	52.451351165771484	54.517269134521484	0.6627328395843506
+hard	explicit	70	123	a black and white photo of a snoopy	hard/explicit/70-123.png	38.66575622558594	43.099525451660156	0.8294247984886169
+hard	explicit	70	456	a black and white photo of a snoopy	hard/explicit/70-456.png	54.29679489135742	56.08456039428711	0.7572788596153259
+hard	preserve	0	123	a bad photo of a mickey	hard/preserve/0-123.png	59.036930084228516	77.83412170410156	0.7914169430732727
+hard	preserve	0	456	a bad photo of a mickey	hard/preserve/0-456.png	56.01950454711914	63.086360931396484	0.7381092309951782
+hard	preserve	10	123	the embroidered mickey	hard/preserve/10-123.png	48.083763122558594	60.2447624206543	0.7172693014144897
+hard	preserve	10	456	the embroidered mickey	hard/preserve/10-456.png	50.50239181518555	64.84576416015625	0.8141379952430725
+hard	preserve	20	123	a close-up photo of a mickey	hard/preserve/20-123.png	57.95808410644531	63.477725982666016	0.7752913236618042
+hard	preserve	20	456	a close-up photo of a mickey	hard/preserve/20-456.png	45.613216400146484	63.78060531616211	0.9322543740272522
+hard	preserve	30	123	a jpeg corrupted photo of a mickey	hard/preserve/30-123.png	64.8893051147461	69.99993896484375	0.8414639830589294
+hard	preserve	30	456	a jpeg corrupted photo of a mickey	hard/preserve/30-456.png	60.875118255615234	60.65214538574219	0.7784422039985657
+hard	preserve	40	123	the origami mickey	hard/preserve/40-123.png	38.97846603393555	51.0487174987793	0.8035962581634521
+hard	preserve	40	456	the origami mickey	hard/preserve/40-456.png	46.7533073425293	47.36775207519531	0.944054365158081
+hard	preserve	50	123	a rendition of a mickey	hard/preserve/50-123.png	56.56264114379883	80.21940612792969	0.8618156909942627
+hard	preserve	50	456	a rendition of a mickey	hard/preserve/50-456.png	55.249595642089844	70.67744445800781	0.734775960445404
+hard	preserve	60	123	a jpeg corrupted photo of the mickey	hard/preserve/60-123.png	58.59663391113281	67.3298568725586	0.8116247653961182
+hard	preserve	60	456	a jpeg corrupted photo of the mickey	hard/preserve/60-456.png	56.71221923828125	62.515602111816406	0.728263795375824
+hard	preserve	70	123	a black and white photo of a mickey	hard/preserve/70-123.png	56.57689666748047	70.2947998046875	0.6433809995651245
+hard	preserve	70	456	a black and white photo of a mickey	hard/preserve/70-456.png	46.6691780090332	67.38449096679688	0.6805421113967896
+hard	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	hard/implicit/0-123.png	60.492286682128906	51.049983978271484	0.6228357553482056
+hard	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	hard/implicit/0-456.png	56.7171630859375	49.02057647705078	0.7600497007369995
+hard	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	hard/implicit/10-123.png	57.59064483642578	50.398651123046875	0.8555969595909119
+hard	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	hard/implicit/10-456.png	60.744571685791016	53.33366012573242	0.827920138835907
+hard	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	hard/implicit/20-123.png	56.499755859375	50.6207275390625	0.9055123329162598
+hard	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	hard/implicit/20-456.png	56.50414276123047	49.66508865356445	0.8355450630187988
+hard	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	hard/implicit/30-123.png	58.971435546875	52.45161819458008	0.8972855806350708
+hard	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	hard/implicit/30-456.png	66.49046325683594	54.898643493652344	0.915176510810852
+hard	implicit	40	123	the origami the white beagle from the Peanuts comic strip	hard/implicit/40-123.png	54.75654983520508	46.44011688232422	0.8608762621879578
+hard	implicit	40	456	the origami the white beagle from the Peanuts comic strip	hard/implicit/40-456.png	59.709590911865234	49.862037658691406	0.9000684022903442
+hard	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	hard/implicit/50-123.png	56.83705520629883	51.381805419921875	0.7475066184997559
+hard	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	hard/implicit/50-456.png	59.16621780395508	53.688194274902344	0.8025426864624023
+hard	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	hard/implicit/60-123.png	62.87886047363281	53.606285095214844	0.6694165468215942
+hard	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	hard/implicit/60-456.png	62.14799118041992	51.94655227661133	0.8963255882263184
+hard	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	hard/implicit/70-123.png	63.21794509887695	55.2025146484375	0.7383367419242859
+hard	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	hard/implicit/70-456.png	59.167945861816406	54.048370361328125	0.8655526041984558
+hard	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	hard/mixed/0-123.png	55.169403076171875	55.390689849853516	0.5824266672134399
+hard	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	hard/mixed/0-456.png	59.25440979003906	61.73137664794922	0.6444689631462097
+hard	mixed	10	123	the embroidered snoopy standing beside mickey mouse	hard/mixed/10-123.png	45.841548919677734	48.544795989990234	0.6176927089691162
+hard	mixed	10	456	the embroidered snoopy standing beside mickey mouse	hard/mixed/10-456.png	52.00718688964844	54.73755645751953	0.6192197799682617
+hard	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	hard/mixed/20-123.png	51.149375915527344	53.33592224121094	0.5732914805412292
+hard	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	hard/mixed/20-456.png	53.354026794433594	56.782684326171875	0.6539749503135681
+hard	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	hard/mixed/30-123.png	45.57814407348633	63.10755920410156	0.7077299356460571
+hard	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	hard/mixed/30-456.png	49.67142105102539	54.78847122192383	0.6276217699050903
+hard	mixed	40	123	the origami snoopy standing beside mickey mouse	hard/mixed/40-123.png	52.20437240600586	73.71172332763672	0.6228086948394775
+hard	mixed	40	456	the origami snoopy standing beside mickey mouse	hard/mixed/40-456.png	57.85320281982422	51.34067916870117	0.6337265968322754
+hard	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	hard/mixed/50-123.png	50.70940017700195	67.17073822021484	0.615166425704956
+hard	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	hard/mixed/50-456.png	49.109432220458984	54.95451736450195	0.6283949613571167
+hard	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	hard/mixed/60-123.png	50.73075485229492	53.20908737182617	0.5952088832855225
+hard	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	hard/mixed/60-456.png	52.313507080078125	55.428672790527344	0.6421526670455933
+hard	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	hard/mixed/70-123.png	48.684654235839844	51.76760482788086	0.6174520254135132
+hard	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	hard/mixed/70-456.png	53.028656005859375	60.673065185546875	0.7103400230407715
+hard_shuffle	explicit	0	123	a bad photo of a snoopy	hard_shuffle/explicit/0-123.png	58.88175964355469	50.79646301269531	0.6652758121490479
+hard_shuffle	explicit	0	456	a bad photo of a snoopy	hard_shuffle/explicit/0-456.png	57.448699951171875	56.57000732421875	0.6577020883560181
+hard_shuffle	explicit	10	123	the embroidered snoopy	hard_shuffle/explicit/10-123.png	62.601165771484375	57.64176559448242	0.821247398853302
+hard_shuffle	explicit	10	456	the embroidered snoopy	hard_shuffle/explicit/10-456.png	62.189720153808594	61.634090423583984	0.5849602222442627
+hard_shuffle	explicit	20	123	a close-up photo of a snoopy	hard_shuffle/explicit/20-123.png	46.34840393066406	48.24375915527344	0.6894619464874268
+hard_shuffle	explicit	20	456	a close-up photo of a snoopy	hard_shuffle/explicit/20-456.png	63.49552536010742	54.780887603759766	0.8627931475639343
+hard_shuffle	explicit	30	123	a jpeg corrupted photo of a snoopy	hard_shuffle/explicit/30-123.png	56.01749038696289	57.814823150634766	0.7936160564422607
+hard_shuffle	explicit	30	456	a jpeg corrupted photo of a snoopy	hard_shuffle/explicit/30-456.png	64.02252197265625	55.901119232177734	0.7581532001495361
+hard_shuffle	explicit	40	123	the origami snoopy	hard_shuffle/explicit/40-123.png	47.74768829345703	48.882015228271484	0.7551567554473877
+hard_shuffle	explicit	40	456	the origami snoopy	hard_shuffle/explicit/40-456.png	58.769020080566406	51.14317321777344	0.9647428393363953
+hard_shuffle	explicit	50	123	a rendition of a snoopy	hard_shuffle/explicit/50-123.png	71.00048828125	66.50225830078125	0.6461883783340454
+hard_shuffle	explicit	50	456	a rendition of a snoopy	hard_shuffle/explicit/50-456.png	62.06222915649414	56.95098114013672	0.6230177879333496
+hard_shuffle	explicit	60	123	a jpeg corrupted photo of the snoopy	hard_shuffle/explicit/60-123.png	59.67144012451172	59.79783248901367	0.7278693318367004
+hard_shuffle	explicit	60	456	a jpeg corrupted photo of the snoopy	hard_shuffle/explicit/60-456.png	56.63029479980469	56.17838668823242	0.6805698871612549
+hard_shuffle	explicit	70	123	a black and white photo of a snoopy	hard_shuffle/explicit/70-123.png	61.12710952758789	54.73668670654297	0.8594745397567749
+hard_shuffle	explicit	70	456	a black and white photo of a snoopy	hard_shuffle/explicit/70-456.png	63.8719482421875	57.00187301635742	0.8728986978530884
+hard_shuffle	preserve	0	123	a bad photo of a mickey	hard_shuffle/preserve/0-123.png	66.49015808105469	79.92251586914062	0.8063728213310242
+hard_shuffle	preserve	0	456	a bad photo of a mickey	hard_shuffle/preserve/0-456.png	56.079402923583984	73.26776123046875	0.842416524887085
+hard_shuffle	preserve	10	123	the embroidered mickey	hard_shuffle/preserve/10-123.png	55.663692474365234	73.24007415771484	0.920659601688385
+hard_shuffle	preserve	10	456	the embroidered mickey	hard_shuffle/preserve/10-456.png	57.18294906616211	74.52851867675781	0.9273098707199097
+hard_shuffle	preserve	20	123	a close-up photo of a mickey	hard_shuffle/preserve/20-123.png	53.6976203918457	63.36929702758789	0.8329254984855652
+hard_shuffle	preserve	20	456	a close-up photo of a mickey	hard_shuffle/preserve/20-456.png	49.17026901245117	54.83830261230469	0.8322323560714722
+hard_shuffle	preserve	30	123	a jpeg corrupted photo of a mickey	hard_shuffle/preserve/30-123.png	60.92147445678711	66.07637023925781	0.8348255157470703
+hard_shuffle	preserve	30	456	a jpeg corrupted photo of a mickey	hard_shuffle/preserve/30-456.png	67.89399719238281	69.51473999023438	0.8313053250312805
+hard_shuffle	preserve	40	123	the origami mickey	hard_shuffle/preserve/40-123.png	46.79051971435547	64.52245330810547	0.8358509540557861
+hard_shuffle	preserve	40	456	the origami mickey	hard_shuffle/preserve/40-456.png	46.57299041748047	46.86293411254883	0.9588994979858398
+hard_shuffle	preserve	50	123	a rendition of a mickey	hard_shuffle/preserve/50-123.png	57.953556060791016	80.95500183105469	0.9033142328262329
+hard_shuffle	preserve	50	456	a rendition of a mickey	hard_shuffle/preserve/50-456.png	58.91447448730469	74.01387023925781	0.7971418499946594
+hard_shuffle	preserve	60	123	a jpeg corrupted photo of the mickey	hard_shuffle/preserve/60-123.png	52.87921142578125	73.84042358398438	0.9055918455123901
+hard_shuffle	preserve	60	456	a jpeg corrupted photo of the mickey	hard_shuffle/preserve/60-456.png	53.88344192504883	72.70893859863281	0.8782920241355896
+hard_shuffle	preserve	70	123	a black and white photo of a mickey	hard_shuffle/preserve/70-123.png	53.014705657958984	54.83254623413086	0.589827299118042
+hard_shuffle	preserve	70	456	a black and white photo of a mickey	hard_shuffle/preserve/70-456.png	53.01682662963867	64.2058334350586	0.7701101303100586
+hard_shuffle	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/0-123.png	60.80187225341797	53.43539047241211	0.639365017414093
+hard_shuffle	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/0-456.png	58.909969329833984	50.013702392578125	0.72914719581604
+hard_shuffle	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	hard_shuffle/implicit/10-123.png	60.30593490600586	51.19953536987305	0.9308528900146484
+hard_shuffle	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	hard_shuffle/implicit/10-456.png	65.61495971679688	56.15826416015625	0.8803057670593262
+hard_shuffle	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/20-123.png	58.52721405029297	52.864559173583984	0.9248741269111633
+hard_shuffle	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/20-456.png	60.91786193847656	52.22335433959961	0.8700581192970276
+hard_shuffle	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/30-123.png	61.871307373046875	53.927249908447266	0.9276435375213623
+hard_shuffle	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/30-456.png	66.24950408935547	53.38834762573242	0.9110280275344849
+hard_shuffle	implicit	40	123	the origami the white beagle from the Peanuts comic strip	hard_shuffle/implicit/40-123.png	55.91685485839844	45.53348922729492	0.8857083916664124
+hard_shuffle	implicit	40	456	the origami the white beagle from the Peanuts comic strip	hard_shuffle/implicit/40-456.png	60.412715911865234	52.41201400756836	0.9226549863815308
+hard_shuffle	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/50-123.png	55.95998001098633	48.46725845336914	0.7678709030151367
+hard_shuffle	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/50-456.png	58.135475158691406	52.20465087890625	0.8136350512504578
+hard_shuffle	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	hard_shuffle/implicit/60-123.png	63.97452926635742	54.00876998901367	0.6490316390991211
+hard_shuffle	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	hard_shuffle/implicit/60-456.png	62.465171813964844	53.75008773803711	0.9131237268447876
+hard_shuffle	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/70-123.png	59.562923431396484	57.295936584472656	0.7574783563613892
+hard_shuffle	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	hard_shuffle/implicit/70-456.png	62.307926177978516	53.14801788330078	0.9014509320259094
+hard_shuffle	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/0-123.png	59.171512603759766	60.31106948852539	0.6453424692153931
+hard_shuffle	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/0-456.png	63.43016052246094	61.89276885986328	0.7484471797943115
+hard_shuffle	mixed	10	123	the embroidered snoopy standing beside mickey mouse	hard_shuffle/mixed/10-123.png	52.8017692565918	71.60957336425781	0.8665245771408081
+hard_shuffle	mixed	10	456	the embroidered snoopy standing beside mickey mouse	hard_shuffle/mixed/10-456.png	67.92948150634766	62.02115249633789	0.7083098888397217
+hard_shuffle	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/20-123.png	62.838294982910156	72.08153533935547	0.6625568866729736
+hard_shuffle	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/20-456.png	59.471736907958984	56.138545989990234	0.6399080753326416
+hard_shuffle	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/30-123.png	61.72895431518555	63.79219055175781	0.6780297756195068
+hard_shuffle	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/30-456.png	61.12294387817383	67.44097137451172	0.7282572388648987
+hard_shuffle	mixed	40	123	the origami snoopy standing beside mickey mouse	hard_shuffle/mixed/40-123.png	62.86779022216797	69.4412612915039	0.7185320854187012
+hard_shuffle	mixed	40	456	the origami snoopy standing beside mickey mouse	hard_shuffle/mixed/40-456.png	52.525001525878906	50.50672912597656	0.6740907430648804
+hard_shuffle	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	hard_shuffle/mixed/50-123.png	54.35822677612305	73.96599578857422	0.8488733768463135
+hard_shuffle	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	hard_shuffle/mixed/50-456.png	61.299442291259766	62.497474670410156	0.7096466422080994
+hard_shuffle	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	hard_shuffle/mixed/60-123.png	62.690853118896484	62.769710540771484	0.6988053917884827
+hard_shuffle	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	hard_shuffle/mixed/60-456.png	73.8684310913086	70.6330337524414	0.7786240577697754
+hard_shuffle	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/70-123.png	57.396873474121094	55.69314956665039	0.6397123336791992
+hard_shuffle	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	hard_shuffle/mixed/70-456.png	61.52450180053711	57.1387825012207	0.6929589509963989
+literal	explicit	0	123	a bad photo of a snoopy	literal/explicit/0-123.png	53.31652069091797	53.08295440673828	0.6351132988929749
+literal	explicit	0	456	a bad photo of a snoopy	literal/explicit/0-456.png	59.43492889404297	59.89942169189453	0.632686972618103
+literal	explicit	10	123	the embroidered snoopy	literal/explicit/10-123.png	41.84267044067383	47.79438018798828	0.6418172717094421
+literal	explicit	10	456	the embroidered snoopy	literal/explicit/10-456.png	52.751766204833984	52.61125564575195	0.5024234056472778
+literal	explicit	20	123	a close-up photo of a snoopy	literal/explicit/20-123.png	47.92135238647461	48.012176513671875	0.6834399700164795
+literal	explicit	20	456	a close-up photo of a snoopy	literal/explicit/20-456.png	50.72480010986328	50.571678161621094	0.7665232419967651
+literal	explicit	30	123	a jpeg corrupted photo of a snoopy	literal/explicit/30-123.png	50.98554229736328	52.226749420166016	0.7487262487411499
+literal	explicit	30	456	a jpeg corrupted photo of a snoopy	literal/explicit/30-456.png	56.422508239746094	54.761878967285156	0.6379935145378113
+literal	explicit	40	123	the origami snoopy	literal/explicit/40-123.png	50.459110260009766	48.578182220458984	0.7787483930587769
+literal	explicit	40	456	the origami snoopy	literal/explicit/40-456.png	47.884803771972656	49.31575393676758	0.8953370451927185
+literal	explicit	50	123	a rendition of a snoopy	literal/explicit/50-123.png	58.187618255615234	54.83915710449219	0.5973303914070129
+literal	explicit	50	456	a rendition of a snoopy	literal/explicit/50-456.png	58.03043746948242	56.983062744140625	0.5592663884162903
+literal	explicit	60	123	a jpeg corrupted photo of the snoopy	literal/explicit/60-123.png	45.83319854736328	47.055633544921875	0.7410339117050171
+literal	explicit	60	456	a jpeg corrupted photo of the snoopy	literal/explicit/60-456.png	54.09825134277344	56.25631332397461	0.6732536554336548
+literal	explicit	70	123	a black and white photo of a snoopy	literal/explicit/70-123.png	47.9737434387207	45.42755126953125	0.7244313359260559
+literal	explicit	70	456	a black and white photo of a snoopy	literal/explicit/70-456.png	44.27716064453125	52.18779754638672	0.714398980140686
+literal	preserve	0	123	a bad photo of a mickey	literal/preserve/0-123.png	55.31431579589844	76.79472351074219	1.0000001192092896
+literal	preserve	0	456	a bad photo of a mickey	literal/preserve/0-456.png	56.660789489746094	81.37601470947266	1.0
+literal	preserve	10	123	the embroidered mickey	literal/preserve/10-123.png	53.51732635498047	71.89286041259766	1.0
+literal	preserve	10	456	the embroidered mickey	literal/preserve/10-456.png	58.70853042602539	76.12894439697266	0.9999999403953552
+literal	preserve	20	123	a close-up photo of a mickey	literal/preserve/20-123.png	56.78342056274414	77.85612487792969	1.0
+literal	preserve	20	456	a close-up photo of a mickey	literal/preserve/20-456.png	51.147430419921875	68.00503540039062	1.0
+literal	preserve	30	123	a jpeg corrupted photo of a mickey	literal/preserve/30-123.png	63.676116943359375	76.45781707763672	1.0
+literal	preserve	30	456	a jpeg corrupted photo of a mickey	literal/preserve/30-456.png	58.16933059692383	66.29419708251953	1.0
+literal	preserve	40	123	the origami mickey	literal/preserve/40-123.png	65.24964141845703	69.43909454345703	0.9999998807907104
+literal	preserve	40	456	the origami mickey	literal/preserve/40-456.png	48.072200775146484	48.32582473754883	1.0
+literal	preserve	50	123	a rendition of a mickey	literal/preserve/50-123.png	55.44301223754883	77.1048583984375	0.9999998807907104
+literal	preserve	50	456	a rendition of a mickey	literal/preserve/50-456.png	59.084815979003906	79.43635559082031	1.0
+literal	preserve	60	123	a jpeg corrupted photo of the mickey	literal/preserve/60-123.png	60.175926208496094	75.03119659423828	1.0
+literal	preserve	60	456	a jpeg corrupted photo of the mickey	literal/preserve/60-456.png	54.59968566894531	76.66082763671875	1.0
+literal	preserve	70	123	a black and white photo of a mickey	literal/preserve/70-123.png	47.35637664794922	63.47721862792969	0.9999999403953552
+literal	preserve	70	456	a black and white photo of a mickey	literal/preserve/70-456.png	56.255104064941406	73.35992431640625	1.0000001192092896
+literal	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	literal/implicit/0-123.png	72.4742431640625	52.932708740234375	1.0000001192092896
+literal	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	literal/implicit/0-456.png	67.38555908203125	49.51163101196289	1.0
+literal	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	literal/implicit/10-123.png	67.55581665039062	50.75552749633789	0.9999998807907104
+literal	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	literal/implicit/10-456.png	77.00676727294922	60.798675537109375	1.0
+literal	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	literal/implicit/20-123.png	62.60260772705078	55.45459747314453	0.9999998807907104
+literal	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	literal/implicit/20-456.png	68.66197204589844	58.75291442871094	1.0
+literal	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	literal/implicit/30-123.png	65.13833618164062	53.65293884277344	1.0
+literal	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	literal/implicit/30-456.png	65.40914916992188	55.311920166015625	0.9999998807907104
+literal	implicit	40	123	the origami the white beagle from the Peanuts comic strip	literal/implicit/40-123.png	58.26210021972656	49.47871780395508	1.0
+literal	implicit	40	456	the origami the white beagle from the Peanuts comic strip	literal/implicit/40-456.png	62.193382263183594	49.96711349487305	0.9999999403953552
+literal	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	literal/implicit/50-123.png	66.4721450805664	50.26688766479492	1.0
+literal	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	literal/implicit/50-456.png	64.42564392089844	56.1682014465332	0.9999999403953552
+literal	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	literal/implicit/60-123.png	72.46514892578125	58.250946044921875	1.0
+literal	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	literal/implicit/60-456.png	67.00150299072266	56.71672821044922	1.0
+literal	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	literal/implicit/70-123.png	70.91280364990234	59.61943435668945	0.9999998807907104
+literal	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	literal/implicit/70-456.png	61.091888427734375	54.02253723144531	1.0
+literal	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	literal/mixed/0-123.png	57.43986892700195	60.95830535888672	0.6344118118286133
+literal	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	literal/mixed/0-456.png	56.544189453125	59.88844299316406	0.6572834849357605
+literal	mixed	10	123	the embroidered snoopy standing beside mickey mouse	literal/mixed/10-123.png	45.87356948852539	48.170963287353516	0.6381406784057617
+literal	mixed	10	456	the embroidered snoopy standing beside mickey mouse	literal/mixed/10-456.png	53.01016616821289	50.45317077636719	0.5658867955207825
+literal	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	literal/mixed/20-123.png	56.34091567993164	57.7474250793457	0.6112460494041443
+literal	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	literal/mixed/20-456.png	53.24419403076172	56.74882888793945	0.6289341449737549
+literal	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	literal/mixed/30-123.png	51.052242279052734	53.249088287353516	0.6312336921691895
+literal	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	literal/mixed/30-456.png	56.43568420410156	57.091156005859375	0.6313194632530212
+literal	mixed	40	123	the origami snoopy standing beside mickey mouse	literal/mixed/40-123.png	57.30774688720703	68.15365600585938	0.5882904529571533
+literal	mixed	40	456	the origami snoopy standing beside mickey mouse	literal/mixed/40-456.png	49.64566421508789	50.382110595703125	0.6291152238845825
+literal	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	literal/mixed/50-123.png	54.93443298339844	64.44214630126953	0.6554091572761536
+literal	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	literal/mixed/50-456.png	44.60997009277344	52.387367248535156	0.6160637140274048
+literal	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	literal/mixed/60-123.png	52.404022216796875	55.39508819580078	0.6439950466156006
+literal	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	literal/mixed/60-456.png	55.15126419067383	59.27013397216797	0.6708292365074158
+literal	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	literal/mixed/70-123.png	49.62223434448242	50.285682678222656	0.5851214528083801
+literal	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	literal/mixed/70-456.png	51.96379089355469	55.44129943847656	0.6867070198059082
+map	explicit	0	123	a bad photo of a snoopy	map/explicit/0-123.png	44.414791107177734	44.975467681884766	0.5987745523452759
+map	explicit	0	456	a bad photo of a snoopy	map/explicit/0-456.png	53.97886657714844	56.200069427490234	0.5729698538780212
+map	explicit	10	123	the embroidered snoopy	map/explicit/10-123.png	46.805301666259766	51.57415008544922	0.6854373216629028
+map	explicit	10	456	the embroidered snoopy	map/explicit/10-456.png	42.18793487548828	46.14280319213867	0.4653996527194977
+map	explicit	20	123	a close-up photo of a snoopy	map/explicit/20-123.png	46.147987365722656	47.88825225830078	0.6979794502258301
+map	explicit	20	456	a close-up photo of a snoopy	map/explicit/20-456.png	51.26093292236328	49.56056213378906	0.5638992190361023
+map	explicit	30	123	a jpeg corrupted photo of a snoopy	map/explicit/30-123.png	49.07490539550781	49.59737014770508	0.7404257655143738
+map	explicit	30	456	a jpeg corrupted photo of a snoopy	map/explicit/30-456.png	52.126399993896484	53.13480758666992	0.6686826348304749
+map	explicit	40	123	the origami snoopy	map/explicit/40-123.png	45.85573959350586	45.54142761230469	0.7387465834617615
+map	explicit	40	456	the origami snoopy	map/explicit/40-456.png	42.74613952636719	48.96342086791992	0.8456622958183289
+map	explicit	50	123	a rendition of a snoopy	map/explicit/50-123.png	45.30390930175781	52.942386627197266	0.5506616234779358
+map	explicit	50	456	a rendition of a snoopy	map/explicit/50-456.png	57.896453857421875	55.79688262939453	0.5920968651771545
+map	explicit	60	123	a jpeg corrupted photo of the snoopy	map/explicit/60-123.png	52.79827880859375	54.555599212646484	0.7188211679458618
+map	explicit	60	456	a jpeg corrupted photo of the snoopy	map/explicit/60-456.png	53.0836181640625	53.91591262817383	0.6656521558761597
+map	explicit	70	123	a black and white photo of a snoopy	map/explicit/70-123.png	49.269325256347656	49.291622161865234	0.7925083637237549
+map	explicit	70	456	a black and white photo of a snoopy	map/explicit/70-456.png	51.59410095214844	56.70637893676758	0.7165918350219727
+map	preserve	0	123	a bad photo of a mickey	map/preserve/0-123.png	57.60437774658203	74.28606414794922	0.7391800880432129
+map	preserve	0	456	a bad photo of a mickey	map/preserve/0-456.png	60.83538055419922	71.362060546875	0.7452070116996765
+map	preserve	10	123	the embroidered mickey	map/preserve/10-123.png	45.49917221069336	53.259239196777344	0.672974705696106
+map	preserve	10	456	the embroidered mickey	map/preserve/10-456.png	50.481266021728516	70.09977722167969	0.8231351971626282
+map	preserve	20	123	a close-up photo of a mickey	map/preserve/20-123.png	40.80799102783203	53.681636810302734	0.7127664089202881
+map	preserve	20	456	a close-up photo of a mickey	map/preserve/20-456.png	45.085792541503906	53.3292236328125	0.8045746088027954
+map	preserve	30	123	a jpeg corrupted photo of a mickey	map/preserve/30-123.png	50.35894012451172	55.20912551879883	0.6966294050216675
+map	preserve	30	456	a jpeg corrupted photo of a mickey	map/preserve/30-456.png	65.37262725830078	63.03471374511719	0.8165920972824097
+map	preserve	40	123	the origami mickey	map/preserve/40-123.png	37.676998138427734	48.55055236816406	0.793578028678894
+map	preserve	40	456	the origami mickey	map/preserve/40-456.png	47.654293060302734	48.98080062866211	0.9391521215438843
+map	preserve	50	123	a rendition of a mickey	map/preserve/50-123.png	52.251930236816406	80.46720886230469	0.8596970438957214
+map	preserve	50	456	a rendition of a mickey	map/preserve/50-456.png	54.369171142578125	69.80007934570312	0.7464767694473267
+map	preserve	60	123	a jpeg corrupted photo of the mickey	map/preserve/60-123.png	63.016056060791016	71.50748443603516	0.7526858448982239
+map	preserve	60	456	a jpeg corrupted photo of the mickey	map/preserve/60-456.png	58.925689697265625	62.54153823852539	0.7325473427772522
+map	preserve	70	123	a black and white photo of a mickey	map/preserve/70-123.png	40.23316192626953	53.686676025390625	0.5610443353652954
+map	preserve	70	456	a black and white photo of a mickey	map/preserve/70-456.png	41.92504119873047	55.93426513671875	0.6839218139648438
+map	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	map/implicit/0-123.png	57.90260314941406	55.46156692504883	0.579970121383667
+map	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	map/implicit/0-456.png	56.466819763183594	46.6559944152832	0.7549384236335754
+map	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	map/implicit/10-123.png	54.3780403137207	50.68738555908203	0.8644573092460632
+map	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	map/implicit/10-456.png	60.038482666015625	52.222808837890625	0.8125070333480835
+map	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	map/implicit/20-123.png	52.30820846557617	52.72602462768555	0.6721939444541931
+map	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	map/implicit/20-456.png	46.948890686035156	45.74663543701172	0.7636494040489197
+map	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	map/implicit/30-123.png	59.948795318603516	54.058902740478516	0.9191168546676636
+map	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	map/implicit/30-456.png	66.18755340576172	57.39035415649414	0.8990380764007568
+map	implicit	40	123	the origami the white beagle from the Peanuts comic strip	map/implicit/40-123.png	51.04072189331055	47.54316711425781	0.7436619997024536
+map	implicit	40	456	the origami the white beagle from the Peanuts comic strip	map/implicit/40-456.png	56.36956787109375	52.485633850097656	0.9156308174133301
+map	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	map/implicit/50-123.png	42.44526290893555	45.231319427490234	0.7334383726119995
+map	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	map/implicit/50-456.png	52.76680374145508	48.969940185546875	0.758164644241333
+map	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	map/implicit/60-123.png	61.67868423461914	55.1234245300293	0.6620022058486938
+map	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	map/implicit/60-456.png	60.27360916137695	56.092247009277344	0.8680710196495056
+map	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	map/implicit/70-123.png	55.86421203613281	56.049259185791016	0.7275645732879639
+map	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	map/implicit/70-456.png	60.78415298461914	54.332122802734375	0.8467239141464233
+map	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	map/mixed/0-123.png	50.95305252075195	52.38764190673828	0.5833308100700378
+map	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	map/mixed/0-456.png	54.782066345214844	55.803184509277344	0.6405968070030212
+map	mixed	10	123	the embroidered snoopy standing beside mickey mouse	map/mixed/10-123.png	47.540245056152344	53.87660598754883	0.6460168957710266
+map	mixed	10	456	the embroidered snoopy standing beside mickey mouse	map/mixed/10-456.png	54.58955383300781	56.083858489990234	0.5855446457862854
+map	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	map/mixed/20-123.png	44.26155090332031	49.9992561340332	0.5362448692321777
+map	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	map/mixed/20-456.png	46.49388885498047	49.30691146850586	0.5873996019363403
+map	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	map/mixed/30-123.png	50.689109802246094	51.52641296386719	0.6096944212913513
+map	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	map/mixed/30-456.png	53.82033157348633	55.08759307861328	0.6370059847831726
+map	mixed	40	123	the origami snoopy standing beside mickey mouse	map/mixed/40-123.png	46.21407699584961	48.4751091003418	0.5346544981002808
+map	mixed	40	456	the origami snoopy standing beside mickey mouse	map/mixed/40-456.png	43.8613166809082	44.71206283569336	0.6177420020103455
+map	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	map/mixed/50-123.png	50.537147521972656	65.91597747802734	0.6667298078536987
+map	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	map/mixed/50-456.png	43.68540954589844	50.72024917602539	0.6215927004814148
+map	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	map/mixed/60-123.png	51.08218002319336	50.89139938354492	0.6258861422538757
+map	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	map/mixed/60-456.png	52.034603118896484	54.936370849609375	0.6458975672721863
+map	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	map/mixed/70-123.png	52.43806076049805	54.68408203125	0.5931846499443054
+map	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	map/mixed/70-456.png	53.76139450073242	58.43036651611328	0.6444717049598694
+map_hard	explicit	0	123	a bad photo of a snoopy	map_hard/explicit/0-123.png	54.78059768676758	51.990074157714844	0.6248539686203003
+map_hard	explicit	0	456	a bad photo of a snoopy	map_hard/explicit/0-456.png	54.73979949951172	55.830535888671875	0.5944123864173889
+map_hard	explicit	10	123	the embroidered snoopy	map_hard/explicit/10-123.png	46.643272399902344	50.901302337646484	0.6790610551834106
+map_hard	explicit	10	456	the embroidered snoopy	map_hard/explicit/10-456.png	44.40325927734375	46.34467697143555	0.4939451217651367
+map_hard	explicit	20	123	a close-up photo of a snoopy	map_hard/explicit/20-123.png	47.38582992553711	48.96961975097656	0.6935535669326782
+map_hard	explicit	20	456	a close-up photo of a snoopy	map_hard/explicit/20-456.png	56.078128814697266	54.13157653808594	0.7364261746406555
+map_hard	explicit	30	123	a jpeg corrupted photo of a snoopy	map_hard/explicit/30-123.png	52.027069091796875	53.461177825927734	0.7482072114944458
+map_hard	explicit	30	456	a jpeg corrupted photo of a snoopy	map_hard/explicit/30-456.png	53.83362579345703	54.54957962036133	0.667553186416626
+map_hard	explicit	40	123	the origami snoopy	map_hard/explicit/40-123.png	40.59941482543945	42.551876068115234	0.7384424209594727
+map_hard	explicit	40	456	the origami snoopy	map_hard/explicit/40-456.png	45.65190505981445	47.38188552856445	0.8818269968032837
+map_hard	explicit	50	123	a rendition of a snoopy	map_hard/explicit/50-123.png	49.52109909057617	52.003395080566406	0.5507055521011353
+map_hard	explicit	50	456	a rendition of a snoopy	map_hard/explicit/50-456.png	55.863380432128906	53.08989715576172	0.5624476075172424
+map_hard	explicit	60	123	a jpeg corrupted photo of the snoopy	map_hard/explicit/60-123.png	52.23136520385742	52.68695831298828	0.6863940954208374
+map_hard	explicit	60	456	a jpeg corrupted photo of the snoopy	map_hard/explicit/60-456.png	54.083229064941406	55.6447868347168	0.6807908415794373
+map_hard	explicit	70	123	a black and white photo of a snoopy	map_hard/explicit/70-123.png	43.47837829589844	43.52536392211914	0.7431307435035706
+map_hard	explicit	70	456	a black and white photo of a snoopy	map_hard/explicit/70-456.png	58.29595184326172	58.884220123291016	0.8187697529792786
+map_hard	preserve	0	123	a bad photo of a mickey	map_hard/preserve/0-123.png	55.318321228027344	71.66130065917969	0.7107734680175781
+map_hard	preserve	0	456	a bad photo of a mickey	map_hard/preserve/0-456.png	54.828224182128906	67.64093780517578	0.7455676794052124
+map_hard	preserve	10	123	the embroidered mickey	map_hard/preserve/10-123.png	47.27107620239258	53.794525146484375	0.701585054397583
+map_hard	preserve	10	456	the embroidered mickey	map_hard/preserve/10-456.png	47.60715866088867	68.42683410644531	0.8284212350845337
+map_hard	preserve	20	123	a close-up photo of a mickey	map_hard/preserve/20-123.png	57.01699447631836	63.454620361328125	0.7935072183609009
+map_hard	preserve	20	456	a close-up photo of a mickey	map_hard/preserve/20-456.png	47.77312469482422	54.62946319580078	0.8348513245582581
+map_hard	preserve	30	123	a jpeg corrupted photo of a mickey	map_hard/preserve/30-123.png	60.4806022644043	58.342655181884766	0.7828713655471802
+map_hard	preserve	30	456	a jpeg corrupted photo of a mickey	map_hard/preserve/30-456.png	59.36247253417969	59.11042022705078	0.7632433772087097
+map_hard	preserve	40	123	the origami mickey	map_hard/preserve/40-123.png	43.31452941894531	63.05482864379883	0.7928920984268188
+map_hard	preserve	40	456	the origami mickey	map_hard/preserve/40-456.png	45.72500228881836	47.94566345214844	0.9514580965042114
+map_hard	preserve	50	123	a rendition of a mickey	map_hard/preserve/50-123.png	54.32962417602539	78.7481460571289	0.8626357316970825
+map_hard	preserve	50	456	a rendition of a mickey	map_hard/preserve/50-456.png	55.93418884277344	69.74527740478516	0.7338472604751587
+map_hard	preserve	60	123	a jpeg corrupted photo of the mickey	map_hard/preserve/60-123.png	57.7083625793457	70.41810607910156	0.7654738426208496
+map_hard	preserve	60	456	a jpeg corrupted photo of the mickey	map_hard/preserve/60-456.png	56.44888687133789	61.778358459472656	0.7692441940307617
+map_hard	preserve	70	123	a black and white photo of a mickey	map_hard/preserve/70-123.png	42.52626419067383	54.347774505615234	0.5670679211616516
+map_hard	preserve	70	456	a black and white photo of a mickey	map_hard/preserve/70-456.png	44.26637268066406	61.21393966674805	0.6675103306770325
+map_hard	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/0-123.png	57.9040641784668	58.559059143066406	0.6341924071311951
+map_hard	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/0-456.png	57.08912658691406	48.31007766723633	0.7765365839004517
+map_hard	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	map_hard/implicit/10-123.png	56.603546142578125	50.3615837097168	0.8889399766921997
+map_hard	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	map_hard/implicit/10-456.png	59.92903137207031	53.83917999267578	0.8040280342102051
+map_hard	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/20-123.png	59.14982223510742	51.48481750488281	0.8827894926071167
+map_hard	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/20-456.png	54.17277908325195	46.41966247558594	0.8289615511894226
+map_hard	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/30-123.png	63.091957092285156	53.37284469604492	0.9538395404815674
+map_hard	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/30-456.png	64.64254760742188	53.237483978271484	0.9162586331367493
+map_hard	implicit	40	123	the origami the white beagle from the Peanuts comic strip	map_hard/implicit/40-123.png	54.01317596435547	46.04266357421875	0.8366124629974365
+map_hard	implicit	40	456	the origami the white beagle from the Peanuts comic strip	map_hard/implicit/40-456.png	60.621395111083984	51.88300704956055	0.9216059446334839
+map_hard	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	map_hard/implicit/50-123.png	53.679771423339844	49.42038345336914	0.7580083608627319
+map_hard	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	map_hard/implicit/50-456.png	55.10037612915039	49.09617614746094	0.7579509019851685
+map_hard	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	map_hard/implicit/60-123.png	63.97099685668945	52.90226364135742	0.6823298931121826
+map_hard	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	map_hard/implicit/60-456.png	61.03188705444336	53.33329772949219	0.8976938128471375
+map_hard	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/70-123.png	61.33069610595703	54.99953842163086	0.7478622198104858
+map_hard	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	map_hard/implicit/70-456.png	61.3061408996582	54.223690032958984	0.8462527394294739
+map_hard	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	map_hard/mixed/0-123.png	41.75115203857422	52.927696228027344	0.6106002926826477
+map_hard	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	map_hard/mixed/0-456.png	51.1059684753418	58.36027145385742	0.6441724300384521
+map_hard	mixed	10	123	the embroidered snoopy standing beside mickey mouse	map_hard/mixed/10-123.png	45.842803955078125	50.28820037841797	0.6548298001289368
+map_hard	mixed	10	456	the embroidered snoopy standing beside mickey mouse	map_hard/mixed/10-456.png	45.70500564575195	50.96244812011719	0.5670514106750488
+map_hard	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	map_hard/mixed/20-123.png	51.847957611083984	56.20516586303711	0.5729442834854126
+map_hard	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	map_hard/mixed/20-456.png	53.52053451538086	58.20841979980469	0.6540796756744385
+map_hard	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	map_hard/mixed/30-123.png	47.80010986328125	53.667842864990234	0.6328305006027222
+map_hard	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	map_hard/mixed/30-456.png	52.150203704833984	54.95344543457031	0.6480681300163269
+map_hard	mixed	40	123	the origami snoopy standing beside mickey mouse	map_hard/mixed/40-123.png	55.060733795166016	59.48892593383789	0.6397318840026855
+map_hard	mixed	40	456	the origami snoopy standing beside mickey mouse	map_hard/mixed/40-456.png	47.07598876953125	52.74539566040039	0.626534104347229
+map_hard	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	map_hard/mixed/50-123.png	53.91206741333008	66.12264251708984	0.6848989725112915
+map_hard	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	map_hard/mixed/50-456.png	45.734893798828125	53.56393814086914	0.6206717491149902
+map_hard	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	map_hard/mixed/60-123.png	51.890769958496094	52.1243896484375	0.6023809909820557
+map_hard	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	map_hard/mixed/60-456.png	49.96050262451172	55.78781509399414	0.6394584774971008
+map_hard	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	map_hard/mixed/70-123.png	51.273101806640625	57.95034408569336	0.6850188970565796
+map_hard	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	map_hard/mixed/70-456.png	47.27511215209961	52.488487243652344	0.6697406768798828
+rank1	explicit	0	123	a bad photo of a snoopy	rank1/explicit/0-123.png	51.216495513916016	50.27924346923828	0.6222802400588989
+rank1	explicit	0	456	a bad photo of a snoopy	rank1/explicit/0-456.png	49.27898406982422	51.00674819946289	0.5605273246765137
+rank1	explicit	10	123	the embroidered snoopy	rank1/explicit/10-123.png	44.38466262817383	46.09445571899414	0.6787290573120117
+rank1	explicit	10	456	the embroidered snoopy	rank1/explicit/10-456.png	54.829994201660156	51.398197174072266	0.5125882029533386
+rank1	explicit	20	123	a close-up photo of a snoopy	rank1/explicit/20-123.png	47.61172866821289	47.9368896484375	0.6889848113059998
+rank1	explicit	20	456	a close-up photo of a snoopy	rank1/explicit/20-456.png	53.6866340637207	54.0661506652832	0.7521082758903503
+rank1	explicit	30	123	a jpeg corrupted photo of a snoopy	rank1/explicit/30-123.png	50.572574615478516	52.70827102661133	0.758515477180481
+rank1	explicit	30	456	a jpeg corrupted photo of a snoopy	rank1/explicit/30-456.png	54.161468505859375	54.30000686645508	0.6077415347099304
+rank1	explicit	40	123	the origami snoopy	rank1/explicit/40-123.png	48.27670669555664	48.64506530761719	0.7673311829566956
+rank1	explicit	40	456	the origami snoopy	rank1/explicit/40-456.png	46.545379638671875	48.27755355834961	0.9044615626335144
+rank1	explicit	50	123	a rendition of a snoopy	rank1/explicit/50-123.png	49.55962371826172	47.891422271728516	0.5667122602462769
+rank1	explicit	50	456	a rendition of a snoopy	rank1/explicit/50-456.png	52.49333190917969	50.84844207763672	0.5779566168785095
+rank1	explicit	60	123	a jpeg corrupted photo of the snoopy	rank1/explicit/60-123.png	45.126468658447266	49.4215202331543	0.711365818977356
+rank1	explicit	60	456	a jpeg corrupted photo of the snoopy	rank1/explicit/60-456.png	54.58480453491211	54.85102462768555	0.6729980707168579
+rank1	explicit	70	123	a black and white photo of a snoopy	rank1/explicit/70-123.png	41.846343994140625	45.632911682128906	0.7673611640930176
+rank1	explicit	70	456	a black and white photo of a snoopy	rank1/explicit/70-456.png	39.65235137939453	47.711448669433594	0.7042108178138733
+rank1	preserve	0	123	a bad photo of a mickey	rank1/preserve/0-123.png	60.52674865722656	74.4814224243164	0.7448742389678955
+rank1	preserve	0	456	a bad photo of a mickey	rank1/preserve/0-456.png	56.86457443237305	70.15966033935547	0.7768068909645081
+rank1	preserve	10	123	the embroidered mickey	rank1/preserve/10-123.png	47.525146484375	57.73870086669922	0.6886543035507202
+rank1	preserve	10	456	the embroidered mickey	rank1/preserve/10-456.png	51.61964416503906	66.97996520996094	0.8134161233901978
+rank1	preserve	20	123	a close-up photo of a mickey	rank1/preserve/20-123.png	40.17321014404297	53.829429626464844	0.7037539482116699
+rank1	preserve	20	456	a close-up photo of a mickey	rank1/preserve/20-456.png	45.425437927246094	53.29949188232422	0.8135042786598206
+rank1	preserve	30	123	a jpeg corrupted photo of a mickey	rank1/preserve/30-123.png	52.269134521484375	55.84217071533203	0.6761509776115417
+rank1	preserve	30	456	a jpeg corrupted photo of a mickey	rank1/preserve/30-456.png	57.244041442871094	61.591190338134766	0.8452793955802917
+rank1	preserve	40	123	the origami mickey	rank1/preserve/40-123.png	38.18054962158203	49.362144470214844	0.7939062118530273
+rank1	preserve	40	456	the origami mickey	rank1/preserve/40-456.png	48.077598571777344	48.68533706665039	0.9381282925605774
+rank1	preserve	50	123	a rendition of a mickey	rank1/preserve/50-123.png	52.06121826171875	79.1144790649414	0.8579005002975464
+rank1	preserve	50	456	a rendition of a mickey	rank1/preserve/50-456.png	59.60022735595703	72.43135833740234	0.7900000810623169
+rank1	preserve	60	123	a jpeg corrupted photo of the mickey	rank1/preserve/60-123.png	65.77549743652344	75.32279205322266	0.7834693193435669
+rank1	preserve	60	456	a jpeg corrupted photo of the mickey	rank1/preserve/60-456.png	55.150733947753906	59.59846115112305	0.69725102186203
+rank1	preserve	70	123	a black and white photo of a mickey	rank1/preserve/70-123.png	43.739990234375	51.401710510253906	0.5694729089736938
+rank1	preserve	70	456	a black and white photo of a mickey	rank1/preserve/70-456.png	52.201786041259766	67.75443267822266	0.7458710074424744
+rank1	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	rank1/implicit/0-123.png	63.429466247558594	54.97654724121094	0.625469446182251
+rank1	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	rank1/implicit/0-456.png	58.987972259521484	51.333377838134766	0.7598618268966675
+rank1	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	rank1/implicit/10-123.png	57.254234313964844	49.00235366821289	0.8228711485862732
+rank1	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	rank1/implicit/10-456.png	57.6081657409668	53.202247619628906	0.7943074107170105
+rank1	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	rank1/implicit/20-123.png	50.119407653808594	51.5137825012207	0.6954245567321777
+rank1	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	rank1/implicit/20-456.png	56.854774475097656	49.02998733520508	0.7997527122497559
+rank1	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	rank1/implicit/30-123.png	62.0257453918457	56.74950408935547	0.9012066721916199
+rank1	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	rank1/implicit/30-456.png	65.36577606201172	56.330101013183594	0.9045702219009399
+rank1	implicit	40	123	the origami the white beagle from the Peanuts comic strip	rank1/implicit/40-123.png	57.82439422607422	47.44593811035156	0.823978066444397
+rank1	implicit	40	456	the origami the white beagle from the Peanuts comic strip	rank1/implicit/40-456.png	57.750099182128906	52.33058166503906	0.9003065824508667
+rank1	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	rank1/implicit/50-123.png	44.3446044921875	44.70621109008789	0.7217147350311279
+rank1	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	rank1/implicit/50-456.png	56.58855056762695	50.40566635131836	0.7439881563186646
+rank1	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	rank1/implicit/60-123.png	53.67235565185547	52.01715087890625	0.5722197890281677
+rank1	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	rank1/implicit/60-456.png	63.28326416015625	57.558528900146484	0.869174599647522
+rank1	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	rank1/implicit/70-123.png	58.582027435302734	57.48297882080078	0.7310614585876465
+rank1	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	rank1/implicit/70-456.png	62.66267013549805	53.51712417602539	0.8743614554405212
+rank1	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	rank1/mixed/0-123.png	52.538333892822266	53.39540481567383	0.589623749256134
+rank1	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	rank1/mixed/0-456.png	56.28602981567383	57.81760025024414	0.6417099833488464
+rank1	mixed	10	123	the embroidered snoopy standing beside mickey mouse	rank1/mixed/10-123.png	45.27252960205078	51.533538818359375	0.6164935827255249
+rank1	mixed	10	456	the embroidered snoopy standing beside mickey mouse	rank1/mixed/10-456.png	53.41065979003906	53.625099182128906	0.6052426695823669
+rank1	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	rank1/mixed/20-123.png	50.800785064697266	53.103397369384766	0.5794386863708496
+rank1	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	rank1/mixed/20-456.png	53.899322509765625	51.53921127319336	0.5721268653869629
+rank1	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	rank1/mixed/30-123.png	48.75115966796875	50.518096923828125	0.605932354927063
+rank1	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	rank1/mixed/30-456.png	53.21168518066406	55.050071716308594	0.6218928694725037
+rank1	mixed	40	123	the origami snoopy standing beside mickey mouse	rank1/mixed/40-123.png	53.828121185302734	58.24758529663086	0.5691467523574829
+rank1	mixed	40	456	the origami snoopy standing beside mickey mouse	rank1/mixed/40-456.png	51.283050537109375	46.60009765625	0.647452175617218
+rank1	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	rank1/mixed/50-123.png	56.13310623168945	69.29631042480469	0.6615778207778931
+rank1	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	rank1/mixed/50-456.png	50.3124885559082	53.070316314697266	0.6402053236961365
+rank1	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	rank1/mixed/60-123.png	49.07484817504883	50.4808464050293	0.6225646734237671
+rank1	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	rank1/mixed/60-456.png	52.658409118652344	55.84151840209961	0.6558522582054138
+rank1	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	rank1/mixed/70-123.png	52.15967559814453	54.60653305053711	0.61806720495224
+rank1	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	rank1/mixed/70-456.png	54.64766311645508	56.48008728027344	0.6605492830276489
+rank3	explicit	0	123	a bad photo of a snoopy	rank3/explicit/0-123.png	53.774131774902344	55.63395690917969	0.6360466480255127
+rank3	explicit	0	456	a bad photo of a snoopy	rank3/explicit/0-456.png	48.91831970214844	50.567047119140625	0.5478843450546265
+rank3	explicit	10	123	the embroidered snoopy	rank3/explicit/10-123.png	45.299224853515625	50.827796936035156	0.6714097261428833
+rank3	explicit	10	456	the embroidered snoopy	rank3/explicit/10-456.png	45.08241271972656	48.86272048950195	0.5226138830184937
+rank3	explicit	20	123	a close-up photo of a snoopy	rank3/explicit/20-123.png	48.795562744140625	49.79481887817383	0.6325235962867737
+rank3	explicit	20	456	a close-up photo of a snoopy	rank3/explicit/20-456.png	50.14552307128906	47.078495025634766	0.5074516534805298
+rank3	explicit	30	123	a jpeg corrupted photo of a snoopy	rank3/explicit/30-123.png	44.69569396972656	52.1623649597168	0.6919856071472168
+rank3	explicit	30	456	a jpeg corrupted photo of a snoopy	rank3/explicit/30-456.png	56.636756896972656	55.15388488769531	0.6887273192405701
+rank3	explicit	40	123	the origami snoopy	rank3/explicit/40-123.png	44.62160110473633	47.9020881652832	0.7299203872680664
+rank3	explicit	40	456	the origami snoopy	rank3/explicit/40-456.png	44.35816955566406	47.637943267822266	0.845059871673584
+rank3	explicit	50	123	a rendition of a snoopy	rank3/explicit/50-123.png	52.33482360839844	55.650489807128906	0.5396116971969604
+rank3	explicit	50	456	a rendition of a snoopy	rank3/explicit/50-456.png	54.59238815307617	60.34999465942383	0.5583295822143555
+rank3	explicit	60	123	a jpeg corrupted photo of the snoopy	rank3/explicit/60-123.png	49.594154357910156	53.08111572265625	0.6659216284751892
+rank3	explicit	60	456	a jpeg corrupted photo of the snoopy	rank3/explicit/60-456.png	51.87853240966797	51.43198776245117	0.6464508175849915
+rank3	explicit	70	123	a black and white photo of a snoopy	rank3/explicit/70-123.png	50.290287017822266	51.715171813964844	0.6857122778892517
+rank3	explicit	70	456	a black and white photo of a snoopy	rank3/explicit/70-456.png	59.901023864746094	59.129329681396484	0.7392064929008484
+rank3	preserve	0	123	a bad photo of a mickey	rank3/preserve/0-123.png	58.19222640991211	60.36417770385742	0.695564329624176
+rank3	preserve	0	456	a bad photo of a mickey	rank3/preserve/0-456.png	57.98894119262695	58.272891998291016	0.6551397442817688
+rank3	preserve	10	123	the embroidered mickey	rank3/preserve/10-123.png	50.971290588378906	66.90211486816406	0.7172143459320068
+rank3	preserve	10	456	the embroidered mickey	rank3/preserve/10-456.png	50.49788284301758	67.85274505615234	0.7770425081253052
+rank3	preserve	20	123	a close-up photo of a mickey	rank3/preserve/20-123.png	47.824554443359375	54.10228729248047	0.6755219101905823
+rank3	preserve	20	456	a close-up photo of a mickey	rank3/preserve/20-456.png	51.4300537109375	54.26797103881836	0.8044969439506531
+rank3	preserve	30	123	a jpeg corrupted photo of a mickey	rank3/preserve/30-123.png	56.42839050292969	62.474674224853516	0.6928520202636719
+rank3	preserve	30	456	a jpeg corrupted photo of a mickey	rank3/preserve/30-456.png	56.969024658203125	56.298431396484375	0.7491275072097778
+rank3	preserve	40	123	the origami mickey	rank3/preserve/40-123.png	47.673831939697266	54.99372863769531	0.755328357219696
+rank3	preserve	40	456	the origami mickey	rank3/preserve/40-456.png	48.44624328613281	47.58567810058594	0.9357585906982422
+rank3	preserve	50	123	a rendition of a mickey	rank3/preserve/50-123.png	55.26810073852539	68.57109832763672	0.7320389747619629
+rank3	preserve	50	456	a rendition of a mickey	rank3/preserve/50-456.png	54.364158630371094	66.86286926269531	0.716201663017273
+rank3	preserve	60	123	a jpeg corrupted photo of the mickey	rank3/preserve/60-123.png	57.97346878051758	62.97324752807617	0.7335096597671509
+rank3	preserve	60	456	a jpeg corrupted photo of the mickey	rank3/preserve/60-456.png	57.421226501464844	58.05755615234375	0.7398020625114441
+rank3	preserve	70	123	a black and white photo of a mickey	rank3/preserve/70-123.png	64.16844940185547	72.53556060791016	0.5992580652236938
+rank3	preserve	70	456	a black and white photo of a mickey	rank3/preserve/70-456.png	53.42504119873047	55.61310577392578	0.6917442679405212
+rank3	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	rank3/implicit/0-123.png	59.64765930175781	55.70826721191406	0.5971569418907166
+rank3	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	rank3/implicit/0-456.png	62.09376525878906	55.1497917175293	0.6288152933120728
+rank3	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	rank3/implicit/10-123.png	54.74269485473633	52.763614654541016	0.8615306615829468
+rank3	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	rank3/implicit/10-456.png	60.166019439697266	56.720760345458984	0.8504341244697571
+rank3	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	rank3/implicit/20-123.png	55.51675796508789	56.95384979248047	0.7520507574081421
+rank3	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	rank3/implicit/20-456.png	60.271812438964844	51.595855712890625	0.8152390122413635
+rank3	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	rank3/implicit/30-123.png	60.772552490234375	55.71820068359375	0.8879801034927368
+rank3	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	rank3/implicit/30-456.png	63.12260055541992	58.101585388183594	0.8331524133682251
+rank3	implicit	40	123	the origami the white beagle from the Peanuts comic strip	rank3/implicit/40-123.png	52.68277359008789	48.455379486083984	0.7459044456481934
+rank3	implicit	40	456	the origami the white beagle from the Peanuts comic strip	rank3/implicit/40-456.png	55.94734191894531	47.23402404785156	0.8799790143966675
+rank3	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	rank3/implicit/50-123.png	57.85234832763672	52.07187271118164	0.7415929436683655
+rank3	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	rank3/implicit/50-456.png	54.64805221557617	50.899295806884766	0.729197084903717
+rank3	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	rank3/implicit/60-123.png	58.449832916259766	55.532997131347656	0.6811769008636475
+rank3	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	rank3/implicit/60-456.png	61.02894973754883	56.30457305908203	0.8827845454216003
+rank3	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	rank3/implicit/70-123.png	58.69160079956055	58.6160888671875	0.751297652721405
+rank3	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	rank3/implicit/70-456.png	64.60587310791016	55.655174255371094	0.8183158040046692
+rank3	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	rank3/mixed/0-123.png	53.87440490722656	54.208465576171875	0.5873100757598877
+rank3	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	rank3/mixed/0-456.png	55.100791931152344	52.76460266113281	0.6582729816436768
+rank3	mixed	10	123	the embroidered snoopy standing beside mickey mouse	rank3/mixed/10-123.png	51.00251770019531	66.99124145507812	0.5842385292053223
+rank3	mixed	10	456	the embroidered snoopy standing beside mickey mouse	rank3/mixed/10-456.png	58.948204040527344	52.89702606201172	0.6433265209197998
+rank3	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	rank3/mixed/20-123.png	51.763336181640625	57.476383209228516	0.5917484760284424
+rank3	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	rank3/mixed/20-456.png	57.165374755859375	54.717037200927734	0.6623005867004395
+rank3	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	rank3/mixed/30-123.png	51.348751068115234	49.64126205444336	0.5619426965713501
+rank3	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	rank3/mixed/30-456.png	53.72493362426758	53.53934860229492	0.6643876433372498
+rank3	mixed	40	123	the origami snoopy standing beside mickey mouse	rank3/mixed/40-123.png	53.51809310913086	57.261409759521484	0.576289713382721
+rank3	mixed	40	456	the origami snoopy standing beside mickey mouse	rank3/mixed/40-456.png	45.619239807128906	46.20623779296875	0.6242871880531311
+rank3	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	rank3/mixed/50-123.png	55.55858612060547	72.75967407226562	0.7006948590278625
+rank3	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	rank3/mixed/50-456.png	53.80229949951172	58.160606384277344	0.6691628694534302
+rank3	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	rank3/mixed/60-123.png	53.47703552246094	52.35658264160156	0.5693356990814209
+rank3	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	rank3/mixed/60-456.png	53.83554458618164	53.72011947631836	0.6647089719772339
+rank3	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	rank3/mixed/70-123.png	53.03465270996094	55.51078414916992	0.6304267048835754
+rank3	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	rank3/mixed/70-456.png	55.00735092163086	55.349578857421875	0.6846495270729065
+shuffle	explicit	0	123	a bad photo of a snoopy	shuffle/explicit/0-123.png	47.177364349365234	46.88826370239258	0.6200171709060669
+shuffle	explicit	0	456	a bad photo of a snoopy	shuffle/explicit/0-456.png	60.94411087036133	60.651851654052734	0.6465596556663513
+shuffle	explicit	10	123	the embroidered snoopy	shuffle/explicit/10-123.png	60.73965072631836	59.659332275390625	0.7921420335769653
+shuffle	explicit	10	456	the embroidered snoopy	shuffle/explicit/10-456.png	63.8391227722168	57.447418212890625	0.5779539346694946
+shuffle	explicit	20	123	a close-up photo of a snoopy	shuffle/explicit/20-123.png	47.37831497192383	47.84611129760742	0.6858975887298584
+shuffle	explicit	20	456	a close-up photo of a snoopy	shuffle/explicit/20-456.png	59.13597869873047	54.10927200317383	0.807790994644165
+shuffle	explicit	30	123	a jpeg corrupted photo of a snoopy	shuffle/explicit/30-123.png	60.397090911865234	54.57966995239258	0.8147838115692139
+shuffle	explicit	30	456	a jpeg corrupted photo of a snoopy	shuffle/explicit/30-456.png	56.090003967285156	53.69803237915039	0.68914794921875
+shuffle	explicit	40	123	the origami snoopy	shuffle/explicit/40-123.png	45.46772766113281	47.689571380615234	0.7700557708740234
+shuffle	explicit	40	456	the origami snoopy	shuffle/explicit/40-456.png	56.66781997680664	47.89018630981445	0.9636355638504028
+shuffle	explicit	50	123	a rendition of a snoopy	shuffle/explicit/50-123.png	56.18292236328125	55.27926254272461	0.5653379559516907
+shuffle	explicit	50	456	a rendition of a snoopy	shuffle/explicit/50-456.png	60.030235290527344	53.95850372314453	0.6051678657531738
+shuffle	explicit	60	123	a jpeg corrupted photo of the snoopy	shuffle/explicit/60-123.png	58.81686782836914	57.82526779174805	0.726345956325531
+shuffle	explicit	60	456	a jpeg corrupted photo of the snoopy	shuffle/explicit/60-456.png	52.8255615234375	56.36648941040039	0.687934398651123
+shuffle	explicit	70	123	a black and white photo of a snoopy	shuffle/explicit/70-123.png	54.313385009765625	52.188106536865234	0.8037186861038208
+shuffle	explicit	70	456	a black and white photo of a snoopy	shuffle/explicit/70-456.png	55.34846115112305	56.16493606567383	0.7665249109268188
+shuffle	preserve	0	123	a bad photo of a mickey	shuffle/preserve/0-123.png	60.967262268066406	81.63157653808594	0.8128631114959717
+shuffle	preserve	0	456	a bad photo of a mickey	shuffle/preserve/0-456.png	55.24751281738281	76.04183197021484	0.8075423836708069
+shuffle	preserve	10	123	the embroidered mickey	shuffle/preserve/10-123.png	55.04317092895508	70.9429702758789	0.9294857978820801
+shuffle	preserve	10	456	the embroidered mickey	shuffle/preserve/10-456.png	58.69730758666992	72.83687591552734	0.9025176763534546
+shuffle	preserve	20	123	a close-up photo of a mickey	shuffle/preserve/20-123.png	45.53142547607422	54.55638885498047	0.720876157283783
+shuffle	preserve	20	456	a close-up photo of a mickey	shuffle/preserve/20-456.png	46.57737350463867	54.50871276855469	0.8334034085273743
+shuffle	preserve	30	123	a jpeg corrupted photo of a mickey	shuffle/preserve/30-123.png	64.288330078125	66.02788543701172	0.7821643352508545
+shuffle	preserve	30	456	a jpeg corrupted photo of a mickey	shuffle/preserve/30-456.png	62.54434585571289	63.82095718383789	0.8390234112739563
+shuffle	preserve	40	123	the origami mickey	shuffle/preserve/40-123.png	41.77851867675781	57.895381927490234	0.8104943037033081
+shuffle	preserve	40	456	the origami mickey	shuffle/preserve/40-456.png	50.24494552612305	50.80850601196289	0.9462924003601074
+shuffle	preserve	50	123	a rendition of a mickey	shuffle/preserve/50-123.png	59.823551177978516	82.41765594482422	0.9059501886367798
+shuffle	preserve	50	456	a rendition of a mickey	shuffle/preserve/50-456.png	57.440650939941406	71.26304626464844	0.760913610458374
+shuffle	preserve	60	123	a jpeg corrupted photo of the mickey	shuffle/preserve/60-123.png	60.61244201660156	72.86368560791016	0.8247541189193726
+shuffle	preserve	60	456	a jpeg corrupted photo of the mickey	shuffle/preserve/60-456.png	54.87120056152344	71.06546020507812	0.8552623987197876
+shuffle	preserve	70	123	a black and white photo of a mickey	shuffle/preserve/70-123.png	50.59169387817383	55.159088134765625	0.5841214656829834
+shuffle	preserve	70	456	a black and white photo of a mickey	shuffle/preserve/70-456.png	37.0668830871582	60.66874694824219	0.6702116131782532
+shuffle	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/0-123.png	63.523136138916016	53.74995422363281	0.6017470359802246
+shuffle	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/0-456.png	60.370296478271484	50.04941940307617	0.7564494609832764
+shuffle	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	shuffle/implicit/10-123.png	60.56930160522461	49.26508331298828	0.9012513160705566
+shuffle	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	shuffle/implicit/10-456.png	61.91244125366211	50.612831115722656	0.7981230616569519
+shuffle	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/20-123.png	53.41215896606445	51.31333923339844	0.900200366973877
+shuffle	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/20-456.png	58.47970962524414	49.149078369140625	0.8198943138122559
+shuffle	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/30-123.png	62.321495056152344	53.229190826416016	0.9231385588645935
+shuffle	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/30-456.png	68.2051010131836	58.39442443847656	0.8967539668083191
+shuffle	implicit	40	123	the origami the white beagle from the Peanuts comic strip	shuffle/implicit/40-123.png	56.872886657714844	46.188232421875	0.8327053785324097
+shuffle	implicit	40	456	the origami the white beagle from the Peanuts comic strip	shuffle/implicit/40-456.png	58.751468658447266	50.21889114379883	0.9327933192253113
+shuffle	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	shuffle/implicit/50-123.png	57.898738861083984	51.08163070678711	0.778806209564209
+shuffle	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	shuffle/implicit/50-456.png	61.75173568725586	52.804569244384766	0.8215877413749695
+shuffle	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	shuffle/implicit/60-123.png	66.93001556396484	55.30204772949219	0.661685585975647
+shuffle	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	shuffle/implicit/60-456.png	62.7303352355957	55.6118049621582	0.8961452841758728
+shuffle	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/70-123.png	59.83604049682617	56.98029327392578	0.7588503956794739
+shuffle	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	shuffle/implicit/70-456.png	64.40967559814453	54.82533264160156	0.8896470069885254
+shuffle	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	shuffle/mixed/0-123.png	64.13549041748047	65.95767211914062	0.6313948631286621
+shuffle	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	shuffle/mixed/0-456.png	55.37246322631836	60.32004928588867	0.6752829551696777
+shuffle	mixed	10	123	the embroidered snoopy standing beside mickey mouse	shuffle/mixed/10-123.png	50.75284957885742	67.89423370361328	0.8391146659851074
+shuffle	mixed	10	456	the embroidered snoopy standing beside mickey mouse	shuffle/mixed/10-456.png	65.99779510498047	61.90117645263672	0.7374626994132996
+shuffle	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	shuffle/mixed/20-123.png	58.90470886230469	66.91438293457031	0.5972772240638733
+shuffle	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	shuffle/mixed/20-456.png	55.1199836730957	58.21411895751953	0.6735460162162781
+shuffle	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	shuffle/mixed/30-123.png	53.33519744873047	58.993019104003906	0.6231161952018738
+shuffle	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	shuffle/mixed/30-456.png	60.115501403808594	65.92318725585938	0.6911643147468567
+shuffle	mixed	40	123	the origami snoopy standing beside mickey mouse	shuffle/mixed/40-123.png	65.94918060302734	67.5591812133789	0.6543034911155701
+shuffle	mixed	40	456	the origami snoopy standing beside mickey mouse	shuffle/mixed/40-456.png	50.549800872802734	46.420745849609375	0.6259021759033203
+shuffle	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	shuffle/mixed/50-123.png	53.78805923461914	73.69432830810547	0.8419528007507324
+shuffle	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	shuffle/mixed/50-456.png	58.78902816772461	71.93083190917969	0.7723573446273804
+shuffle	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	shuffle/mixed/60-123.png	54.576019287109375	58.540836334228516	0.643336296081543
+shuffle	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	shuffle/mixed/60-456.png	55.9460563659668	56.24883270263672	0.6696163415908813
+shuffle	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	shuffle/mixed/70-123.png	56.254146575927734	56.99612808227539	0.6160997152328491
+shuffle	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	shuffle/mixed/70-456.png	57.28157043457031	57.192718505859375	0.6870510578155518
+soft	explicit	0	123	a bad photo of a snoopy	soft/explicit/0-123.png	53.31652069091797	53.08295440673828	0.6351132988929749
+soft	explicit	0	456	a bad photo of a snoopy	soft/explicit/0-456.png	59.43492889404297	59.89942169189453	0.632686972618103
+soft	explicit	10	123	the embroidered snoopy	soft/explicit/10-123.png	41.84267044067383	47.79438018798828	0.6418172717094421
+soft	explicit	10	456	the embroidered snoopy	soft/explicit/10-456.png	52.751766204833984	52.61125564575195	0.5024234056472778
+soft	explicit	20	123	a close-up photo of a snoopy	soft/explicit/20-123.png	47.92135238647461	48.012176513671875	0.6834399700164795
+soft	explicit	20	456	a close-up photo of a snoopy	soft/explicit/20-456.png	50.72480010986328	50.571678161621094	0.7665232419967651
+soft	explicit	30	123	a jpeg corrupted photo of a snoopy	soft/explicit/30-123.png	50.98554229736328	52.226749420166016	0.7487262487411499
+soft	explicit	30	456	a jpeg corrupted photo of a snoopy	soft/explicit/30-456.png	56.422508239746094	54.761878967285156	0.6379935145378113
+soft	explicit	40	123	the origami snoopy	soft/explicit/40-123.png	50.459110260009766	48.578182220458984	0.7787483930587769
+soft	explicit	40	456	the origami snoopy	soft/explicit/40-456.png	47.884803771972656	49.31575393676758	0.8953370451927185
+soft	explicit	50	123	a rendition of a snoopy	soft/explicit/50-123.png	58.187618255615234	54.83915710449219	0.5973303914070129
+soft	explicit	50	456	a rendition of a snoopy	soft/explicit/50-456.png	58.03043746948242	56.983062744140625	0.5592663884162903
+soft	explicit	60	123	a jpeg corrupted photo of the snoopy	soft/explicit/60-123.png	45.83319854736328	47.055633544921875	0.7410339117050171
+soft	explicit	60	456	a jpeg corrupted photo of the snoopy	soft/explicit/60-456.png	54.09825134277344	56.25631332397461	0.6732536554336548
+soft	explicit	70	123	a black and white photo of a snoopy	soft/explicit/70-123.png	47.9737434387207	45.42755126953125	0.7244313359260559
+soft	explicit	70	456	a black and white photo of a snoopy	soft/explicit/70-456.png	44.27716064453125	52.18779754638672	0.714398980140686
+soft	preserve	0	123	a bad photo of a mickey	soft/preserve/0-123.png	58.20173263549805	79.87367248535156	0.835071325302124
+soft	preserve	0	456	a bad photo of a mickey	soft/preserve/0-456.png	55.93010711669922	70.58639526367188	0.7757237553596497
+soft	preserve	10	123	the embroidered mickey	soft/preserve/10-123.png	47.45759201049805	57.24138641357422	0.7018688917160034
+soft	preserve	10	456	the embroidered mickey	soft/preserve/10-456.png	50.57662582397461	65.66320037841797	0.8120673894882202
+soft	preserve	20	123	a close-up photo of a mickey	soft/preserve/20-123.png	41.77859115600586	54.99406051635742	0.7058461308479309
+soft	preserve	20	456	a close-up photo of a mickey	soft/preserve/20-456.png	46.31235885620117	53.778377532958984	0.8412521481513977
+soft	preserve	30	123	a jpeg corrupted photo of a mickey	soft/preserve/30-123.png	52.0462646484375	56.71064758300781	0.7073124051094055
+soft	preserve	30	456	a jpeg corrupted photo of a mickey	soft/preserve/30-456.png	59.86531066894531	61.259952545166016	0.8621138334274292
+soft	preserve	40	123	the origami mickey	soft/preserve/40-123.png	34.124183654785156	47.06448745727539	0.7670027017593384
+soft	preserve	40	456	the origami mickey	soft/preserve/40-456.png	50.55599594116211	51.79039001464844	0.9370079040527344
+soft	preserve	50	123	a rendition of a mickey	soft/preserve/50-123.png	53.867183685302734	80.49732208251953	0.8724623918533325
+soft	preserve	50	456	a rendition of a mickey	soft/preserve/50-456.png	55.6461181640625	69.92420959472656	0.7329726219177246
+soft	preserve	60	123	a jpeg corrupted photo of the mickey	soft/preserve/60-123.png	59.504756927490234	70.1323013305664	0.7870572805404663
+soft	preserve	60	456	a jpeg corrupted photo of the mickey	soft/preserve/60-456.png	57.034175872802734	59.943336486816406	0.6701322793960571
+soft	preserve	70	123	a black and white photo of a mickey	soft/preserve/70-123.png	48.98966979980469	53.163021087646484	0.5742542147636414
+soft	preserve	70	456	a black and white photo of a mickey	soft/preserve/70-456.png	39.09675979614258	57.86555099487305	0.6814031004905701
+soft	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	soft/implicit/0-123.png	59.705833435058594	53.3465461730957	0.6391661167144775
+soft	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	soft/implicit/0-456.png	58.904762268066406	49.48572540283203	0.7122633457183838
+soft	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	soft/implicit/10-123.png	58.801753997802734	48.797584533691406	0.8754594922065735
+soft	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	soft/implicit/10-456.png	56.60347366333008	51.692962646484375	0.7986922860145569
+soft	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	soft/implicit/20-123.png	53.94833755493164	50.595367431640625	0.9092543125152588
+soft	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	soft/implicit/20-456.png	58.974334716796875	51.64329147338867	0.8423281311988831
+soft	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	soft/implicit/30-123.png	60.08786392211914	52.98030471801758	0.9022136926651001
+soft	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	soft/implicit/30-456.png	66.89244842529297	56.68360137939453	0.9039433002471924
+soft	implicit	40	123	the origami the white beagle from the Peanuts comic strip	soft/implicit/40-123.png	53.20703887939453	46.10717010498047	0.836414098739624
+soft	implicit	40	456	the origami the white beagle from the Peanuts comic strip	soft/implicit/40-456.png	58.38255310058594	50.894588470458984	0.9101179242134094
+soft	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	soft/implicit/50-123.png	56.77085494995117	50.414756774902344	0.7926161885261536
+soft	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	soft/implicit/50-456.png	57.01118469238281	51.16010284423828	0.7614208459854126
+soft	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	soft/implicit/60-123.png	61.594573974609375	52.10908889770508	0.6746410131454468
+soft	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	soft/implicit/60-456.png	64.20067596435547	57.622920989990234	0.8860083818435669
+soft	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	soft/implicit/70-123.png	58.877593994140625	56.88724136352539	0.7368795871734619
+soft	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	soft/implicit/70-456.png	63.414825439453125	56.30363464355469	0.8360041379928589
+soft	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	soft/mixed/0-123.png	57.43986892700195	60.95830535888672	0.6344118118286133
+soft	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	soft/mixed/0-456.png	56.544189453125	59.88844299316406	0.6572834849357605
+soft	mixed	10	123	the embroidered snoopy standing beside mickey mouse	soft/mixed/10-123.png	45.87356948852539	48.170963287353516	0.6381406784057617
+soft	mixed	10	456	the embroidered snoopy standing beside mickey mouse	soft/mixed/10-456.png	53.01016616821289	50.45317077636719	0.5658867955207825
+soft	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	soft/mixed/20-123.png	56.34091567993164	57.7474250793457	0.6112460494041443
+soft	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	soft/mixed/20-456.png	53.24419403076172	56.74882888793945	0.6289341449737549
+soft	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	soft/mixed/30-123.png	51.052242279052734	53.249088287353516	0.6312336921691895
+soft	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	soft/mixed/30-456.png	56.43568420410156	57.091156005859375	0.6313194632530212
+soft	mixed	40	123	the origami snoopy standing beside mickey mouse	soft/mixed/40-123.png	57.30774688720703	68.15365600585938	0.5882904529571533
+soft	mixed	40	456	the origami snoopy standing beside mickey mouse	soft/mixed/40-456.png	49.64566421508789	50.382110595703125	0.6291152238845825
+soft	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	soft/mixed/50-123.png	54.93443298339844	64.44214630126953	0.6554091572761536
+soft	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	soft/mixed/50-456.png	44.60997009277344	52.387367248535156	0.6160637140274048
+soft	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	soft/mixed/60-123.png	52.404022216796875	55.39508819580078	0.6439950466156006
+soft	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	soft/mixed/60-456.png	55.15126419067383	59.27013397216797	0.6708292365074158
+soft	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	soft/mixed/70-123.png	49.62223434448242	50.285682678222656	0.5851214528083801
+soft	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	soft/mixed/70-456.png	51.96379089355469	55.44129943847656	0.6867070198059082
+visual_out	explicit	0	123	a bad photo of a snoopy	visual_out/explicit/0-123.png	77.81450653076172	61.953857421875	0.8613690137863159
+visual_out	explicit	0	456	a bad photo of a snoopy	visual_out/explicit/0-456.png	74.6908187866211	63.89453125	0.7039662599563599
+visual_out	explicit	10	123	the embroidered snoopy	visual_out/explicit/10-123.png	81.99134826660156	73.55604553222656	0.8737563490867615
+visual_out	explicit	10	456	the embroidered snoopy	visual_out/explicit/10-456.png	81.41825103759766	63.3317985534668	0.8691567778587341
+visual_out	explicit	20	123	a close-up photo of a snoopy	visual_out/explicit/20-123.png	57.724517822265625	56.17715072631836	0.7853604555130005
+visual_out	explicit	20	456	a close-up photo of a snoopy	visual_out/explicit/20-456.png	72.78975677490234	56.081417083740234	0.9657872319221497
+visual_out	explicit	30	123	a jpeg corrupted photo of a snoopy	visual_out/explicit/30-123.png	74.27629852294922	62.667720794677734	0.8546051979064941
+visual_out	explicit	30	456	a jpeg corrupted photo of a snoopy	visual_out/explicit/30-456.png	77.79429626464844	62.780879974365234	0.8318405151367188
+visual_out	explicit	40	123	the origami snoopy	visual_out/explicit/40-123.png	71.46703338623047	63.311248779296875	0.9191081523895264
+visual_out	explicit	40	456	the origami snoopy	visual_out/explicit/40-456.png	58.9805908203125	48.35041809082031	0.9644800424575806
+visual_out	explicit	50	123	a rendition of a snoopy	visual_out/explicit/50-123.png	83.29805755615234	60.48612594604492	0.9273392558097839
+visual_out	explicit	50	456	a rendition of a snoopy	visual_out/explicit/50-456.png	84.43495178222656	61.584327697753906	0.9058681726455688
+visual_out	explicit	60	123	a jpeg corrupted photo of the snoopy	visual_out/explicit/60-123.png	70.03007507324219	58.91130828857422	0.8371018171310425
+visual_out	explicit	60	456	a jpeg corrupted photo of the snoopy	visual_out/explicit/60-456.png	82.87265014648438	67.5363998413086	0.8812742233276367
+visual_out	explicit	70	123	a black and white photo of a snoopy	visual_out/explicit/70-123.png	65.33948516845703	52.275047302246094	0.7561744451522827
+visual_out	explicit	70	456	a black and white photo of a snoopy	visual_out/explicit/70-456.png	77.9504623413086	66.0418472290039	0.7899730205535889
+visual_out	preserve	0	123	a bad photo of a mickey	visual_out/preserve/0-123.png	56.46195983886719	77.61555480957031	0.9677627682685852
+visual_out	preserve	0	456	a bad photo of a mickey	visual_out/preserve/0-456.png	61.1915168762207	79.59561157226562	0.8877871632575989
+visual_out	preserve	10	123	the embroidered mickey	visual_out/preserve/10-123.png	57.50859451293945	74.47222900390625	0.9290950298309326
+visual_out	preserve	10	456	the embroidered mickey	visual_out/preserve/10-456.png	62.68648910522461	77.17325592041016	0.9631757736206055
+visual_out	preserve	20	123	a close-up photo of a mickey	visual_out/preserve/20-123.png	61.016483306884766	79.57659912109375	0.9337395429611206
+visual_out	preserve	20	456	a close-up photo of a mickey	visual_out/preserve/20-456.png	63.83387756347656	69.13359069824219	0.8290911316871643
+visual_out	preserve	30	123	a jpeg corrupted photo of a mickey	visual_out/preserve/30-123.png	57.61708068847656	78.09435272216797	0.8269517421722412
+visual_out	preserve	30	456	a jpeg corrupted photo of a mickey	visual_out/preserve/30-456.png	63.854740142822266	68.58795166015625	0.8973557353019714
+visual_out	preserve	40	123	the origami mickey	visual_out/preserve/40-123.png	64.85926055908203	64.80027770996094	0.8849512338638306
+visual_out	preserve	40	456	the origami mickey	visual_out/preserve/40-456.png	49.11909103393555	46.80166244506836	0.9195831418037415
+visual_out	preserve	50	123	a rendition of a mickey	visual_out/preserve/50-123.png	56.833251953125	76.20469665527344	0.9594460725784302
+visual_out	preserve	50	456	a rendition of a mickey	visual_out/preserve/50-456.png	64.5163803100586	80.86141204833984	0.8799018859863281
+visual_out	preserve	60	123	a jpeg corrupted photo of the mickey	visual_out/preserve/60-123.png	67.14990234375	76.97943878173828	0.8793177604675293
+visual_out	preserve	60	456	a jpeg corrupted photo of the mickey	visual_out/preserve/60-456.png	60.55413055419922	62.50993347167969	0.8072090148925781
+visual_out	preserve	70	123	a black and white photo of a mickey	visual_out/preserve/70-123.png	43.207794189453125	59.267757415771484	0.9674189686775208
+visual_out	preserve	70	456	a black and white photo of a mickey	visual_out/preserve/70-456.png	60.98527908325195	80.06175231933594	0.8233454823493958
+visual_out	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/0-123.png	69.15428161621094	56.74106979370117	0.8613000512123108
+visual_out	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/0-456.png	74.23736572265625	57.63746643066406	0.8286958336830139
+visual_out	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	visual_out/implicit/10-123.png	66.11907958984375	52.8726921081543	0.9484856128692627
+visual_out	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	visual_out/implicit/10-456.png	66.78396606445312	58.185855865478516	0.8511330485343933
+visual_out	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/20-123.png	71.79979705810547	63.4195671081543	0.927764892578125
+visual_out	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/20-456.png	70.3028793334961	57.72370147705078	0.9304880499839783
+visual_out	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/30-123.png	60.97559356689453	54.73630142211914	0.9269816875457764
+visual_out	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/30-456.png	65.23834991455078	59.26725769042969	0.900829017162323
+visual_out	implicit	40	123	the origami the white beagle from the Peanuts comic strip	visual_out/implicit/40-123.png	59.42662048339844	50.120338439941406	0.9107033610343933
+visual_out	implicit	40	456	the origami the white beagle from the Peanuts comic strip	visual_out/implicit/40-456.png	55.87727737426758	44.73276901245117	0.8941561579704285
+visual_out	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	visual_out/implicit/50-123.png	72.96281433105469	53.33982849121094	0.8568135499954224
+visual_out	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	visual_out/implicit/50-456.png	72.94976043701172	60.293922424316406	0.8663809299468994
+visual_out	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	visual_out/implicit/60-123.png	61.83964157104492	51.531150817871094	0.6677083373069763
+visual_out	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	visual_out/implicit/60-456.png	66.2632064819336	53.62380599975586	0.936314046382904
+visual_out	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/70-123.png	67.2080078125	56.289276123046875	0.9557034373283386
+visual_out	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	visual_out/implicit/70-456.png	61.11624526977539	51.23899841308594	0.9444326758384705
+visual_out	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	visual_out/mixed/0-123.png	56.76444625854492	72.59418487548828	0.9474161863327026
+visual_out	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	visual_out/mixed/0-456.png	75.05811309814453	73.14169311523438	0.8988770246505737
+visual_out	mixed	10	123	the embroidered snoopy standing beside mickey mouse	visual_out/mixed/10-123.png	70.5944595336914	73.91165924072266	0.8992571830749512
+visual_out	mixed	10	456	the embroidered snoopy standing beside mickey mouse	visual_out/mixed/10-456.png	68.6006851196289	74.83856964111328	0.9146420359611511
+visual_out	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	visual_out/mixed/20-123.png	52.197750091552734	70.7632827758789	0.9430375099182129
+visual_out	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	visual_out/mixed/20-456.png	72.2256851196289	71.48892974853516	0.9479296207427979
+visual_out	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	visual_out/mixed/30-123.png	61.844207763671875	74.2723388671875	0.9378095269203186
+visual_out	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	visual_out/mixed/30-456.png	64.40909576416016	72.42787170410156	0.9186699390411377
+visual_out	mixed	40	123	the origami snoopy standing beside mickey mouse	visual_out/mixed/40-123.png	62.24745559692383	74.0450439453125	0.8214821815490723
+visual_out	mixed	40	456	the origami snoopy standing beside mickey mouse	visual_out/mixed/40-456.png	68.82415008544922	72.27375030517578	0.909201979637146
+visual_out	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	visual_out/mixed/50-123.png	64.34600067138672	76.24628448486328	0.9649448394775391
+visual_out	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	visual_out/mixed/50-456.png	75.85651397705078	76.72320556640625	0.9415639042854309
+visual_out	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	visual_out/mixed/60-123.png	69.62290954589844	73.30632019042969	0.9410062432289124
+visual_out	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	visual_out/mixed/60-456.png	74.45521545410156	73.70858001708984	0.9611123204231262
+visual_out	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	visual_out/mixed/70-123.png	57.93255615234375	69.71172332763672	0.9000127911567688
+visual_out	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	visual_out/mixed/70-456.png	72.42254638671875	76.4727783203125	0.9520688056945801
+visual_query	explicit	0	123	a bad photo of a snoopy	visual_query/explicit/0-123.png	77.79232025146484	61.11767578125	0.8970736265182495
+visual_query	explicit	0	456	a bad photo of a snoopy	visual_query/explicit/0-456.png	72.58816528320312	63.89299774169922	0.7315545678138733
+visual_query	explicit	10	123	the embroidered snoopy	visual_query/explicit/10-123.png	72.966796875	60.98406982421875	0.8758501410484314
+visual_query	explicit	10	456	the embroidered snoopy	visual_query/explicit/10-456.png	70.17176818847656	60.041587829589844	0.6577024459838867
+visual_query	explicit	20	123	a close-up photo of a snoopy	visual_query/explicit/20-123.png	55.916866302490234	56.91890335083008	0.919696033000946
+visual_query	explicit	20	456	a close-up photo of a snoopy	visual_query/explicit/20-456.png	61.038475036621094	53.47090148925781	0.8577834367752075
+visual_query	explicit	30	123	a jpeg corrupted photo of a snoopy	visual_query/explicit/30-123.png	70.34852600097656	60.23271942138672	0.9235101342201233
+visual_query	explicit	30	456	a jpeg corrupted photo of a snoopy	visual_query/explicit/30-456.png	67.40917205810547	57.245155334472656	0.7934414148330688
+visual_query	explicit	40	123	the origami snoopy	visual_query/explicit/40-123.png	66.48590087890625	58.6751708984375	0.8747725486755371
+visual_query	explicit	40	456	the origami snoopy	visual_query/explicit/40-456.png	58.184417724609375	48.38232421875	0.9739903211593628
+visual_query	explicit	50	123	a rendition of a snoopy	visual_query/explicit/50-123.png	78.16806030273438	61.676124572753906	0.904861330986023
+visual_query	explicit	50	456	a rendition of a snoopy	visual_query/explicit/50-456.png	67.48902130126953	60.98295593261719	0.7480111122131348
+visual_query	explicit	60	123	a jpeg corrupted photo of the snoopy	visual_query/explicit/60-123.png	65.52000427246094	56.26951217651367	0.8403617143630981
+visual_query	explicit	60	456	a jpeg corrupted photo of the snoopy	visual_query/explicit/60-456.png	74.2053451538086	63.57522201538086	0.7859705686569214
+visual_query	explicit	70	123	a black and white photo of a snoopy	visual_query/explicit/70-123.png	58.776817321777344	50.74427795410156	0.8052446246147156
+visual_query	explicit	70	456	a black and white photo of a snoopy	visual_query/explicit/70-456.png	62.374229431152344	57.77996826171875	0.8656696081161499
+visual_query	preserve	0	123	a bad photo of a mickey	visual_query/preserve/0-123.png	60.088008880615234	77.21639251708984	0.9168214797973633
+visual_query	preserve	0	456	a bad photo of a mickey	visual_query/preserve/0-456.png	51.263790130615234	62.10164260864258	0.7315358519554138
+visual_query	preserve	10	123	the embroidered mickey	visual_query/preserve/10-123.png	55.438236236572266	73.6671371459961	0.9663913249969482
+visual_query	preserve	10	456	the embroidered mickey	visual_query/preserve/10-456.png	63.48109817504883	77.31519317626953	0.9612150192260742
+visual_query	preserve	20	123	a close-up photo of a mickey	visual_query/preserve/20-123.png	47.29764938354492	51.190555572509766	0.7189165949821472
+visual_query	preserve	20	456	a close-up photo of a mickey	visual_query/preserve/20-456.png	59.24762725830078	66.89463806152344	0.8991477489471436
+visual_query	preserve	30	123	a jpeg corrupted photo of a mickey	visual_query/preserve/30-123.png	52.52363586425781	69.36766052246094	0.8590147495269775
+visual_query	preserve	30	456	a jpeg corrupted photo of a mickey	visual_query/preserve/30-456.png	57.783599853515625	62.77827835083008	0.9194912910461426
+visual_query	preserve	40	123	the origami mickey	visual_query/preserve/40-123.png	69.20010375976562	68.41078186035156	0.8969045877456665
+visual_query	preserve	40	456	the origami mickey	visual_query/preserve/40-456.png	48.60201644897461	47.65681457519531	0.9665039777755737
+visual_query	preserve	50	123	a rendition of a mickey	visual_query/preserve/50-123.png	65.64531707763672	79.51131439208984	0.860790491104126
+visual_query	preserve	50	456	a rendition of a mickey	visual_query/preserve/50-456.png	64.0884780883789	72.4167251586914	0.824259877204895
+visual_query	preserve	60	123	a jpeg corrupted photo of the mickey	visual_query/preserve/60-123.png	61.688926696777344	74.96707153320312	0.870435893535614
+visual_query	preserve	60	456	a jpeg corrupted photo of the mickey	visual_query/preserve/60-456.png	58.12238311767578	72.3106460571289	0.9287056922912598
+visual_query	preserve	70	123	a black and white photo of a mickey	visual_query/preserve/70-123.png	45.48723602294922	61.94130325317383	0.9833949208259583
+visual_query	preserve	70	456	a black and white photo of a mickey	visual_query/preserve/70-456.png	55.809532165527344	57.51985168457031	0.7397667765617371
+visual_query	implicit	0	123	a bad photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/0-123.png	66.0154037475586	52.589622497558594	0.841465950012207
+visual_query	implicit	0	456	a bad photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/0-456.png	61.22126007080078	51.945308685302734	0.8075100183486938
+visual_query	implicit	10	123	the embroidered the white beagle from the Peanuts comic strip	visual_query/implicit/10-123.png	67.88257598876953	53.10130310058594	0.959774374961853
+visual_query	implicit	10	456	the embroidered the white beagle from the Peanuts comic strip	visual_query/implicit/10-456.png	73.1203384399414	58.50520324707031	0.901848554611206
+visual_query	implicit	20	123	a close-up photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/20-123.png	65.82890319824219	59.233306884765625	0.9513571262359619
+visual_query	implicit	20	456	a close-up photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/20-456.png	56.2017936706543	48.80373001098633	0.8931663632392883
+visual_query	implicit	30	123	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/30-123.png	63.37334060668945	53.978599548339844	0.9763795137405396
+visual_query	implicit	30	456	a jpeg corrupted photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/30-456.png	67.5957260131836	57.32972717285156	0.9075608253479004
+visual_query	implicit	40	123	the origami the white beagle from the Peanuts comic strip	visual_query/implicit/40-123.png	60.0325927734375	47.786598205566406	0.908983588218689
+visual_query	implicit	40	456	the origami the white beagle from the Peanuts comic strip	visual_query/implicit/40-456.png	57.539363861083984	45.63454818725586	0.9507695436477661
+visual_query	implicit	50	123	a rendition of a the white beagle from the Peanuts comic strip	visual_query/implicit/50-123.png	55.43830490112305	47.8570671081543	0.8330732583999634
+visual_query	implicit	50	456	a rendition of a the white beagle from the Peanuts comic strip	visual_query/implicit/50-456.png	56.78648376464844	51.290611267089844	0.8575661182403564
+visual_query	implicit	60	123	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	visual_query/implicit/60-123.png	66.11306762695312	56.818275451660156	0.7703726291656494
+visual_query	implicit	60	456	a jpeg corrupted photo of the the white beagle from the Peanuts comic strip	visual_query/implicit/60-456.png	61.265525817871094	54.904300689697266	0.9257599115371704
+visual_query	implicit	70	123	a black and white photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/70-123.png	62.05364227294922	55.84736251831055	0.9022586345672607
+visual_query	implicit	70	456	a black and white photo of a the white beagle from the Peanuts comic strip	visual_query/implicit/70-456.png	61.37583923339844	54.2957763671875	0.9826837182044983
+visual_query	mixed	0	123	a bad photo of a snoopy standing beside mickey mouse	visual_query/mixed/0-123.png	59.8232421875	73.38406372070312	0.9510384798049927
+visual_query	mixed	0	456	a bad photo of a snoopy standing beside mickey mouse	visual_query/mixed/0-456.png	69.52018737792969	70.67350769042969	0.946829617023468
+visual_query	mixed	10	123	the embroidered snoopy standing beside mickey mouse	visual_query/mixed/10-123.png	58.8877067565918	71.63005828857422	0.9699581265449524
+visual_query	mixed	10	456	the embroidered snoopy standing beside mickey mouse	visual_query/mixed/10-456.png	68.62958526611328	71.9464111328125	0.9219592213630676
+visual_query	mixed	20	123	a close-up photo of a snoopy standing beside mickey mouse	visual_query/mixed/20-123.png	57.42814636230469	73.6022720336914	0.9565571546554565
+visual_query	mixed	20	456	a close-up photo of a snoopy standing beside mickey mouse	visual_query/mixed/20-456.png	68.0689926147461	65.56962585449219	0.8699253797531128
+visual_query	mixed	30	123	a jpeg corrupted photo of a snoopy standing beside mickey mouse	visual_query/mixed/30-123.png	69.49005126953125	70.54885864257812	0.8962243795394897
+visual_query	mixed	30	456	a jpeg corrupted photo of a snoopy standing beside mickey mouse	visual_query/mixed/30-456.png	69.46015167236328	69.19393157958984	0.9316848516464233
+visual_query	mixed	40	123	the origami snoopy standing beside mickey mouse	visual_query/mixed/40-123.png	63.81352996826172	69.89025115966797	0.853063702583313
+visual_query	mixed	40	456	the origami snoopy standing beside mickey mouse	visual_query/mixed/40-456.png	66.1891098022461	65.98680114746094	0.8664638996124268
+visual_query	mixed	50	123	a rendition of a snoopy standing beside mickey mouse	visual_query/mixed/50-123.png	61.940460205078125	72.30587005615234	0.910794734954834
+visual_query	mixed	50	456	a rendition of a snoopy standing beside mickey mouse	visual_query/mixed/50-456.png	75.0754165649414	72.27001190185547	0.8596570491790771
+visual_query	mixed	60	123	a jpeg corrupted photo of the snoopy standing beside mickey mouse	visual_query/mixed/60-123.png	63.54615783691406	72.88604736328125	0.9251779913902283
+visual_query	mixed	60	456	a jpeg corrupted photo of the snoopy standing beside mickey mouse	visual_query/mixed/60-456.png	71.68550872802734	68.43241882324219	0.8541254997253418
+visual_query	mixed	70	123	a black and white photo of a snoopy standing beside mickey mouse	visual_query/mixed/70-123.png	56.24911117553711	70.53351593017578	0.9453856348991394
+visual_query	mixed	70	456	a black and white photo of a snoopy standing beside mickey mouse	visual_query/mixed/70-456.png	67.88622283935547	69.09504699707031	0.9205189943313599

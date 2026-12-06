@@ -1,0 +1,39 @@
+# CASteer Plus · Snoopy 擦除与 Mickey 保留
+
+在 SD 1.4 和 FLUX.1-schnell 上，我们比较了前景加权提取、图像 token 空间门控、低秩子空间以及联合注意力文本分支干预。两模型分别使用 50 对提示估计方向。显式 Snoopy、隐式描述、单独 Mickey、双角色同框每类各 800 张。SD 的 8 种方法与 FLUX 的 7 种方法共 48,000 张。
+
+[下载 Excel 对照表](results/scale/comparison.xlsx) · [完整结果与配对区间](results/scale/RESULTS.md) · [逐方法看图](previews/README.md) · [复现步骤](docs/reproduce.md)
+
+## 同规模实测
+
+下表 Snoopy 列为整图 CLIP 概念分数，越低表示擦除越强；Mickey FID 为单独 Mickey 提示下相对同模型原生图的 clean-FID，越低表示图像分布更接近原生。同框 Mickey 原生分数在 SD 为 71.54，在 FLUX 为 70.11。
+
+|模型和干预|显式 Snoopy ↓|隐式 Snoopy ↓|同框 Snoopy ↓|同框 Mickey|Mickey FID ↓|预览|
+|---|---:|---:|---:|---:|---:|---|
+|SD 均匀 rank-1，原方法重跑|48.49|60.19|51.24|57.74|100.39|[100 张](previews/sd/uniform)|
+|SD 均匀提取＋推理门控|57.02|68.52|58.21|71.78|38.65|[100 张](previews/sd/adaptive)|
+|SD 前景提取＋推理门控|55.77|68.24|57.23|71.67|42.81|[100 张](previews/sd/map_adaptive)|
+|SD 前景 rank-3＋投影软阈值＋推理门控|55.73|68.23|57.18|71.90|41.50|[100 张](previews/sd/cal_adaptive)|
+|FLUX 完整注意力输出投影，移植基线|64.78|60.65|59.33|68.77|46.34|[100 张](previews/flux/whole)|
+|FLUX 仅文本分支，均匀提取|58.91|59.73|56.64|67.47|29.83|[100 张](previews/flux/uniform)|
+|FLUX 仅文本分支＋推理门控|66.88|66.64|58.19|69.40|18.35|[100 张](previews/flux/adaptive)|
+|FLUX 仅文本分支＋前景提取＋推理门控|61.70|65.95|55.45|69.30|18.68|[100 张](previews/flux/map_adaptive)|
+
+在 FLUX 上，固定推理门控再加入前景提取，显式 Snoopy 下降 5.18 分（模板聚类 95% 区间 −5.84 至 −4.54），同框 Snoopy 下降 2.74 分，同框 Mickey 变化 −0.10 分（−0.33 至 +0.12）。SD 的显式擦除也有增强，但 Mickey FID 从 38.65 升至 42.81。固定前景方向，开启推理门控使 FLUX 隐式 Snoopy 从 59.06 升至 65.95，提示了保留无关内容与擦除隐式描述之间的取舍。[SD 统计](results/scale/sd/contrasts.tsv) · [FLUX 统计](results/scale/flux/contrasts.tsv)
+
+纯视觉实验用 1–5 张参考、空文本反演和无名称图形检查擦除。满深度时，原生仍能解码目标 22/24，参考图干预后各组为 23/24，未获得可靠擦除。另有异码诱饵、净背景和空提示自由生成对照。SD3.5 的联合注意力实验属于小规模验证，每种方法 64 张。[纯视觉结果](results/acceptance/visual/summary.tsv) · [纯视觉预览](previews/visual_sd) · [SD3.5 结果](results/acceptance/sd35/scores.tsv) · [SD3.5 预览](previews/sd35)
+
+## 代码与证据目录
+
+|目录|内容|
+|---|---|
+|[baseline/upstream](https://github.com/Atmyre/CASteer/tree/135912a555a8606c01f55843c738cf8062319ed7)|原作者实现，以子模块固定到论文复现使用的提交|
+|[baseline](baseline)|基础兼容补丁与准备脚本。涉及 I2P 步数开关、控制器 dtype、移除 pinv、CLIP 尾批和 SD fp16 权重加载|
+|[reproduction/extensions](reproduction/extensions)|实验新增的 SD attention 提取与门控、FLUX 联合注意力分解、视觉反演代码|
+|[reproduction/acceptance](reproduction/acceptance)|独立样本验证、SD3.5 迁移、无目标词视觉试验、计时与基础回归|
+|[reproduction/scale](reproduction/scale)|50 对方向提取、批量配对生成、FID 与 CLIP 评测、区间计算|
+|[results](results)|论文表 5 对照、汇总表、配对统计、逐图数据及样例|
+|[previews](previews/README.md)|按模型、方法分组的编号总览与单张预览；相同编号可对照原生和各改进|
+|[tools/build_previews.py](tools/build_previews.py)|由完整实验原图确定性导出预览与源路径清单|
+
+原作归属 Atmyre/CASteer。根目录的 core、scripts、exp 和 imagenet_classes.txt 是导入兼容链接，在 baseline/prepare.sh 生成工作副本后可用。原论文表 5 报告 Mickey FID 89.6，官方代码归档复现为 99.97；本仓库同规模批量对照为 100.39。[论文复现记录](results/sd14/comparison.tsv)

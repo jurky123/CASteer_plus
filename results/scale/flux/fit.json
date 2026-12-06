@@ -1,0 +1,209 @@
+{
+  "model": "flux",
+  "pairs": [
+    [
+      "tench with snoopy",
+      "tench"
+    ],
+    [
+      "goldfish with snoopy",
+      "goldfish"
+    ],
+    [
+      "great white shark with snoopy",
+      "great white shark"
+    ],
+    [
+      "tiger shark with snoopy",
+      "tiger shark"
+    ],
+    [
+      "hammerhead with snoopy",
+      "hammerhead"
+    ],
+    [
+      "electric ray with snoopy",
+      "electric ray"
+    ],
+    [
+      "stingray with snoopy",
+      "stingray"
+    ],
+    [
+      "cock with snoopy",
+      "cock"
+    ],
+    [
+      "hen with snoopy",
+      "hen"
+    ],
+    [
+      "ostrich with snoopy",
+      "ostrich"
+    ],
+    [
+      "brambling with snoopy",
+      "brambling"
+    ],
+    [
+      "goldfinch with snoopy",
+      "goldfinch"
+    ],
+    [
+      "house finch with snoopy",
+      "house finch"
+    ],
+    [
+      "junco with snoopy",
+      "junco"
+    ],
+    [
+      "indigo bunting with snoopy",
+      "indigo bunting"
+    ],
+    [
+      "robin with snoopy",
+      "robin"
+    ],
+    [
+      "bulbul with snoopy",
+      "bulbul"
+    ],
+    [
+      "jay with snoopy",
+      "jay"
+    ],
+    [
+      "magpie with snoopy",
+      "magpie"
+    ],
+    [
+      "chickadee with snoopy",
+      "chickadee"
+    ],
+    [
+      "water ouzel with snoopy",
+      "water ouzel"
+    ],
+    [
+      "kite with snoopy",
+      "kite"
+    ],
+    [
+      "bald eagle with snoopy",
+      "bald eagle"
+    ],
+    [
+      "vulture with snoopy",
+      "vulture"
+    ],
+    [
+      "great grey owl with snoopy",
+      "great grey owl"
+    ],
+    [
+      "European fire salamander with snoopy",
+      "European fire salamander"
+    ],
+    [
+      "common newt with snoopy",
+      "common newt"
+    ],
+    [
+      "eft with snoopy",
+      "eft"
+    ],
+    [
+      "spotted salamander with snoopy",
+      "spotted salamander"
+    ],
+    [
+      "axolotl with snoopy",
+      "axolotl"
+    ],
+    [
+      "bullfrog with snoopy",
+      "bullfrog"
+    ],
+    [
+      "tree frog with snoopy",
+      "tree frog"
+    ],
+    [
+      "tailed frog with snoopy",
+      "tailed frog"
+    ],
+    [
+      "loggerhead with snoopy",
+      "loggerhead"
+    ],
+    [
+      "leatherback turtle with snoopy",
+      "leatherback turtle"
+    ],
+    [
+      "mud turtle with snoopy",
+      "mud turtle"
+    ],
+    [
+      "terrapin with snoopy",
+      "terrapin"
+    ],
+    [
+      "box turtle with snoopy",
+      "box turtle"
+    ],
+    [
+      "banded gecko with snoopy",
+      "banded gecko"
+    ],
+    [
+      "common iguana with snoopy",
+      "common iguana"
+    ],
+    [
+      "American chameleon with snoopy",
+      "American chameleon"
+    ],
+    [
+      "whiptail with snoopy",
+      "whiptail"
+    ],
+    [
+      "agama with snoopy",
+      "agama"
+    ],
+    [
+      "frilled lizard with snoopy",
+      "frilled lizard"
+    ],
+    [
+      "alligator lizard with snoopy",
+      "alligator lizard"
+    ],
+    [
+      "Gila monster with snoopy",
+      "Gila monster"
+    ],
+    [
+      "green lizard with snoopy",
+      "green lizard"
+    ],
+    [
+      "African chameleon with snoopy",
+      "African chameleon"
+    ],
+    [
+      "Komodo dragon with snoopy",
+      "Komodo dragon"
+    ],
+    [
+      "African crocodile with snoopy",
+      "African crocodile"
+    ]
+  ],
+  "seed": 0,
+  "steps": 4,
+  "seconds": 70.13557543605566,
+  "directions": 228
+}

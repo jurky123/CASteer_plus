@@ -1,0 +1,3 @@
+[submodule "baseline/upstream"]
+	path = baseline/upstream
+	url = https://github.com/Atmyre/CASteer.git

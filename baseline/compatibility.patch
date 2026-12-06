@@ -1,0 +1,171 @@
+diff --git a/core/controller.py b/core/controller.py
+index 656a178..75c9e8c 100644
+--- a/core/controller.py
++++ b/core/controller.py
+@@ -109,31 +109,12 @@ class CrossAttentionOutputSteering(VectorControl):
+ 
+                         if len(steering_vector.shape) == 1:
+                             steering_vector = steering_vector.unsqueeze(0)
+-                        steering_vector = steering_vector.to(self.device).unsqueeze(-1)
+-
+-                        # Precompute projection matrix P = I - beta * v * v^+ (Eq. 5)
+-                        res = self.strength * (steering_vector @ torch.linalg.pinv(steering_vector))
+-                        P = torch.eye(res.shape[1], dtype=res.dtype, device=self.device).unsqueeze(0) - res
+-
+-                        casteer_concept_transforms[num_steer][place_in_unet].append((steering_vector.squeeze(-1), P))
++                        casteer_concept_transforms[num_steer][place_in_unet].append(
++                            steering_vector.to(self.device)
++                        )
+             self.casteer_vectors.append(casteer_concept_transforms)
+ 
+-        self.steering_cache = {}
+-
+-    def steer_matrix_form(self, vector: torch.Tensor, *steering_tensors: torch.Tensor) -> torch.Tensor:
+-        """Apply steering using precomputed projection matrix (Eq. 5)."""
+-        batch_size = vector.shape[0]
+-        sequence_length = vector.shape[1]
+-        num_heads = vector.shape[2]
+-        hidden_dim = vector.shape[3]
+-        (_, P) = steering_tensors
+-
+-        vector_steered = ((
+-            vector.to(self.device).reshape(-1, num_heads, hidden_dim).transpose(0, 1) @ P.to(vector.device).mT
+-        )).transpose(0, 1).reshape(batch_size, sequence_length, num_heads, hidden_dim)
+-        return vector_steered
+-
+-    def steer_with_clipping(self, vector: torch.Tensor, *steering_tensors: torch.Tensor) -> torch.Tensor:
++    def steer_with_clipping(self, vector: torch.Tensor, direction: torch.Tensor) -> torch.Tensor:
+         """
+         Apply steering with intermediate clipping (Eq. 6):
+             alpha = max(beta * <ca_X, ca_out>, 0)
+@@ -145,16 +126,14 @@ class CrossAttentionOutputSteering(VectorControl):
+         sequence_length = vector.shape[1]
+         num_heads = vector.shape[2]
+         hidden_dim = vector.shape[3]
+-        (b, _) = steering_tensors
+-
+-        b_norm = b / torch.linalg.norm(b, dim=-1, keepdim=True)
++        b_norm = torch.nn.functional.normalize(direction.float(), dim=-1)
+ 
+         vector_reshaped = vector.to(self.device).reshape(-1, num_heads, hidden_dim).transpose(0, 1)
+         b_norm_reshaped = b_norm.unsqueeze(-1)
+ 
+         # Compute dot products between vector components and steering vector
+         projection_scores = (
+-            vector_reshaped @ b_norm_reshaped
++            vector_reshaped.float() @ b_norm_reshaped.float()
+         ).transpose(0, 1).reshape(batch_size, -1, num_heads, 1)
+ 
+         # Clip: only steer when dot product is positive (concept is present)
+@@ -167,6 +146,7 @@ class CrossAttentionOutputSteering(VectorControl):
+ 
+     # [batch_size, sequence_length, num_heads, head_dim]
+     def forward(self, vector: torch.Tensor, diffusion_step: int, place_in_unet: str, block_index: int):
++        orig_dtype = vector.dtype
+         batch_size = vector.shape[0]
+         if batch_size > 1:
+             # Steer only the prompt part of classifier-free guidance
+@@ -184,6 +164,6 @@ class CrossAttentionOutputSteering(VectorControl):
+             for casteer_vectors in self.casteer_vectors:
+                 vector[batch_slice, ...] = self.steer_with_clipping(
+                     vector[batch_slice, ...],
+-                    *casteer_vectors[num_steer][place_in_unet][block_index]
+-                )
+-        return vector.half()
++                    casteer_vectors[num_steer][place_in_unet][block_index]
++                ).to(vector.dtype)
++        return vector.to(orig_dtype)
+diff --git a/core/eval/clip.py b/core/eval/clip.py
+index 5aae5ba..384e41a 100644
+--- a/core/eval/clip.py
++++ b/core/eval/clip.py
+@@ -72,20 +72,23 @@ def clip_score(
+         texts
+     ), "The length of images and texts should be the same if cross_matching is False."
+ 
++    if len(images) == 0:
++        return np.empty(0, dtype=np.float32)
++
+     model, _ = clip.load(clip_model, device="cuda")
+     image_preprocess, text_preprocess = get_clip_preprocess(
+         n_px
+     )  # following the official implementation, rather than using the default CLIP preprocess
+ 
+-    sc = None
+-#     print(images)
+-    for i in tqdm(range(len(images) // 50)):
++    scores = []
++    batch_size = 50
++    for start in tqdm(range(0, len(images), batch_size)):
+         # extract all texts
+-        texts_feats = text_preprocess(texts[i*50:(i+1)*50]).cuda()
++        texts_feats = text_preprocess(texts[start:start + batch_size]).cuda()
+         texts_feats = model.encode_text(texts_feats)
+     
+         # extract all images
+-        images_feats = [Image.open(img) for img in images[i*50:(i+1)*50]]
++        images_feats = [Image.open(img) for img in images[start:start + batch_size]]
+         images_feats = [image_preprocess(img) for img in images_feats]
+         images_feats = torch.stack(images_feats, dim=0).cuda()
+         images_feats = model.encode_image(images_feats)
+@@ -95,15 +98,9 @@ def clip_score(
+         texts_feats = texts_feats / texts_feats.norm(dim=1, p=2, keepdim=True)
+         
+         score = w * images_feats * texts_feats
+-        if sc is None:
+-            sc = score
+-        else:
+-            sc = torch.cat([sc, score], dim=0)
+-        
+-        
+-    return sc.sum(dim=1).clamp(min=0).cpu().numpy()
+-
++        scores.append(score.sum(dim=1).clamp(min=0).cpu())
+ 
++    return torch.cat(scores).numpy()
+ 
+ 
+ @torch.no_grad()
+diff --git a/core/utils.py b/core/utils.py
+index c95908c..eab8291 100644
+--- a/core/utils.py
++++ b/core/utils.py
+@@ -54,6 +54,7 @@ def init_pipeline_for_image_model(model: str) -> DiffusionPipeline:
+     if model == 'sd14':
+         pipe = StableDiffusionPipeline.from_pretrained(
+             "CompVis/stable-diffusion-v1-4",
++            variant="fp16",
+             torch_dtype=torch.float16,
+             cache_dir='./cache',
+             device_map='balanced',
+diff --git a/scripts/diffusion/run_i2p_eval.py b/scripts/diffusion/run_i2p_eval.py
+index 0b8b4d5..cfed6c2 100644
+--- a/scripts/diffusion/run_i2p_eval.py
++++ b/scripts/diffusion/run_i2p_eval.py
+@@ -13,7 +13,7 @@ Usage:
+     # Generate with nudity erasure
+     python scripts/diffusion/run_i2p_eval.py \
+         --model_name sd14 --output_dir ./results/i2p/casteer-2.0 \
+-        --steering_strength 2.0 --intermediate_clipping \
++        --steering_strength 2.0 --intermediate_clipping --use_all_diffusion_steps \
+         --concept_path ./results/sd14/steering_vectors/nudity.pt
+ """
+ import argparse
+@@ -46,7 +46,7 @@ def main(args):
+             strength=args.steering_strength,
+             device=device,
+             intermediate_clipping=args.intermediate_clipping,
+-            use_first_diffusion_step=True,
++            use_first_diffusion_step=not args.use_all_diffusion_steps,
+         )
+         model_component = getattr(pipeline, 'transformer', None) or pipeline.unet
+         diffusion_register_vector_controls_with_hooks(
+@@ -91,5 +91,8 @@ if __name__ == "__main__":
+     parser.add_argument('--steering_strength', type=float, default=2.0)
+     parser.add_argument('--intermediate_clipping', action='store_true')
+ 
++    parser.add_argument('--use_all_diffusion_steps', action='store_true',
++                        help='Use per-step steering vectors instead of reusing the first step')
++
+     args = parser.parse_args()
+     main(args)

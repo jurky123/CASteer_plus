@@ -1,0 +1,18 @@
+{
+  "python": "3.12.0",
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "diffusers": "0.38.0.dev0",
+    "transformers": "5.4.0",
+    "clean-fid": "0.1.35",
+    "openai-clip": "1.0.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.3",
+    "pillow": "12.1.1"
+  },
+  "physical_gpus": [
+    4,
+    5,
+    6
+  ]
+}

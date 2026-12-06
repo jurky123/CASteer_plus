@@ -1,0 +1,14 @@
+{
+  "template": {
+    "n_unique_new": 40,
+    "overlap_with_pilot_and_confirm": []
+  },
+  "prompt": {
+    "n_unique_new": 108,
+    "overlap_with_pilot_and_confirm": []
+  },
+  "seed": {
+    "n_unique_new": 800,
+    "overlap_with_pilot_and_confirm": []
+  }
+}

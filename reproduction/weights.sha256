@@ -1,0 +1,5 @@
+4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c  cache/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b/vae/diffusion_pytorch_model.fp16.safetensors
+a35404d03ec8f977715a4d2a080ddf72e2144f2ee49bb1ee213258bc64f9cc87  cache/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors
+77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e  cache/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b/text_encoder/model.fp16.safetensors
+40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af  ~/.cache/clip/ViT-B-32.pt
+f58cb9b6ec323ed63459aa4fb441fe750cfe39fafad6da5cb504a16f19e958f4  /tmp/inception-2015-12-05.pt

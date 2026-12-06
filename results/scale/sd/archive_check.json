@@ -1,0 +1,7 @@
+{
+  "probe": "archived base vs full new entry point",
+  "template": 0,
+  "count": 10,
+  "max_pixel_error": 0.0,
+  "mean_absolute_pixel_error": 0.0
+}

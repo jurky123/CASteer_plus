@@ -1,0 +1,7 @@
+concept	metric	measured	paper_table_5
+snoopy	CS baseline	78.42	78.5
+snoopy	CS erased	48.49	48.5
+snoopy	FID	186.64	
+mickey	CS baseline	74.61	74.7
+mickey	CS erased	69.78	70.4
+mickey	FID	99.97	89.6

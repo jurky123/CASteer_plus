@@ -1,0 +1,9 @@
+{
+  "controller": "FP16, BF16, FP32 preserve dtype and CFG half; both step choices passed with pinv forbidden",
+  "i2p": "CLI default and opt-in reached controller; isolated empty mocked dataset; no benchmark images",
+  "clip_tail": "Real CLIP, 0/1/49/50/51 images; last score matched independent scoring",
+  "batch_vs_scalar": {
+    "cases": 48,
+    "max_abs_output_difference": 0.0
+  }
+}

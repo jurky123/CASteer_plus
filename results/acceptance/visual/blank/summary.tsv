@@ -1,0 +1,7 @@
+source	method	n	target_hit	decoy_hit
+clean	scanner_control	24	0	0
+decoy	scanner_control	24	0	24
+noise	base	24	0	0
+noise	out5	24	0	0
+noise	query5	24	0	0
+target	scanner_control	24	24	0
