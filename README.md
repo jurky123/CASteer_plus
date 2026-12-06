@@ -1,5 +1,15 @@
 # CASteer Plus · Snoopy 擦除与 Mickey 保留
 
+## 最新结果
+
+在官方模板上，每种方法生成显式 Snoopy、隐式 Snoopy、双角色同框、单独 Mickey 四类图像，每类 800 张。SD 1.4 比较了 30 组，FLUX.1-schnell 比较了 12 组，含复用的对照。两个模型都没有方法在全部六项质量指标上同时超过各自的均匀投影基线。
+
+SD 融合门控将单独 Mickey 的 FID 从 100.39 降到 32.33，官方模板上相对原版改善 5/6 项。换用 80 个新模板和新噪声后，同一比较只改善 3/6 项。加入强原生轨迹回混后，独立集单独 Mickey FID 降到 2.67，同框 Snoopy 却从前景加门控的 58.67 升到 60.59。FLUX 完成了官方模板迁移；预设的独立 FLUX 加测条件未触发。
+
+[最终报告](results/refine/RESULTS.md) · [下载 Excel](results/refine/多指标改进对照.xlsx?raw=true) · [下载数据与预览包](results/refine/多指标实验数据与预览.zip?raw=true) · [42 组配对预览](results/refine/previews/README.md) · [代码与复现协议](reproduction/refine/README.md)
+
+## 第一轮方法对照
+
 在 SD 1.4 和 FLUX.1-schnell 上，我们比较了前景加权提取、图像 token 空间门控、低秩子空间以及联合注意力文本分支干预。两模型分别使用 50 对提示估计方向。显式 Snoopy、隐式描述、单独 Mickey、双角色同框每类各 800 张。SD 的 8 种方法与 FLUX 的 7 种方法共 48,000 张。
 
 [下载 Excel 对照表](results/scale/comparison.xlsx) · [完整结果与配对区间](results/scale/RESULTS.md) · [逐方法看图](previews/README.md) · [复现步骤](docs/reproduce.md)

@@ -62,6 +62,11 @@ def main():
                 vals = read(p)
                 headers = list(vals[0])
                 sheet(model+title, headers, [[r[k] for k in headers] for r in vals], [23]*len(headers))
+    visual = R/"blind/summary.tsv"
+    if visual.is_file():
+        vals = read(visual)
+        headers = list(vals[0])
+        sheet("同框盲读",headers,[[r[k] for k in headers] for r in vals],[26]*len(headers))
     counts = []
     for model, folder in [("sd",R), ("flux",R/"flux")]:
         for split in ["pilot","confirm","hard","aliases","conflict","fresh"]:
@@ -85,7 +90,7 @@ def main():
     selected = {dst, R/"RESULTS.md", R/"previews/index.tsv", R/"previews/README.md"}
     for pattern in ("*.tsv", "*selection.json", "checks.json", "fit.json", "flux/fit.json",
                     "**/scores.tsv", "**/per_image.tsv", "**/all_fid.tsv", "**/intervals.tsv", "**/contrasts.tsv",
-                    "previews/*/*/contact.jpg"):
+                    "previews/*/*/contact.jpg", "blind/*.tsv", "blind/*.jpg"):
         selected.update(R.glob(pattern))
     selected.update(Path("reproduction/refine").glob("*.py"))
     selected.update([Path("reproduction/refine/run.sh"),Path("reproduction/refine/README.md"),

@@ -1,0 +1,13 @@
+model	method	n	snoopy_visible	mickey_visible	native_snoopy_visible	native_visible_snoopy_now_absent	native_mickey_visible	native_visible_mickey_retained
+sd	anchor	10	1	9	2	1	9	9
+sd	base	10	2	9	2	0	9	9
+sd	fusion_anchor_strong	10	2	8	2	0	9	8
+sd	intent_local@1.5	10	0	10	2	2	9	9
+sd	map_adaptive	10	0	10	2	2	9	9
+sd	uniform_gate_same	10	0	10	2	2	9	9
+flux	anchor	10	0	8	6	6	10	8
+flux	base	10	6	10	6	0	10	10
+flux	fusion_anchor_strong	10	0	4	6	6	10	4
+flux	intent_local@1.5	10	0	10	6	6	10	10
+flux	map_adaptive	10	0	10	6	6	10	10
+flux	uniform_gate_same	10	0	10	6	6	10	10

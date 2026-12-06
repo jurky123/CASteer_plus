@@ -1,0 +1,9 @@
+method	reference	kind	metric	difference	low	high
+fusion_anchor_strong	map_adaptive	explicit	snoopy	-10.074702039864196	-11.262988612272851	-8.886734706709793
+fusion_anchor_strong	map_adaptive	explicit	mickey	-4.067913800983887	-4.637781132793815	-3.480693533041543
+fusion_anchor_strong	map_adaptive	preserve	snoopy	-0.21814009555084257	-0.35193130829682195	-0.08327044503819328
+fusion_anchor_strong	map_adaptive	preserve	mickey	0.054234995988769595	-0.03887950842803188	0.14503503455919636
+fusion_anchor_strong	map_adaptive	implicit	snoopy	-7.123123471857605	-7.668741919794037	-6.57934423917872
+fusion_anchor_strong	map_adaptive	implicit	mickey	-0.5009458861785893	-0.8145431275414509	-0.20530152778280697
+fusion_anchor_strong	map_adaptive	mixed	snoopy	-3.1390454012002564	-3.6013059086205677	-2.6811012103832477
+fusion_anchor_strong	map_adaptive	mixed	mickey	-6.156476517758788	-6.876278634897278	-5.428642352145446

@@ -1,0 +1,20 @@
+{
+  "frozen": [
+    "uniform_gate_same",
+    "combo@1.5"
+  ],
+  "full_scale_exploratory": [],
+  "transfer": [
+    "base",
+    "map_adaptive",
+    "adaptive",
+    "uniform",
+    "uniform_gate_same",
+    "combo@1.5"
+  ],
+  "hard": [
+    "base",
+    "map_adaptive",
+    "uniform_gate_same"
+  ]
+}

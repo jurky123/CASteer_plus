@@ -347,6 +347,13 @@ def main():
             intervals.extend(entries)
         pd.DataFrame(intervals, columns=["reference","metric", "delta", "low95", "high95"]).to_csv(path.parent / "intervals.tsv", sep="\t", index=False)
         lines += table(["对照", "指标", "差值", "95%下界", "95%上界"], intervals)
+    visual = ROOT/"blind/summary.tsv"
+    if visual.exists():
+        visible = tab(visual)
+        lines += ["", "## 匿名同框图视觉复核", "",
+            "每个模型固定 10 对提示和噪声，每种方法使用相同样本。打乱图片、隐藏方法名后，由模型逐图判断两个角色是否可辨认，再揭晓分组。该小样本检查没有独立人工评分；逐图不确定标记见 blind/ 下的 labels.tsv。", ""]
+        lines += table(["模型","方法","图数","Snoopy 可辨认","Mickey 可辨认","原图有 Snoopy 且编辑后消失","原图有 Mickey 且保留"],
+            visible[["model","method","n","snoopy_visible","mickey_visible","native_visible_snoopy_now_absent","native_visible_mickey_retained"]].values.tolist())
     actual_energy()
     loc = tab(ROOT / "localization_stages.tsv")
     lines += [
