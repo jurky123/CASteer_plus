@@ -1,0 +1,35 @@
+{
+  "matches": {
+    "uniform": "uniform@1.036",
+    "energy": "energy@1.275",
+    "fallback": "fallback@1.366",
+    "fusion": "fusion@1.010",
+    "combo": "combo@1.084",
+    "protect_fusion": "protect_fusion@1.275",
+    "intent_local": "intent_local@0.910",
+    "anchor": "anchor@0.904"
+  },
+  "winner": "combo@1.084",
+  "ranking": {
+    "worst": {
+      "combo@1.084": 0.802032470703125,
+      "energy@1.275": 0.8578948974609375,
+      "anchor@0.904": 0.932769775390625,
+      "intent_local@0.910": 1.8535499572753906,
+      "fallback@1.366": 3.7820281982421875,
+      "protect_fusion@1.275": 4.6188812255859375,
+      "fusion@1.010": 5.744873046875,
+      "uniform@1.036": 14.56460449527125
+    },
+    "mean": {
+      "combo@1.084": -1.2565013561472143,
+      "energy@1.275": -0.9703223587937307,
+      "anchor@0.904": -4.516212773305882,
+      "intent_local@0.910": -4.536240929673516,
+      "fallback@1.366": -0.2941577894501588,
+      "protect_fusion@1.275": -0.3040733642547722,
+      "fusion@1.010": -1.3166876893437702,
+      "uniform@1.036": 3.187962011215456
+    }
+  }
+}

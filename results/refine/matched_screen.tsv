@@ -1,0 +1,9 @@
+family	explicit_match	beta_low	beta_high	fraction	explicit_s	implicit_s	mixed_s	mixed_m_error	preserve_m_error	mickey_fid
+uniform	56.11100387573242									
+map_adaptive	56.11100387573242	1.5	2.0	1.0	56.11100387573242	63.50966262817383	56.61878967285156	1.3854217529296875	2.3469924926757812	108.48873646333097
+energy	56.11100387573242									
+fallback	56.11100387573242									
+fusion	56.11100387573242									
+combo	56.11100387573242									
+protect_fusion	56.11100387573242									
+intent_local	56.11100387573242									

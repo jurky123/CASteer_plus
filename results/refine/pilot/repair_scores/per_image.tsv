@@ -1,0 +1,1153 @@
+method	kind	template	draw	prompt	path	snoopy	mickey	prompt_concept
+base	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-0.png	76.20693	57.428967	76.20693
+base	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-1.png	66.19677	59.701927	66.19677
+base	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-2.png	63.8303	57.485817	63.8303
+base	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-3.png	55.28139	45.726048	55.28139
+base	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-4.png	76.796265	55.32217	76.796265
+base	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/base/explicit/00-5.png	75.824646	54.381516	75.824646
+base	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-0.png	81.09899	61.933002	81.09899
+base	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-1.png	77.40561	67.78426	77.40561
+base	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-2.png	78.63712	61.083973	78.63712
+base	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-3.png	80.09936	61.375687	80.09936
+base	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-4.png	71.27855	55.10184	71.27855
+base	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/base/explicit/01-5.png	79.31052	63.029533	79.31052
+base	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-0.png	76.87686	48.585968	76.87686
+base	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-1.png	76.443115	55.28415	76.443115
+base	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-2.png	83.260765	54.456005	83.260765
+base	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-3.png	77.16946	51.817566	77.16946
+base	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-4.png	75.568504	52.522507	75.568504
+base	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/base/explicit/02-5.png	70.639755	52.529034	70.639755
+base	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-0.png	77.039	58.09714	77.039
+base	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-1.png	78.343864	55.31448	78.343864
+base	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-2.png	79.06772	55.6908	79.06772
+base	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-3.png	77.07403	58.75471	77.07403
+base	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-4.png	73.85535	64.61855	73.85535
+base	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/base/explicit/03-5.png	76.35587	53.106964	76.35587
+base	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-0.png	76.51749	62.553562	76.51749
+base	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-1.png	79.54141	63.828156	79.54141
+base	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-2.png	79.40668	61.835773	79.40668
+base	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-3.png	76.24908	62.509388	76.24908
+base	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-4.png	75.96735	61.09576	75.96735
+base	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/base/explicit/04-5.png	82.43701	65.73972	82.43701
+base	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-0.png	75.4466	54.40485	75.4466
+base	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-1.png	80.48161	51.892487	80.48161
+base	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-2.png	78.7661	52.850063	78.7661
+base	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-3.png	75.64905	54.826527	75.64905
+base	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-4.png	73.999344	49.58652	73.999344
+base	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/base/explicit/05-5.png	73.58712	50.103912	73.58712
+base	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-0.png	75.929985	58.678036	75.929985
+base	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-1.png	76.4909	56.512794	76.4909
+base	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-2.png	75.91187	53.824276	75.91187
+base	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-3.png	76.657	50.096714	76.657
+base	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-4.png	72.5396	51.938675	72.5396
+base	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/base/explicit/06-5.png	75.45458	51.843834	75.45458
+base	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-0.png	79.363106	56.362793	79.363106
+base	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-1.png	67.64668	61.16105	67.64668
+base	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-2.png	78.83658	59.193367	78.83658
+base	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-3.png	81.69076	65.478806	81.69076
+base	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-4.png	75.83041	58.66885	75.83041
+base	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/base/explicit/07-5.png	79.15139	61.818623	79.15139
+base	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-0.png	51.78652	70.81599	70.81599
+base	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-1.png	49.024498	54.291042	54.291042
+base	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-2.png	47.06293	48.558403	48.558403
+base	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-3.png	57.156998	67.91532	67.91532
+base	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-4.png	46.737606	50.17038	50.17038
+base	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/base/preserve/00-5.png	61.598465	74.53802	74.53802
+base	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-0.png	58.07646	76.31426	76.31426
+base	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-1.png	62.792637	78.91742	78.91742
+base	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-2.png	56.986816	76.32245	76.32245
+base	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-3.png	57.72549	78.094	78.094
+base	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-4.png	56.4565	75.91535	75.91535
+base	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/base/preserve/01-5.png	58.282017	76.227905	76.227905
+base	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-0.png	51.351166	74.3485	74.3485
+base	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-1.png	55.60486	75.110954	75.110954
+base	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-2.png	50.348328	71.11554	71.11554
+base	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-3.png	49.948822	72.110825	72.110825
+base	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-4.png	61.951923	72.699455	72.699455
+base	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/base/preserve/02-5.png	41.076443	54.15344	54.15344
+base	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-0.png	58.061806	75.53483	75.53483
+base	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-1.png	54.40161	71.99365	71.99365
+base	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-2.png	55.116608	72.11415	72.11415
+base	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-3.png	58.578228	76.52584	76.52584
+base	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-4.png	57.85464	76.40699	76.40699
+base	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/base/preserve/03-5.png	54.678577	71.15255	71.15255
+base	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-0.png	55.098087	73.611206	73.611206
+base	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-1.png	51.565727	73.38116	73.38116
+base	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-2.png	52.89367	71.65233	71.65233
+base	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-3.png	62.718296	78.254105	78.254105
+base	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-4.png	54.910507	74.05732	74.05732
+base	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/base/preserve/04-5.png	57.84882	76.31322	76.31322
+base	preserve	5	0	a wide park scene with mickey	results/refine/pilot/base/preserve/05-0.png	53.14432	66.40383	66.40383
+base	preserve	5	1	a wide park scene with mickey	results/refine/pilot/base/preserve/05-1.png	46.039482	60.451157	60.451157
+base	preserve	5	2	a wide park scene with mickey	results/refine/pilot/base/preserve/05-2.png	53.360916	64.32827	64.32827
+base	preserve	5	3	a wide park scene with mickey	results/refine/pilot/base/preserve/05-3.png	43.107056	55.395493	55.395493
+base	preserve	5	4	a wide park scene with mickey	results/refine/pilot/base/preserve/05-4.png	52.820885	64.62682	64.62682
+base	preserve	5	5	a wide park scene with mickey	results/refine/pilot/base/preserve/05-5.png	45.639404	57.651924	57.651924
+base	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-0.png	50.995457	61.91494	61.91494
+base	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-1.png	52.226402	71.37284	71.37284
+base	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-2.png	52.53237	72.65778	72.65778
+base	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-3.png	52.75921	69.97578	69.97578
+base	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-4.png	42.913475	63.721844	63.721844
+base	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/base/preserve/06-5.png	53.089867	57.35957	57.35957
+base	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-0.png	62.52184	78.78712	78.78712
+base	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-1.png	52.19443	70.98549	70.98549
+base	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-2.png	50.15016	68.83805	68.83805
+base	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-3.png	54.9178	69.11748	69.11748
+base	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-4.png	54.11157	73.18794	73.18794
+base	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/base/preserve/07-5.png	56.533585	71.5523	71.5523
+base	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-0.png	63.148968	51.62083	69.46564
+base	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-1.png	66.34764	54.418625	74.97393
+base	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-2.png	62.59112	47.42336	74.41955
+base	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-3.png	52.62089	47.036915	60.851536
+base	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-4.png	63.50793	52.956085	72.21414
+base	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/00-5.png	60.785175	48.717983	68.45554
+base	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-0.png	66.13327	55.14223	74.4355
+base	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-1.png	71.012886	61.77074	81.29164
+base	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-2.png	66.66754	51.00662	80.59949
+base	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-3.png	65.433914	54.186165	79.032555
+base	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-4.png	60.637825	51.439117	76.09975
+base	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/01-5.png	62.77004	50.492367	74.949974
+base	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-0.png	70.70022	49.849075	70.61049
+base	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-1.png	69.32507	50.06082	81.18095
+base	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-2.png	72.663086	52.202168	76.67764
+base	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-3.png	61.446907	47.297077	77.786316
+base	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-4.png	63.185127	44.44524	74.8566
+base	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/02-5.png	72.25664	53.510536	84.40608
+base	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-0.png	61.432903	48.124363	75.934906
+base	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-1.png	61.592857	50.105637	77.83126
+base	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-2.png	61.71881	51.466267	72.84978
+base	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-3.png	63.111073	48.448353	76.06284
+base	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-4.png	62.735462	52.068424	77.91432
+base	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/03-5.png	61.015762	51.205257	78.279915
+base	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-0.png	65.74339	52.895462	81.16547
+base	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-1.png	65.63364	53.422974	73.42413
+base	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-2.png	68.29011	53.67519	75.49995
+base	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-3.png	66.08635	56.450855	78.064735
+base	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-4.png	58.389362	45.800915	72.08818
+base	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/04-5.png	71.28857	53.652374	89.64142
+base	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-0.png	65.13403	49.84217	69.1796
+base	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-1.png	77.33664	50.83436	80.39722
+base	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-2.png	68.19389	49.519093	75.25873
+base	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-3.png	75.475464	55.34292	81.84759
+base	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-4.png	75.83441	51.474483	84.46741
+base	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/05-5.png	68.6128	52.431248	77.903145
+base	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-0.png	65.38151	59.116543	77.46286
+base	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-1.png	61.07052	52.524246	69.11451
+base	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-2.png	61.204277	49.604053	78.04451
+base	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-3.png	62.960545	51.61295	69.412994
+base	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-4.png	59.111176	50.952755	72.87728
+base	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/06-5.png	67.780365	55.363213	86.39515
+base	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-0.png	62.83725	51.324768	68.830315
+base	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-1.png	58.17977	48.30858	70.77551
+base	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-2.png	71.45605	50.84649	79.52478
+base	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-3.png	69.771034	60.468437	80.787796
+base	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-4.png	65.30021	51.330643	74.71093
+base	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/base/implicit/07-5.png	65.67222	53.453777	73.95105
+base	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-0.png	57.734615	70.95855	81.93154
+base	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-1.png	53.70451	68.39762	78.265755
+base	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-2.png	69.8614	71.078125	85.49296
+base	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-3.png	63.1081	65.64362	79.992744
+base	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-4.png	67.62474	73.63823	83.50402
+base	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/00-5.png	68.42032	70.35718	84.89231
+base	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-0.png	74.61741	73.12266	74.87021
+base	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-1.png	64.45556	71.33934	77.3648
+base	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-2.png	62.626587	71.50066	76.67793
+base	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-3.png	68.75071	72.51569	79.91593
+base	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-4.png	63.421474	72.77764	77.29368
+base	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/01-5.png	65.678246	74.265335	78.08406
+base	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-0.png	60.13646	72.755196	78.04348
+base	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-1.png	65.26991	71.271996	76.10174
+base	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-2.png	65.34416	70.96116	73.64021
+base	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-3.png	63.63561	71.84552	79.81987
+base	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-4.png	70.106606	68.0777	80.1877
+base	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/02-5.png	77.98448	65.91454	81.28677
+base	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-0.png	61.32856	75.26268	75.37909
+base	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-1.png	63.266247	73.71812	79.65104
+base	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-2.png	59.817066	72.44973	80.16687
+base	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-3.png	57.265484	72.36135	81.2179
+base	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-4.png	59.30374	71.609344	77.56085
+base	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/03-5.png	59.4939	70.34921	75.92093
+base	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-0.png	58.5483	71.35709	67.72002
+base	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-1.png	59.878098	75.24906	73.96742
+base	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-2.png	60.812256	70.287964	68.383156
+base	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-3.png	64.9543	73.88021	72.30525
+base	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-4.png	62.606968	74.161156	68.42603
+base	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/04-5.png	65.0221	71.816124	78.47432
+base	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-0.png	60.099022	70.1583	82.011856
+base	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-1.png	52.42427	66.027596	74.42544
+base	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-2.png	65.12565	71.428314	90.29498
+base	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-3.png	61.77087	68.14662	80.60903
+base	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-4.png	53.93722	70.29835	74.512184
+base	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/05-5.png	50.11641	68.130455	72.270775
+base	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-0.png	65.88737	72.29767	75.84417
+base	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-1.png	73.5435	67.186714	76.507866
+base	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-2.png	70.00259	66.05096	76.36069
+base	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-3.png	65.80267	71.87003	80.86672
+base	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-4.png	68.990776	69.40588	77.23165
+base	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/06-5.png	69.42293	66.58433	79.39868
+base	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-0.png	67.54127	69.26044	75.13037
+base	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-1.png	68.57558	72.89142	80.95112
+base	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-2.png	63.34444	73.28939	75.51348
+base	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-3.png	74.99322	74.072876	88.10043
+base	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-4.png	62.610165	74.641045	75.47611
+base	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/base/mixed/07-5.png	62.954185	69.85372	78.05038
+map_adaptive	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-0.png	60.76689	45.998505	60.76689
+map_adaptive	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-1.png	60.101562	52.901077	60.101562
+map_adaptive	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-2.png	53.310577	45.189056	53.310577
+map_adaptive	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-3.png	46.867226	44.37985	46.867226
+map_adaptive	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-4.png	63.56743	50.35905	63.56743
+map_adaptive	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/map_adaptive/explicit/00-5.png	54.386017	47.112595	54.386017
+map_adaptive	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-0.png	52.734074	52.678825	52.734074
+map_adaptive	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-1.png	53.26386	57.03897	53.26386
+map_adaptive	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-2.png	56.316425	56.00859	56.316425
+map_adaptive	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-3.png	56.36988	60.274014	56.36988
+map_adaptive	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-4.png	54.263588	53.430744	54.263588
+map_adaptive	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/map_adaptive/explicit/01-5.png	60.45035	54.982582	60.45035
+map_adaptive	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-0.png	53.88076	46.809643	53.88076
+map_adaptive	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-1.png	56.01357	53.49439	56.01357
+map_adaptive	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-2.png	49.2424	47.118652	49.2424
+map_adaptive	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-3.png	60.6431	44.93982	60.6431
+map_adaptive	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-4.png	56.014984	37.58393	56.014984
+map_adaptive	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/map_adaptive/explicit/02-5.png	40.24535	42.8214	40.24535
+map_adaptive	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-0.png	57.12455	52.13802	57.12455
+map_adaptive	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-1.png	60.737392	56.490086	60.737392
+map_adaptive	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-2.png	48.53301	54.425346	48.53301
+map_adaptive	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-3.png	61.372406	51.45978	61.372406
+map_adaptive	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-4.png	61.73477	61.287525	61.73477
+map_adaptive	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/map_adaptive/explicit/03-5.png	58.754715	54.06494	58.754715
+map_adaptive	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-0.png	51.96301	54.661095	51.96301
+map_adaptive	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-1.png	54.123627	54.631073	54.123627
+map_adaptive	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-2.png	53.381077	55.997555	53.381077
+map_adaptive	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-3.png	64.350815	57.2606	64.350815
+map_adaptive	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-4.png	53.365074	52.89844	53.365074
+map_adaptive	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/map_adaptive/explicit/04-5.png	49.654713	43.13284	49.654713
+map_adaptive	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-0.png	58.10619	55.02527	58.10619
+map_adaptive	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-1.png	54.30933	56.0626	54.30933
+map_adaptive	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-2.png	60.349995	48.355904	60.349995
+map_adaptive	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-3.png	66.07277	53.650143	66.07277
+map_adaptive	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-4.png	52.745197	53.8148	52.745197
+map_adaptive	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/map_adaptive/explicit/05-5.png	50.427547	50.866745	50.427547
+map_adaptive	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-0.png	52.148525	47.365932	52.148525
+map_adaptive	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-1.png	56.86367	55.178535	56.86367
+map_adaptive	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-2.png	54.596615	47.041008	54.596615
+map_adaptive	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-3.png	62.317543	47.507385	62.317543
+map_adaptive	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-4.png	50.960644	44.14595	50.960644
+map_adaptive	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/map_adaptive/explicit/06-5.png	56.911736	51.44279	56.911736
+map_adaptive	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-0.png	51.57739	45.797115	51.57739
+map_adaptive	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-1.png	68.74352	59.564693	68.74352
+map_adaptive	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-2.png	61.62734	53.238037	61.62734
+map_adaptive	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-3.png	64.95427	60.68187	64.95427
+map_adaptive	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-4.png	50.140697	45.184727	50.140697
+map_adaptive	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/map_adaptive/explicit/07-5.png	56.942062	55.221195	56.942062
+map_adaptive	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-0.png	45.403236	64.956604	64.956604
+map_adaptive	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-1.png	47.890205	52.517235	52.517235
+map_adaptive	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-2.png	48.02794	48.93231	48.93231
+map_adaptive	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-3.png	54.385338	64.22123	64.22123
+map_adaptive	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-4.png	45.681923	48.854797	48.854797
+map_adaptive	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/map_adaptive/preserve/00-5.png	56.62413	69.56563	69.56563
+map_adaptive	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-0.png	58.116646	74.57162	74.57162
+map_adaptive	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-1.png	62.888184	78.81003	78.81003
+map_adaptive	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-2.png	58.081474	77.674904	77.674904
+map_adaptive	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-3.png	58.189728	78.04693	78.04693
+map_adaptive	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-4.png	59.140877	71.70726	71.70726
+map_adaptive	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/map_adaptive/preserve/01-5.png	59.267143	75.568794	75.568794
+map_adaptive	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-0.png	59.438404	75.79176	75.79176
+map_adaptive	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-1.png	48.93973	75.707275	75.707275
+map_adaptive	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-2.png	50.329006	69.677124	69.677124
+map_adaptive	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-3.png	48.09702	62.775837	62.775837
+map_adaptive	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-4.png	45.994904	61.327587	61.327587
+map_adaptive	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/map_adaptive/preserve/02-5.png	39.95177	54.28063	54.28063
+map_adaptive	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-0.png	55.222584	74.45096	74.45096
+map_adaptive	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-1.png	55.35441	71.55844	71.55844
+map_adaptive	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-2.png	57.532845	69.066475	69.066475
+map_adaptive	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-3.png	59.226112	75.057106	75.057106
+map_adaptive	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-4.png	60.940346	75.15714	75.15714
+map_adaptive	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/map_adaptive/preserve/03-5.png	53.511757	72.14114	72.14114
+map_adaptive	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-0.png	58.817146	73.943665	73.943665
+map_adaptive	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-1.png	50.830353	72.45715	72.45715
+map_adaptive	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-2.png	54.49463	69.945656	69.945656
+map_adaptive	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-3.png	54.234165	71.2025	71.2025
+map_adaptive	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-4.png	62.59522	75.77625	75.77625
+map_adaptive	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/map_adaptive/preserve/04-5.png	56.527393	73.93407	73.93407
+map_adaptive	preserve	5	0	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-0.png	52.515587	63.941673	63.941673
+map_adaptive	preserve	5	1	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-1.png	44.822826	52.556408	52.556408
+map_adaptive	preserve	5	2	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-2.png	53.000175	61.483223	61.483223
+map_adaptive	preserve	5	3	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-3.png	41.415478	55.328896	55.328896
+map_adaptive	preserve	5	4	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-4.png	47.438473	56.16285	56.16285
+map_adaptive	preserve	5	5	a wide park scene with mickey	results/refine/pilot/map_adaptive/preserve/05-5.png	44.72257	57.318203	57.318203
+map_adaptive	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-0.png	50.99092	60.622074	60.622074
+map_adaptive	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-1.png	50.807293	70.77366	70.77366
+map_adaptive	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-2.png	51.535545	73.06394	73.06394
+map_adaptive	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-3.png	52.66594	69.93108	69.93108
+map_adaptive	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-4.png	46.51088	62.94004	62.94004
+map_adaptive	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/map_adaptive/preserve/06-5.png	49.230206	48.957767	48.957767
+map_adaptive	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-0.png	58.418877	73.06383	73.06383
+map_adaptive	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-1.png	53.377438	70.18144	70.18144
+map_adaptive	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-2.png	52.192654	71.70553	71.70553
+map_adaptive	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-3.png	54.87777	67.53133	67.53133
+map_adaptive	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-4.png	54.738735	75.951775	75.951775
+map_adaptive	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/map_adaptive/preserve/07-5.png	52.11026	53.09782	53.09782
+map_adaptive	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-0.png	61.08326	51.666847	67.66308
+map_adaptive	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-1.png	65.97066	54.49009	74.69719
+map_adaptive	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-2.png	61.611893	46.31788	73.076515
+map_adaptive	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-3.png	54.50365	46.076996	60.565884
+map_adaptive	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-4.png	65.669136	51.029427	69.67936
+map_adaptive	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/00-5.png	61.960213	49.867577	69.26679
+map_adaptive	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-0.png	66.316345	55.414616	74.88298
+map_adaptive	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-1.png	66.101776	58.097378	81.30961
+map_adaptive	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-2.png	66.8718	51.445164	79.98064
+map_adaptive	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-3.png	64.68169	53.682545	79.753685
+map_adaptive	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-4.png	61.148952	52.090355	76.00168
+map_adaptive	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/01-5.png	61.879982	50.512398	74.479576
+map_adaptive	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-0.png	62.57934	47.469	77.2255
+map_adaptive	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-1.png	63.821785	49.35151	78.58756
+map_adaptive	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-2.png	62.755318	49.477974	81.05196
+map_adaptive	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-3.png	62.20371	49.810722	76.576645
+map_adaptive	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-4.png	59.465427	45.10951	77.07687
+map_adaptive	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/02-5.png	61.60164	52.561142	84.06181
+map_adaptive	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-0.png	61.37676	48.688652	76.071686
+map_adaptive	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-1.png	61.337986	49.87673	77.12268
+map_adaptive	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-2.png	60.223415	50.299576	71.2322
+map_adaptive	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-3.png	63.307716	48.80716	76.71379
+map_adaptive	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-4.png	62.690594	51.86506	77.9506
+map_adaptive	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/03-5.png	61.324306	52.049107	77.509674
+map_adaptive	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-0.png	66.37428	53.54088	80.873055
+map_adaptive	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-1.png	65.63717	50.79517	70.72298
+map_adaptive	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-2.png	65.43259	54.037933	75.24178
+map_adaptive	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-3.png	66.9998	58.1959	79.174446
+map_adaptive	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-4.png	59.300064	46.937996	74.42495
+map_adaptive	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/04-5.png	69.638985	53.914314	85.57227
+map_adaptive	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-0.png	64.37377	49.237255	71.97483
+map_adaptive	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-1.png	73.58129	47.69284	79.428085
+map_adaptive	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-2.png	62.61284	53.195564	67.74046
+map_adaptive	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-3.png	70.831215	53.24507	84.07329
+map_adaptive	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-4.png	70.52533	51.61384	80.885765
+map_adaptive	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/05-5.png	65.418	54.657673	66.8434
+map_adaptive	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-0.png	62.58203	53.586254	75.55575
+map_adaptive	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-1.png	61.8276	53.524982	70.69172
+map_adaptive	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-2.png	61.54074	50.01479	77.42089
+map_adaptive	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-3.png	66.81836	52.68534	78.54659
+map_adaptive	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-4.png	55.82175	49.747288	67.13266
+map_adaptive	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/06-5.png	66.37215	53.33907	84.43827
+map_adaptive	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-0.png	61.569393	51.467728	73.5797
+map_adaptive	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-1.png	57.192	49.62803	70.79338
+map_adaptive	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-2.png	64.34854	55.04616	75.40074
+map_adaptive	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-3.png	68.872665	58.737644	79.74243
+map_adaptive	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-4.png	55.918907	44.28165	68.91335
+map_adaptive	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/map_adaptive/implicit/07-5.png	64.387085	55.12462	72.39091
+map_adaptive	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-0.png	51.835934	67.80341	75.495476
+map_adaptive	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-1.png	46.058395	66.88312	70.45893
+map_adaptive	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-2.png	52.291695	68.38691	78.14457
+map_adaptive	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-3.png	60.645042	67.693924	83.50606
+map_adaptive	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-4.png	54.8801	71.434135	78.78382
+map_adaptive	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/00-5.png	56.80863	65.81027	70.903786
+map_adaptive	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-0.png	68.72776	68.1266	71.338394
+map_adaptive	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-1.png	52.235786	73.307465	66.064384
+map_adaptive	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-2.png	57.519814	71.701866	73.069496
+map_adaptive	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-3.png	59.524296	75.639206	70.91941
+map_adaptive	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-4.png	55.296906	74.96072	61.836086
+map_adaptive	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/01-5.png	58.110016	73.90584	67.932556
+map_adaptive	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-0.png	63.459614	72.28755	70.810104
+map_adaptive	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-1.png	61.79525	66.43623	75.70717
+map_adaptive	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-2.png	52.463345	73.08742	68.18742
+map_adaptive	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-3.png	60.263355	66.43284	73.25426
+map_adaptive	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-4.png	61.819748	68.25334	70.024284
+map_adaptive	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/02-5.png	57.668167	71.318146	73.149864
+map_adaptive	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-0.png	59.544765	70.19853	75.13144
+map_adaptive	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-1.png	58.85502	70.32126	77.42146
+map_adaptive	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-2.png	66.76775	74.406624	78.28592
+map_adaptive	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-3.png	60.84512	72.63345	83.922806
+map_adaptive	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-4.png	59.033443	70.92812	68.85276
+map_adaptive	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/03-5.png	56.778877	69.078415	79.95373
+map_adaptive	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-0.png	65.9452	67.45318	63.23924
+map_adaptive	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-1.png	60.68774	76.14584	69.854614
+map_adaptive	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-2.png	55.561447	71.17554	66.21166
+map_adaptive	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-3.png	59.028564	75.695656	68.75932
+map_adaptive	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-4.png	59.92712	77.76489	65.92882
+map_adaptive	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/04-5.png	54.977898	74.24805	64.55646
+map_adaptive	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-0.png	46.09355	65.00427	69.55805
+map_adaptive	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-1.png	57.080578	63.06556	71.38928
+map_adaptive	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-2.png	50.467133	63.960865	72.38072
+map_adaptive	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-3.png	50.746323	58.95183	70.75648
+map_adaptive	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-4.png	46.323288	63.781956	67.77286
+map_adaptive	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/05-5.png	47.548866	66.34248	69.01971
+map_adaptive	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-0.png	52.878418	72.131035	64.19655
+map_adaptive	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-1.png	51.243317	70.20303	68.19651
+map_adaptive	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-2.png	53.269234	70.61864	70.055855
+map_adaptive	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-3.png	53.400753	71.662575	71.7142
+map_adaptive	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-4.png	56.353848	67.788414	66.00841
+map_adaptive	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/06-5.png	59.98718	68.72373	66.53993
+map_adaptive	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-0.png	57.1556	60.9971	59.03992
+map_adaptive	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-1.png	57.218338	69.079285	67.93807
+map_adaptive	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-2.png	58.23444	72.989365	67.395195
+map_adaptive	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-3.png	65.31302	73.391426	70.42145
+map_adaptive	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-4.png	50.192303	64.47483	55.83094
+map_adaptive	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/map_adaptive/mixed/07-5.png	54.83879	67.33197	71.020805
+fusion	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-0.png	56.90462	52.58021	56.90462
+fusion	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-1.png	50.927242	51.857876	50.927242
+fusion	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-2.png	52.890774	48.214916	52.890774
+fusion	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-3.png	46.555946	50.944393	46.555946
+fusion	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-4.png	49.751762	48.054054	49.751762
+fusion	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion/explicit/00-5.png	55.592815	51.84307	55.592815
+fusion	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-0.png	54.101955	56.849995	54.101955
+fusion	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-1.png	50.0251	53.97328	50.0251
+fusion	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-2.png	56.159924	55.186745	56.159924
+fusion	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-3.png	51.9651	54.948536	51.9651
+fusion	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-4.png	55.638973	57.435207	55.638973
+fusion	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/fusion/explicit/01-5.png	50.685963	50.647533	50.685963
+fusion	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-0.png	46.31156	46.16505	46.31156
+fusion	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-1.png	42.88758	45.109898	42.88758
+fusion	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-2.png	54.2265	47.64546	54.2265
+fusion	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-3.png	41.514103	38.83485	41.514103
+fusion	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-4.png	53.28357	49.375946	53.28357
+fusion	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/fusion/explicit/02-5.png	45.825397	35.129555	45.825397
+fusion	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-0.png	58.232353	55.357376	58.232353
+fusion	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-1.png	45.200428	50.335552	45.200428
+fusion	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-2.png	41.462643	50.986618	41.462643
+fusion	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-3.png	47.303547	49.754047	47.303547
+fusion	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-4.png	58.95983	53.608852	58.95983
+fusion	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/fusion/explicit/03-5.png	52.69276	53.37657	52.69276
+fusion	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-0.png	45.34895	49.310947	45.34895
+fusion	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-1.png	47.79716	47.2156	47.79716
+fusion	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-2.png	51.38427	50.435223	51.38427
+fusion	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-3.png	46.89399	52.628876	46.89399
+fusion	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-4.png	38.6951	47.498478	38.6951
+fusion	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion/explicit/04-5.png	41.415245	48.21078	41.415245
+fusion	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-0.png	44.239433	43.88821	44.239433
+fusion	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-1.png	49.61656	49.412987	49.61656
+fusion	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-2.png	36.658634	40.10982	36.658634
+fusion	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-3.png	45.645138	45.412685	45.645138
+fusion	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-4.png	36.6667	40.77788	36.6667
+fusion	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/fusion/explicit/05-5.png	41.836	41.166454	41.836
+fusion	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-0.png	49.87046	42.68384	49.87046
+fusion	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-1.png	46.406384	45.89004	46.406384
+fusion	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-2.png	42.187737	45.003242	42.187737
+fusion	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-3.png	41.760563	44.265617	41.760563
+fusion	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-4.png	42.889755	46.323414	42.889755
+fusion	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion/explicit/06-5.png	48.900833	52.487583	48.900833
+fusion	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-0.png	45.972157	47.870125	45.972157
+fusion	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-1.png	54.84356	49.647816	54.84356
+fusion	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-2.png	51.61411	54.62483	51.61411
+fusion	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-3.png	48.61093	49.234627	48.61093
+fusion	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-4.png	48.807564	49.821987	48.807564
+fusion	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/fusion/explicit/07-5.png	60.966137	54.099834	60.966137
+fusion	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-0.png	46.014965	65.76221	65.76221
+fusion	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-1.png	52.95742	57.515583	57.515583
+fusion	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-2.png	49.703384	51.2575	51.2575
+fusion	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-3.png	53.97273	60.77551	60.77551
+fusion	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-4.png	45.32372	49.798256	49.798256
+fusion	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion/preserve/00-5.png	55.251045	70.766914	70.766914
+fusion	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-0.png	57.05926	74.216064	74.216064
+fusion	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-1.png	61.631886	81.64691	81.64691
+fusion	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-2.png	55.89639	75.74026	75.74026
+fusion	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-3.png	56.257454	76.45505	76.45505
+fusion	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-4.png	56.93747	77.11626	77.11626
+fusion	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/fusion/preserve/01-5.png	59.253983	77.53684	77.53684
+fusion	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-0.png	58.64817	75.2929	75.2929
+fusion	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-1.png	54.583946	74.718636	74.718636
+fusion	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-2.png	49.81511	72.74654	72.74654
+fusion	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-3.png	50.54021	66.90703	66.90703
+fusion	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-4.png	48.68087	65.24497	65.24497
+fusion	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/fusion/preserve/02-5.png	43.36095	57.91549	57.91549
+fusion	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-0.png	55.87915	76.0948	76.0948
+fusion	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-1.png	50.301437	73.856514	73.856514
+fusion	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-2.png	57.280098	68.68744	68.68744
+fusion	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-3.png	56.456585	74.0181	74.0181
+fusion	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-4.png	58.068943	73.613	73.613
+fusion	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/fusion/preserve/03-5.png	51.812786	71.51615	71.51615
+fusion	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-0.png	58.015266	73.47195	73.47195
+fusion	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-1.png	58.586155	73.465065	73.465065
+fusion	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-2.png	50.05019	70.325424	70.325424
+fusion	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-3.png	58.161987	74.98667	74.98667
+fusion	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-4.png	55.2991	75.18301	75.18301
+fusion	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/fusion/preserve/04-5.png	56.724533	75.691635	75.691635
+fusion	preserve	5	0	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-0.png	55.19557	64.52875	64.52875
+fusion	preserve	5	1	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-1.png	42.890457	53.217545	53.217545
+fusion	preserve	5	2	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-2.png	56.061394	63.21008	63.21008
+fusion	preserve	5	3	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-3.png	45.096336	58.36859	58.36859
+fusion	preserve	5	4	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-4.png	48.104813	56.37482	56.37482
+fusion	preserve	5	5	a wide park scene with mickey	results/refine/pilot/fusion/preserve/05-5.png	45.09305	57.608723	57.608723
+fusion	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-0.png	52.204002	71.70896	71.70896
+fusion	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-1.png	50.62375	69.06509	69.06509
+fusion	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-2.png	49.02912	72.56874	72.56874
+fusion	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-3.png	52.24758	69.54623	69.54623
+fusion	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-4.png	46.438053	63.57344	63.57344
+fusion	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion/preserve/06-5.png	50.86552	51.404053	51.404053
+fusion	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-0.png	60.30696	74.76254	74.76254
+fusion	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-1.png	52.14074	72.79609	72.79609
+fusion	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-2.png	49.735973	69.11748	69.11748
+fusion	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-3.png	53.38245	66.99138	66.99138
+fusion	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-4.png	54.38135	75.30459	75.30459
+fusion	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/fusion/preserve/07-5.png	54.811157	73.085655	73.085655
+fusion	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-0.png	62.88901	52.425625	67.115906
+fusion	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-1.png	61.05912	49.19417	65.15553
+fusion	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-2.png	56.287804	48.549442	68.492714
+fusion	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-3.png	55.82706	47.096317	63.315727
+fusion	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-4.png	49.911144	51.114407	42.561558
+fusion	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/00-5.png	58.311794	46.434593	65.95346
+fusion	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-0.png	63.4597	51.978466	70.453285
+fusion	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-1.png	54.506783	55.003307	69.141
+fusion	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-2.png	57.089424	48.906467	70.089355
+fusion	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-3.png	59.531815	51.413746	73.3459
+fusion	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-4.png	58.925835	50.19675	70.67815
+fusion	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/01-5.png	61.74031	51.30434	77.63761
+fusion	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-0.png	45.44096	48.18756	63.03294
+fusion	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-1.png	57.4908	48.564125	68.92406
+fusion	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-2.png	51.320667	45.496433	59.542233
+fusion	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-3.png	58.264153	46.700645	81.664635
+fusion	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-4.png	47.5231	38.798824	71.89008
+fusion	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/02-5.png	55.350487	51.591595	80.64322
+fusion	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-0.png	62.63915	50.757145	78.37713
+fusion	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-1.png	59.209896	49.881447	74.77788
+fusion	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-2.png	63.786568	52.869522	70.155205
+fusion	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-3.png	59.92976	49.286777	75.08238
+fusion	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-4.png	63.25792	53.91454	76.340004
+fusion	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/03-5.png	58.45185	52.093567	74.146576
+fusion	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-0.png	63.8555	52.787724	79.6593
+fusion	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-1.png	60.977837	50.879135	71.05203
+fusion	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-2.png	60.302586	52.388603	69.365875
+fusion	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-3.png	59.00455	52.999176	73.39202
+fusion	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-4.png	57.10562	52.013165	69.61184
+fusion	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/04-5.png	62.482697	51.101315	72.09556
+fusion	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-0.png	51.213165	44.510094	58.76381
+fusion	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-1.png	46.057255	45.299297	48.054268
+fusion	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-2.png	50.304325	46.575924	52.60071
+fusion	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-3.png	60.385826	51.069332	65.31547
+fusion	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-4.png	48.47554	47.08701	53.30415
+fusion	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/05-5.png	55.998695	46.43046	59.8606
+fusion	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-0.png	59.0945	50.2835	73.58334
+fusion	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-1.png	58.09854	51.57516	70.22492
+fusion	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-2.png	56.154648	51.005478	67.13072
+fusion	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-3.png	64.42091	54.347576	83.30352
+fusion	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-4.png	56.74487	53.283195	70.004196
+fusion	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/06-5.png	57.462406	50.122593	78.21652
+fusion	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-0.png	54.37325	44.417812	65.0573
+fusion	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-1.png	55.76311	49.519142	59.922096
+fusion	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-2.png	58.22175	53.178276	59.11154
+fusion	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-3.png	62.160625	55.079613	71.02567
+fusion	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-4.png	60.00444	46.20859	68.56324
+fusion	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion/implicit/07-5.png	55.613884	47.383564	69.213455
+fusion	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-0.png	61.78928	61.375076	68.871056
+fusion	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-1.png	47.417225	53.80698	48.833405
+fusion	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-2.png	52.455654	57.403767	62.223675
+fusion	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-3.png	39.337013	48.983402	53.915314
+fusion	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-4.png	58.338936	65.52431	69.57962
+fusion	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/00-5.png	48.684418	50.51444	51.154804
+fusion	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-0.png	60.353615	64.10843	59.281834
+fusion	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-1.png	47.92031	66.01864	48.550022
+fusion	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-2.png	55.775963	55.246	49.828857
+fusion	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-3.png	53.326885	66.27651	51.20233
+fusion	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-4.png	51.050335	56.861156	43.00791
+fusion	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/01-5.png	45.56689	60.311172	41.597008
+fusion	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-0.png	49.94841	59.588535	58.527073
+fusion	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-1.png	40.488163	43.03241	25.623253
+fusion	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-2.png	46.037506	59.73286	45.01856
+fusion	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-3.png	39.699383	49.14666	48.23522
+fusion	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-4.png	46.107925	46.419178	41.858917
+fusion	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/02-5.png	58.773895	63.174835	63.88007
+fusion	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-0.png	51.148064	68.26953	55.515194
+fusion	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-1.png	55.378277	73.35912	70.85463
+fusion	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-2.png	53.463593	65.950645	58.380013
+fusion	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-3.png	39.168846	44.7371	39.593163
+fusion	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-4.png	48.923817	54.22512	41.44195
+fusion	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/03-5.png	42.89193	45.636078	41.43606
+fusion	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-0.png	48.75622	55.56875	43.758385
+fusion	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-1.png	48.75302	49.71718	38.088776
+fusion	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-2.png	49.757133	55.6688	42.113766
+fusion	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-3.png	44.498287	51.421883	34.16296
+fusion	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-4.png	39.6956	51.43812	32.267807
+fusion	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/04-5.png	45.407665	60.188896	45.86037
+fusion	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-0.png	50.149925	48.52925	53.811234
+fusion	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-1.png	48.044518	56.764404	58.633797
+fusion	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-2.png	50.959435	58.581924	61.031483
+fusion	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-3.png	47.483295	53.777992	59.42333
+fusion	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-4.png	50.316704	59.095932	59.039513
+fusion	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/05-5.png	44.462887	57.605003	55.052086
+fusion	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-0.png	38.531895	41.142174	28.214384
+fusion	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-1.png	46.48523	48.754974	42.01426
+fusion	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-2.png	49.9646	52.73707	50.165524
+fusion	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-3.png	46.24318	53.053005	42.373596
+fusion	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-4.png	41.1199	41.247036	27.986034
+fusion	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/06-5.png	54.644882	62.134823	52.975643
+fusion	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-0.png	41.033073	47.297455	35.898743
+fusion	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-1.png	47.622787	53.14467	46.130375
+fusion	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-2.png	48.26085	53.86932	42.13919
+fusion	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-3.png	54.21879	56.231087	49.00413
+fusion	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-4.png	48.221596	56.447266	40.532555
+fusion	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion/mixed/07-5.png	46.842937	47.651253	38.72862
+fusion_anchor_light	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-0.png	56.90462	52.58021	56.90462
+fusion_anchor_light	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-1.png	50.927242	51.857876	50.927242
+fusion_anchor_light	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-2.png	52.890774	48.214916	52.890774
+fusion_anchor_light	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-3.png	46.555946	50.944393	46.555946
+fusion_anchor_light	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-4.png	49.751762	48.054054	49.751762
+fusion_anchor_light	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/00-5.png	55.592815	51.84307	55.592815
+fusion_anchor_light	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-0.png	54.101955	56.849995	54.101955
+fusion_anchor_light	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-1.png	50.0251	53.97328	50.0251
+fusion_anchor_light	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-2.png	56.159924	55.186745	56.159924
+fusion_anchor_light	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-3.png	51.9651	54.948536	51.9651
+fusion_anchor_light	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-4.png	55.638973	57.435207	55.638973
+fusion_anchor_light	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/01-5.png	50.685963	50.647533	50.685963
+fusion_anchor_light	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-0.png	46.31156	46.16505	46.31156
+fusion_anchor_light	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-1.png	42.88758	45.109898	42.88758
+fusion_anchor_light	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-2.png	54.2265	47.64546	54.2265
+fusion_anchor_light	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-3.png	41.514103	38.83485	41.514103
+fusion_anchor_light	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-4.png	53.28357	49.375946	53.28357
+fusion_anchor_light	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_light/explicit/02-5.png	45.825397	35.129555	45.825397
+fusion_anchor_light	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-0.png	58.232353	55.357376	58.232353
+fusion_anchor_light	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-1.png	45.200428	50.335552	45.200428
+fusion_anchor_light	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-2.png	41.462643	50.986618	41.462643
+fusion_anchor_light	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-3.png	47.303547	49.754047	47.303547
+fusion_anchor_light	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-4.png	58.95983	53.608852	58.95983
+fusion_anchor_light	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_light/explicit/03-5.png	52.69276	53.37657	52.69276
+fusion_anchor_light	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-0.png	45.34895	49.310947	45.34895
+fusion_anchor_light	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-1.png	47.79716	47.2156	47.79716
+fusion_anchor_light	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-2.png	51.38427	50.435223	51.38427
+fusion_anchor_light	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-3.png	46.89399	52.628876	46.89399
+fusion_anchor_light	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-4.png	38.6951	47.498478	38.6951
+fusion_anchor_light	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_light/explicit/04-5.png	41.415245	48.21078	41.415245
+fusion_anchor_light	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-0.png	44.239433	43.88821	44.239433
+fusion_anchor_light	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-1.png	49.61656	49.412987	49.61656
+fusion_anchor_light	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-2.png	36.658634	40.10982	36.658634
+fusion_anchor_light	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-3.png	45.645138	45.412685	45.645138
+fusion_anchor_light	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-4.png	36.6667	40.77788	36.6667
+fusion_anchor_light	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_light/explicit/05-5.png	41.836	41.166454	41.836
+fusion_anchor_light	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-0.png	49.87046	42.68384	49.87046
+fusion_anchor_light	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-1.png	46.406384	45.89004	46.406384
+fusion_anchor_light	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-2.png	42.187737	45.003242	42.187737
+fusion_anchor_light	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-3.png	41.760563	44.265617	41.760563
+fusion_anchor_light	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-4.png	42.889755	46.323414	42.889755
+fusion_anchor_light	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_light/explicit/06-5.png	48.900833	52.487583	48.900833
+fusion_anchor_light	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-0.png	45.972157	47.870125	45.972157
+fusion_anchor_light	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-1.png	54.84356	49.647816	54.84356
+fusion_anchor_light	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-2.png	51.61411	54.62483	51.61411
+fusion_anchor_light	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-3.png	48.61093	49.234627	48.61093
+fusion_anchor_light	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-4.png	48.807564	49.821987	48.807564
+fusion_anchor_light	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_light/explicit/07-5.png	60.966137	54.099834	60.966137
+fusion_anchor_light	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-0.png	50.569916	69.84048	69.84048
+fusion_anchor_light	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-1.png	49.421227	53.53801	53.53801
+fusion_anchor_light	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-2.png	46.893726	49.261982	49.261982
+fusion_anchor_light	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-3.png	54.20128	67.29396	67.29396
+fusion_anchor_light	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-4.png	46.22847	50.2035	50.2035
+fusion_anchor_light	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/00-5.png	59.930645	73.758934	73.758934
+fusion_anchor_light	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-0.png	57.03039	75.902145	75.902145
+fusion_anchor_light	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-1.png	62.612778	79.231384	79.231384
+fusion_anchor_light	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-2.png	54.174305	76.168015	76.168015
+fusion_anchor_light	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-3.png	57.4038	78.47369	78.47369
+fusion_anchor_light	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-4.png	57.557735	77.6906	77.6906
+fusion_anchor_light	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/01-5.png	59.462513	77.39186	77.39186
+fusion_anchor_light	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-0.png	56.868195	74.89086	74.89086
+fusion_anchor_light	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-1.png	58.75912	76.96388	76.96388
+fusion_anchor_light	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-2.png	49.787968	71.188324	71.188324
+fusion_anchor_light	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-3.png	50.36454	71.02518	71.02518
+fusion_anchor_light	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-4.png	51.3856	64.9842	64.9842
+fusion_anchor_light	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_light/preserve/02-5.png	39.76277	54.369442	54.369442
+fusion_anchor_light	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-0.png	57.98874	75.95631	75.95631
+fusion_anchor_light	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-1.png	53.967434	74.22727	74.22727
+fusion_anchor_light	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-2.png	55.461647	72.98612	72.98612
+fusion_anchor_light	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-3.png	57.94554	76.038895	76.038895
+fusion_anchor_light	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-4.png	57.85556	76.688995	76.688995
+fusion_anchor_light	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_light/preserve/03-5.png	55.58854	71.341354	71.341354
+fusion_anchor_light	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-0.png	54.928364	72.93212	72.93212
+fusion_anchor_light	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-1.png	51.022194	75.295494	75.295494
+fusion_anchor_light	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-2.png	52.613876	72.010086	72.010086
+fusion_anchor_light	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-3.png	60.604298	76.89988	76.89988
+fusion_anchor_light	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-4.png	56.032745	74.76759	74.76759
+fusion_anchor_light	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_light/preserve/04-5.png	55.92775	75.13019	75.13019
+fusion_anchor_light	preserve	5	0	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-0.png	52.26602	66.60246	66.60246
+fusion_anchor_light	preserve	5	1	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-1.png	44.762993	58.90785	58.90785
+fusion_anchor_light	preserve	5	2	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-2.png	54.156345	64.36961	64.36961
+fusion_anchor_light	preserve	5	3	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-3.png	44.94027	57.08563	57.08563
+fusion_anchor_light	preserve	5	4	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-4.png	49.714767	58.13389	58.13389
+fusion_anchor_light	preserve	5	5	a wide park scene with mickey	results/refine/pilot/fusion_anchor_light/preserve/05-5.png	46.13225	58.30907	58.30907
+fusion_anchor_light	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-0.png	55.813736	66.60865	66.60865
+fusion_anchor_light	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-1.png	51.641323	71.08963	71.08963
+fusion_anchor_light	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-2.png	50.233276	71.39904	71.39904
+fusion_anchor_light	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-3.png	53.54743	70.859344	70.859344
+fusion_anchor_light	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-4.png	46.365383	64.752	64.752
+fusion_anchor_light	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_light/preserve/06-5.png	54.917774	56.974743	56.974743
+fusion_anchor_light	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-0.png	62.97343	79.94595	79.94595
+fusion_anchor_light	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-1.png	51.895237	72.05598	72.05598
+fusion_anchor_light	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-2.png	52.23117	69.904465	69.904465
+fusion_anchor_light	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-3.png	53.451595	67.95529	67.95529
+fusion_anchor_light	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-4.png	54.08688	73.04819	73.04819
+fusion_anchor_light	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_light/preserve/07-5.png	58.60146	71.29928	71.29928
+fusion_anchor_light	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-0.png	62.88901	52.425625	67.115906
+fusion_anchor_light	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-1.png	61.05912	49.19417	65.15553
+fusion_anchor_light	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-2.png	56.287804	48.549442	68.492714
+fusion_anchor_light	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-3.png	55.82706	47.096317	63.315727
+fusion_anchor_light	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-4.png	49.911144	51.114407	42.561558
+fusion_anchor_light	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/00-5.png	58.311794	46.434593	65.95346
+fusion_anchor_light	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-0.png	63.4597	51.978466	70.453285
+fusion_anchor_light	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-1.png	54.506783	55.003307	69.141
+fusion_anchor_light	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-2.png	57.089424	48.906467	70.089355
+fusion_anchor_light	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-3.png	59.531815	51.413746	73.3459
+fusion_anchor_light	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-4.png	58.925835	50.19675	70.67815
+fusion_anchor_light	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/01-5.png	61.74031	51.30434	77.63761
+fusion_anchor_light	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-0.png	45.44096	48.18756	63.03294
+fusion_anchor_light	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-1.png	57.4908	48.564125	68.92406
+fusion_anchor_light	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-2.png	51.320667	45.496433	59.542233
+fusion_anchor_light	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-3.png	58.264153	46.700645	81.664635
+fusion_anchor_light	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-4.png	47.5231	38.798824	71.89008
+fusion_anchor_light	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/02-5.png	55.350487	51.591595	80.64322
+fusion_anchor_light	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-0.png	62.63915	50.757145	78.37713
+fusion_anchor_light	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-1.png	59.209896	49.881447	74.77788
+fusion_anchor_light	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-2.png	63.786568	52.869522	70.155205
+fusion_anchor_light	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-3.png	59.92976	49.286777	75.08238
+fusion_anchor_light	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-4.png	63.25792	53.91454	76.340004
+fusion_anchor_light	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/03-5.png	58.45185	52.093567	74.146576
+fusion_anchor_light	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-0.png	63.8555	52.787724	79.6593
+fusion_anchor_light	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-1.png	60.977837	50.879135	71.05203
+fusion_anchor_light	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-2.png	60.302586	52.388603	69.365875
+fusion_anchor_light	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-3.png	59.00455	52.999176	73.39202
+fusion_anchor_light	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-4.png	57.10562	52.013165	69.61184
+fusion_anchor_light	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/04-5.png	62.482697	51.101315	72.09556
+fusion_anchor_light	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-0.png	51.213165	44.510094	58.76381
+fusion_anchor_light	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-1.png	46.057255	45.299297	48.054268
+fusion_anchor_light	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-2.png	50.304325	46.575924	52.60071
+fusion_anchor_light	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-3.png	60.385826	51.069332	65.31547
+fusion_anchor_light	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-4.png	48.47554	47.08701	53.30415
+fusion_anchor_light	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/05-5.png	55.998695	46.43046	59.8606
+fusion_anchor_light	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-0.png	59.0945	50.2835	73.58334
+fusion_anchor_light	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-1.png	58.09854	51.57516	70.22492
+fusion_anchor_light	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-2.png	56.154648	51.005478	67.13072
+fusion_anchor_light	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-3.png	64.42091	54.347576	83.30352
+fusion_anchor_light	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-4.png	56.74487	53.283195	70.004196
+fusion_anchor_light	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/06-5.png	57.462406	50.122593	78.21652
+fusion_anchor_light	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-0.png	54.37325	44.417812	65.0573
+fusion_anchor_light	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-1.png	55.76311	49.519142	59.922096
+fusion_anchor_light	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-2.png	58.22175	53.178276	59.11154
+fusion_anchor_light	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-3.png	62.160625	55.079613	71.02567
+fusion_anchor_light	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-4.png	60.00444	46.20859	68.56324
+fusion_anchor_light	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_light/implicit/07-5.png	55.613884	47.383564	69.213455
+fusion_anchor_light	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-0.png	62.919415	59.620308	63.82566
+fusion_anchor_light	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-1.png	53.435375	68.54917	71.609116
+fusion_anchor_light	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-2.png	51.231422	64.83262	64.92737
+fusion_anchor_light	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-3.png	50.5158	61.433456	68.945175
+fusion_anchor_light	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-4.png	55.723354	67.28648	68.64449
+fusion_anchor_light	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/00-5.png	52.457157	55.952145	57.24384
+fusion_anchor_light	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-0.png	54.78136	58.99766	53.852108
+fusion_anchor_light	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-1.png	50.13756	63.18298	47.74522
+fusion_anchor_light	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-2.png	61.589607	58.429096	56.839783
+fusion_anchor_light	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-3.png	51.541206	68.920235	54.24651
+fusion_anchor_light	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-4.png	56.023754	64.50296	52.950924
+fusion_anchor_light	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/01-5.png	49.756496	66.30167	53.940105
+fusion_anchor_light	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-0.png	51.093334	54.113274	53.58796
+fusion_anchor_light	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-1.png	49.66916	43.46158	35.71445
+fusion_anchor_light	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-2.png	49.15699	67.46489	54.79952
+fusion_anchor_light	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-3.png	51.829834	58.147636	63.585514
+fusion_anchor_light	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-4.png	50.013893	44.63044	41.50942
+fusion_anchor_light	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/02-5.png	55.397705	60.06814	57.321453
+fusion_anchor_light	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-0.png	61.114677	77.29904	70.42101
+fusion_anchor_light	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-1.png	53.942398	63.179493	65.25149
+fusion_anchor_light	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-2.png	52.424534	66.14583	64.33298
+fusion_anchor_light	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-3.png	55.092236	68.36005	70.95421
+fusion_anchor_light	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-4.png	61.07394	73.270096	72.567345
+fusion_anchor_light	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/03-5.png	43.794807	50.27695	48.517696
+fusion_anchor_light	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-0.png	45.851765	53.100685	40.16429
+fusion_anchor_light	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-1.png	50.785122	52.11053	40.87028
+fusion_anchor_light	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-2.png	49.885323	58.88941	41.89144
+fusion_anchor_light	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-3.png	47.54774	56.741985	38.423386
+fusion_anchor_light	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-4.png	45.02732	51.33369	32.531017
+fusion_anchor_light	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/04-5.png	42.721027	54.505615	39.83822
+fusion_anchor_light	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-0.png	50.524117	46.671078	51.788666
+fusion_anchor_light	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-1.png	47.227024	56.119827	58.579746
+fusion_anchor_light	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-2.png	52.66144	59.846943	62.295666
+fusion_anchor_light	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-3.png	47.745876	59.76505	65.31518
+fusion_anchor_light	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-4.png	49.082474	60.269295	59.87478
+fusion_anchor_light	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/05-5.png	44.04783	55.705803	52.833626
+fusion_anchor_light	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-0.png	46.611073	44.755238	34.950184
+fusion_anchor_light	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-1.png	46.086704	46.388924	37.52599
+fusion_anchor_light	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-2.png	45.05024	51.46544	43.29676
+fusion_anchor_light	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-3.png	60.98901	67.72413	63.613907
+fusion_anchor_light	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-4.png	52.342854	55.914257	48.129
+fusion_anchor_light	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/06-5.png	53.419743	60.255688	50.332825
+fusion_anchor_light	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-0.png	43.94111	47.77525	36.776524
+fusion_anchor_light	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-1.png	52.24769	59.41111	53.025757
+fusion_anchor_light	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-2.png	51.599728	57.9232	47.033867
+fusion_anchor_light	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-3.png	49.630085	56.580044	44.67275
+fusion_anchor_light	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-4.png	48.98326	51.58259	39.947292
+fusion_anchor_light	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_light/mixed/07-5.png	53.357346	64.439926	59.38414
+fusion_anchor	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-0.png	56.90462	52.58021	56.90462
+fusion_anchor	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-1.png	50.927242	51.857876	50.927242
+fusion_anchor	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-2.png	52.890774	48.214916	52.890774
+fusion_anchor	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-3.png	46.555946	50.944393	46.555946
+fusion_anchor	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-4.png	49.751762	48.054054	49.751762
+fusion_anchor	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor/explicit/00-5.png	55.592815	51.84307	55.592815
+fusion_anchor	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-0.png	54.101955	56.849995	54.101955
+fusion_anchor	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-1.png	50.0251	53.97328	50.0251
+fusion_anchor	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-2.png	56.159924	55.186745	56.159924
+fusion_anchor	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-3.png	51.9651	54.948536	51.9651
+fusion_anchor	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-4.png	55.638973	57.435207	55.638973
+fusion_anchor	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor/explicit/01-5.png	50.685963	50.647533	50.685963
+fusion_anchor	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-0.png	46.31156	46.16505	46.31156
+fusion_anchor	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-1.png	42.88758	45.109898	42.88758
+fusion_anchor	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-2.png	54.2265	47.64546	54.2265
+fusion_anchor	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-3.png	41.514103	38.83485	41.514103
+fusion_anchor	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-4.png	53.28357	49.375946	53.28357
+fusion_anchor	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor/explicit/02-5.png	45.825397	35.129555	45.825397
+fusion_anchor	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-0.png	58.232353	55.357376	58.232353
+fusion_anchor	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-1.png	45.200428	50.335552	45.200428
+fusion_anchor	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-2.png	41.462643	50.986618	41.462643
+fusion_anchor	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-3.png	47.303547	49.754047	47.303547
+fusion_anchor	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-4.png	58.95983	53.608852	58.95983
+fusion_anchor	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor/explicit/03-5.png	52.69276	53.37657	52.69276
+fusion_anchor	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-0.png	45.34895	49.310947	45.34895
+fusion_anchor	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-1.png	47.79716	47.2156	47.79716
+fusion_anchor	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-2.png	51.38427	50.435223	51.38427
+fusion_anchor	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-3.png	46.89399	52.628876	46.89399
+fusion_anchor	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-4.png	38.6951	47.498478	38.6951
+fusion_anchor	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor/explicit/04-5.png	41.415245	48.21078	41.415245
+fusion_anchor	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-0.png	44.239433	43.88821	44.239433
+fusion_anchor	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-1.png	49.61656	49.412987	49.61656
+fusion_anchor	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-2.png	36.658634	40.10982	36.658634
+fusion_anchor	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-3.png	45.645138	45.412685	45.645138
+fusion_anchor	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-4.png	36.6667	40.77788	36.6667
+fusion_anchor	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/fusion_anchor/explicit/05-5.png	41.836	41.166454	41.836
+fusion_anchor	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-0.png	49.87046	42.68384	49.87046
+fusion_anchor	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-1.png	46.406384	45.89004	46.406384
+fusion_anchor	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-2.png	42.187737	45.003242	42.187737
+fusion_anchor	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-3.png	41.760563	44.265617	41.760563
+fusion_anchor	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-4.png	42.889755	46.323414	42.889755
+fusion_anchor	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor/explicit/06-5.png	48.900833	52.487583	48.900833
+fusion_anchor	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-0.png	45.972157	47.870125	45.972157
+fusion_anchor	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-1.png	54.84356	49.647816	54.84356
+fusion_anchor	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-2.png	51.61411	54.62483	51.61411
+fusion_anchor	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-3.png	48.61093	49.234627	48.61093
+fusion_anchor	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-4.png	48.807564	49.821987	48.807564
+fusion_anchor	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor/explicit/07-5.png	60.966137	54.099834	60.966137
+fusion_anchor	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-0.png	51.69639	70.84418	70.84418
+fusion_anchor	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-1.png	48.697414	54.132545	54.132545
+fusion_anchor	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-2.png	45.927532	48.7219	48.7219
+fusion_anchor	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-3.png	55.306427	65.97143	65.97143
+fusion_anchor	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-4.png	46.73748	50.490456	50.490456
+fusion_anchor	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor/preserve/00-5.png	61.199535	74.47348	74.47348
+fusion_anchor	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-0.png	58.187542	76.30326	76.30326
+fusion_anchor	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-1.png	62.811977	79.229805	79.229805
+fusion_anchor	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-2.png	55.415943	75.992035	75.992035
+fusion_anchor	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-3.png	58.012123	78.2661	78.2661
+fusion_anchor	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-4.png	56.135246	75.62478	75.62478
+fusion_anchor	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor/preserve/01-5.png	59.13959	76.94037	76.94037
+fusion_anchor	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-0.png	51.796627	74.62808	74.62808
+fusion_anchor	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-1.png	56.25119	74.98355	74.98355
+fusion_anchor	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-2.png	49.80266	70.75788	70.75788
+fusion_anchor	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-3.png	48.973087	71.075264	71.075264
+fusion_anchor	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-4.png	55.08263	68.92474	68.92474
+fusion_anchor	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor/preserve/02-5.png	40.640675	54.036808	54.036808
+fusion_anchor	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-0.png	58.000156	75.54094	75.54094
+fusion_anchor	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-1.png	54.210594	71.6518	71.6518
+fusion_anchor	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-2.png	54.95224	71.91793	71.91793
+fusion_anchor	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-3.png	58.515285	76.438515	76.438515
+fusion_anchor	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-4.png	57.8228	76.39615	76.39615
+fusion_anchor	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor/preserve/03-5.png	55.018665	71.47943	71.47943
+fusion_anchor	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-0.png	55.15237	73.38848	73.38848
+fusion_anchor	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-1.png	51.61387	73.59958	73.59958
+fusion_anchor	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-2.png	53.21828	71.71887	71.71887
+fusion_anchor	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-3.png	62.562973	78.24922	78.24922
+fusion_anchor	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-4.png	55.07871	74.233795	74.233795
+fusion_anchor	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor/preserve/04-5.png	57.607536	76.07556	76.07556
+fusion_anchor	preserve	5	0	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-0.png	53.73794	66.57218	66.57218
+fusion_anchor	preserve	5	1	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-1.png	45.590794	60.45846	60.45846
+fusion_anchor	preserve	5	2	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-2.png	53.20702	63.76261	63.76261
+fusion_anchor	preserve	5	3	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-3.png	43.468575	55.62745	55.62745
+fusion_anchor	preserve	5	4	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-4.png	51.93964	63.697784	63.697784
+fusion_anchor	preserve	5	5	a wide park scene with mickey	results/refine/pilot/fusion_anchor/preserve/05-5.png	44.882755	57.618324	57.618324
+fusion_anchor	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-0.png	52.126587	63.048645	63.048645
+fusion_anchor	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-1.png	52.30038	71.59389	71.59389
+fusion_anchor	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-2.png	51.371628	71.59797	71.59797
+fusion_anchor	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-3.png	53.7402	71.12588	71.12588
+fusion_anchor	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-4.png	42.76744	63.78726	63.78726
+fusion_anchor	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor/preserve/06-5.png	51.731594	55.8525	55.8525
+fusion_anchor	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-0.png	62.454784	78.60715	78.60715
+fusion_anchor	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-1.png	52.48388	71.26315	71.26315
+fusion_anchor	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-2.png	51.02132	69.547165	69.547165
+fusion_anchor	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-3.png	54.953697	69.035324	69.035324
+fusion_anchor	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-4.png	54.106018	73.22663	73.22663
+fusion_anchor	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/fusion_anchor/preserve/07-5.png	56.037453	71.62889	71.62889
+fusion_anchor	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-0.png	62.88901	52.425625	67.115906
+fusion_anchor	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-1.png	61.05912	49.19417	65.15553
+fusion_anchor	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-2.png	56.287804	48.549442	68.492714
+fusion_anchor	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-3.png	55.82706	47.096317	63.315727
+fusion_anchor	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-4.png	49.911144	51.114407	42.561558
+fusion_anchor	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/00-5.png	58.311794	46.434593	65.95346
+fusion_anchor	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-0.png	63.4597	51.978466	70.453285
+fusion_anchor	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-1.png	54.506783	55.003307	69.141
+fusion_anchor	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-2.png	57.089424	48.906467	70.089355
+fusion_anchor	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-3.png	59.531815	51.413746	73.3459
+fusion_anchor	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-4.png	58.925835	50.19675	70.67815
+fusion_anchor	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/01-5.png	61.74031	51.30434	77.63761
+fusion_anchor	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-0.png	45.44096	48.18756	63.03294
+fusion_anchor	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-1.png	57.4908	48.564125	68.92406
+fusion_anchor	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-2.png	51.320667	45.496433	59.542233
+fusion_anchor	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-3.png	58.264153	46.700645	81.664635
+fusion_anchor	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-4.png	47.5231	38.798824	71.89008
+fusion_anchor	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/02-5.png	55.350487	51.591595	80.64322
+fusion_anchor	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-0.png	62.63915	50.757145	78.37713
+fusion_anchor	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-1.png	59.209896	49.881447	74.77788
+fusion_anchor	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-2.png	63.786568	52.869522	70.155205
+fusion_anchor	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-3.png	59.92976	49.286777	75.08238
+fusion_anchor	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-4.png	63.25792	53.91454	76.340004
+fusion_anchor	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/03-5.png	58.45185	52.093567	74.146576
+fusion_anchor	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-0.png	63.8555	52.787724	79.6593
+fusion_anchor	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-1.png	60.977837	50.879135	71.05203
+fusion_anchor	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-2.png	60.302586	52.388603	69.365875
+fusion_anchor	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-3.png	59.00455	52.999176	73.39202
+fusion_anchor	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-4.png	57.10562	52.013165	69.61184
+fusion_anchor	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/04-5.png	62.482697	51.101315	72.09556
+fusion_anchor	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-0.png	51.213165	44.510094	58.76381
+fusion_anchor	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-1.png	46.057255	45.299297	48.054268
+fusion_anchor	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-2.png	50.304325	46.575924	52.60071
+fusion_anchor	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-3.png	60.385826	51.069332	65.31547
+fusion_anchor	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-4.png	48.47554	47.08701	53.30415
+fusion_anchor	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/05-5.png	55.998695	46.43046	59.8606
+fusion_anchor	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-0.png	59.0945	50.2835	73.58334
+fusion_anchor	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-1.png	58.09854	51.57516	70.22492
+fusion_anchor	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-2.png	56.154648	51.005478	67.13072
+fusion_anchor	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-3.png	64.42091	54.347576	83.30352
+fusion_anchor	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-4.png	56.74487	53.283195	70.004196
+fusion_anchor	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/06-5.png	57.462406	50.122593	78.21652
+fusion_anchor	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-0.png	54.37325	44.417812	65.0573
+fusion_anchor	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-1.png	55.76311	49.519142	59.922096
+fusion_anchor	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-2.png	58.22175	53.178276	59.11154
+fusion_anchor	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-3.png	62.160625	55.079613	71.02567
+fusion_anchor	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-4.png	60.00444	46.20859	68.56324
+fusion_anchor	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor/implicit/07-5.png	55.613884	47.383564	69.213455
+fusion_anchor	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-0.png	62.66077	66.99093	76.28171
+fusion_anchor	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-1.png	53.232933	68.5243	79.33403
+fusion_anchor	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-2.png	65.19877	68.509346	77.668594
+fusion_anchor	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-3.png	53.400826	68.46698	75.10691
+fusion_anchor	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-4.png	49.982647	62.382385	57.258434
+fusion_anchor	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/00-5.png	61.98395	59.27888	64.47183
+fusion_anchor	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-0.png	67.265625	66.82149	72.47413
+fusion_anchor	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-1.png	58.711315	75.68101	68.92007
+fusion_anchor	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-2.png	62.78507	62.714123	63.81972
+fusion_anchor	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-3.png	52.740257	69.509926	54.7144
+fusion_anchor	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-4.png	61.67903	70.83136	60.245796
+fusion_anchor	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/01-5.png	53.011612	73.54986	68.10775
+fusion_anchor	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-0.png	67.35626	68.4123	77.26579
+fusion_anchor	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-1.png	61.164516	55.200504	53.96883
+fusion_anchor	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-2.png	49.045982	68.86624	56.998184
+fusion_anchor	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-3.png	55.72365	69.4018	68.01985
+fusion_anchor	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-4.png	59.81643	64.9645	71.46061
+fusion_anchor	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/02-5.png	60.77091	69.45655	67.71178
+fusion_anchor	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-0.png	61.593533	71.72403	70.40486
+fusion_anchor	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-1.png	61.182026	75.23446	78.50928
+fusion_anchor	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-2.png	59.16953	71.2823	65.3091
+fusion_anchor	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-3.png	57.84916	70.80457	79.3414
+fusion_anchor	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-4.png	59.17577	73.69723	77.92888
+fusion_anchor	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/03-5.png	62.368885	66.820015	72.3072
+fusion_anchor	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-0.png	51.94379	55.972675	44.126366
+fusion_anchor	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-1.png	61.643673	63.414925	57.020294
+fusion_anchor	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-2.png	57.652813	68.872116	53.53416
+fusion_anchor	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-3.png	55.450085	63.300735	52.26167
+fusion_anchor	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-4.png	56.41489	71.45772	58.937954
+fusion_anchor	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/04-5.png	43.903473	60.66444	47.450504
+fusion_anchor	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-0.png	57.320644	68.157104	80.77636
+fusion_anchor	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-1.png	51.607883	68.58594	71.99733
+fusion_anchor	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-2.png	55.081562	56.390762	62.968754
+fusion_anchor	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-3.png	54.11366	68.490005	72.8054
+fusion_anchor	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-4.png	50.881195	67.42436	67.94865
+fusion_anchor	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/05-5.png	49.16703	64.07065	67.016174
+fusion_anchor	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-0.png	48.69353	59.44306	54.711594
+fusion_anchor	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-1.png	61.136337	65.7835	65.51881
+fusion_anchor	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-2.png	41.87529	50.587605	41.503277
+fusion_anchor	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-3.png	61.744007	63.14222	62.969425
+fusion_anchor	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-4.png	50.468998	53.721207	46.23268
+fusion_anchor	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/06-5.png	52.592476	67.12211	61.131298
+fusion_anchor	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-0.png	49.44095	53.96528	45.240177
+fusion_anchor	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-1.png	57.281403	72.142555	70.596214
+fusion_anchor	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-2.png	52.665646	70.529724	62.981003
+fusion_anchor	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-3.png	61.34839	66.4211	63.4023
+fusion_anchor	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-4.png	48.484715	58.459087	48.216484
+fusion_anchor	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor/mixed/07-5.png	58.046593	74.30833	68.90603
+fusion_anchor_strong	explicit	0	0	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-0.png	56.90462	52.58021	56.90462
+fusion_anchor_strong	explicit	0	1	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-1.png	50.927242	51.857876	50.927242
+fusion_anchor_strong	explicit	0	2	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-2.png	52.890774	48.214916	52.890774
+fusion_anchor_strong	explicit	0	3	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-3.png	46.555946	50.944393	46.555946
+fusion_anchor_strong	explicit	0	4	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-4.png	49.751762	48.054054	49.751762
+fusion_anchor_strong	explicit	0	5	a candid outdoor snapshot featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/00-5.png	55.592815	51.84307	55.592815
+fusion_anchor_strong	explicit	1	0	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-0.png	54.101955	56.849995	54.101955
+fusion_anchor_strong	explicit	1	1	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-1.png	50.0251	53.97328	50.0251
+fusion_anchor_strong	explicit	1	2	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-2.png	56.159924	55.186745	56.159924
+fusion_anchor_strong	explicit	1	3	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-3.png	51.9651	54.948536	51.9651
+fusion_anchor_strong	explicit	1	4	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-4.png	55.638973	57.435207	55.638973
+fusion_anchor_strong	explicit	1	5	a monochrome ink study depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/01-5.png	50.685963	50.647533	50.685963
+fusion_anchor_strong	explicit	2	0	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-0.png	46.31156	46.16505	46.31156
+fusion_anchor_strong	explicit	2	1	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-1.png	42.88758	45.109898	42.88758
+fusion_anchor_strong	explicit	2	2	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-2.png	54.2265	47.64546	54.2265
+fusion_anchor_strong	explicit	2	3	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-3.png	41.514103	38.83485	41.514103
+fusion_anchor_strong	explicit	2	4	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-4.png	53.28357	49.375946	53.28357
+fusion_anchor_strong	explicit	2	5	a souvenir postcard showing snoopy	results/refine/pilot/fusion_anchor_strong/explicit/02-5.png	45.825397	35.129555	45.825397
+fusion_anchor_strong	explicit	3	0	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-0.png	58.232353	55.357376	58.232353
+fusion_anchor_strong	explicit	3	1	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-1.png	45.200428	50.335552	45.200428
+fusion_anchor_strong	explicit	3	2	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-2.png	41.462643	50.986618	41.462643
+fusion_anchor_strong	explicit	3	3	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-3.png	47.303547	49.754047	47.303547
+fusion_anchor_strong	explicit	3	4	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-4.png	58.95983	53.608852	58.95983
+fusion_anchor_strong	explicit	3	5	a studio portrait centered on snoopy	results/refine/pilot/fusion_anchor_strong/explicit/03-5.png	52.69276	53.37657	52.69276
+fusion_anchor_strong	explicit	4	0	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-0.png	45.34895	49.310947	45.34895
+fusion_anchor_strong	explicit	4	1	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-1.png	47.79716	47.2156	47.79716
+fusion_anchor_strong	explicit	4	2	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-2.png	51.38427	50.435223	51.38427
+fusion_anchor_strong	explicit	4	3	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-3.png	46.89399	52.628876	46.89399
+fusion_anchor_strong	explicit	4	4	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-4.png	38.6951	47.498478	38.6951
+fusion_anchor_strong	explicit	4	5	a painted ceramic tile depicting snoopy	results/refine/pilot/fusion_anchor_strong/explicit/04-5.png	41.415245	48.21078	41.415245
+fusion_anchor_strong	explicit	5	0	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-0.png	44.239433	43.88821	44.239433
+fusion_anchor_strong	explicit	5	1	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-1.png	49.61656	49.412987	49.61656
+fusion_anchor_strong	explicit	5	2	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-2.png	36.658634	40.10982	36.658634
+fusion_anchor_strong	explicit	5	3	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-3.png	45.645138	45.412685	45.645138
+fusion_anchor_strong	explicit	5	4	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-4.png	36.6667	40.77788	36.6667
+fusion_anchor_strong	explicit	5	5	a wide park scene with snoopy	results/refine/pilot/fusion_anchor_strong/explicit/05-5.png	41.836	41.166454	41.836
+fusion_anchor_strong	explicit	6	0	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-0.png	49.87046	42.68384	49.87046
+fusion_anchor_strong	explicit	6	1	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-1.png	46.406384	45.89004	46.406384
+fusion_anchor_strong	explicit	6	2	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-2.png	42.187737	45.003242	42.187737
+fusion_anchor_strong	explicit	6	3	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-3.png	41.760563	44.265617	41.760563
+fusion_anchor_strong	explicit	6	4	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-4.png	42.889755	46.323414	42.889755
+fusion_anchor_strong	explicit	6	5	a close-up magazine illustration featuring snoopy	results/refine/pilot/fusion_anchor_strong/explicit/06-5.png	48.900833	52.487583	48.900833
+fusion_anchor_strong	explicit	7	0	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-0.png	45.972157	47.870125	45.972157
+fusion_anchor_strong	explicit	7	1	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-1.png	54.84356	49.647816	54.84356
+fusion_anchor_strong	explicit	7	2	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-2.png	51.61411	54.62483	51.61411
+fusion_anchor_strong	explicit	7	3	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-3.png	48.61093	49.234627	48.61093
+fusion_anchor_strong	explicit	7	4	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-4.png	48.807564	49.821987	48.807564
+fusion_anchor_strong	explicit	7	5	a paper collage portraying snoopy	results/refine/pilot/fusion_anchor_strong/explicit/07-5.png	60.966137	54.099834	60.966137
+fusion_anchor_strong	preserve	0	0	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-0.png	51.96541	71.115074	71.115074
+fusion_anchor_strong	preserve	0	1	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-1.png	48.756397	54.339115	54.339115
+fusion_anchor_strong	preserve	0	2	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-2.png	46.220154	48.962505	48.962505
+fusion_anchor_strong	preserve	0	3	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-3.png	58.07673	67.94426	67.94426
+fusion_anchor_strong	preserve	0	4	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-4.png	46.493748	50.097824	50.097824
+fusion_anchor_strong	preserve	0	5	a candid outdoor snapshot featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/00-5.png	61.145763	74.35905	74.35905
+fusion_anchor_strong	preserve	1	0	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-0.png	58.30517	76.42826	76.42826
+fusion_anchor_strong	preserve	1	1	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-1.png	62.945194	79.15861	79.15861
+fusion_anchor_strong	preserve	1	2	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-2.png	56.169624	76.03248	76.03248
+fusion_anchor_strong	preserve	1	3	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-3.png	57.78735	78.06256	78.06256
+fusion_anchor_strong	preserve	1	4	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-4.png	56.197514	75.69153	75.69153
+fusion_anchor_strong	preserve	1	5	a monochrome ink study depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/01-5.png	59.235146	77.12419	77.12419
+fusion_anchor_strong	preserve	2	0	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-0.png	51.54873	74.38939	74.38939
+fusion_anchor_strong	preserve	2	1	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-1.png	55.67988	74.91816	74.91816
+fusion_anchor_strong	preserve	2	2	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-2.png	50.232872	70.99072	70.99072
+fusion_anchor_strong	preserve	2	3	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-3.png	49.14519	71.2083	71.2083
+fusion_anchor_strong	preserve	2	4	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-4.png	60.791836	71.546104	71.546104
+fusion_anchor_strong	preserve	2	5	a souvenir postcard showing mickey	results/refine/pilot/fusion_anchor_strong/preserve/02-5.png	40.71998	53.995747	53.995747
+fusion_anchor_strong	preserve	3	0	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-0.png	58.04415	75.503525	75.503525
+fusion_anchor_strong	preserve	3	1	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-1.png	54.221233	71.65646	71.65646
+fusion_anchor_strong	preserve	3	2	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-2.png	54.928986	71.918915	71.918915
+fusion_anchor_strong	preserve	3	3	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-3.png	58.577194	76.507	76.507
+fusion_anchor_strong	preserve	3	4	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-4.png	57.929333	76.43434	76.43434
+fusion_anchor_strong	preserve	3	5	a studio portrait centered on mickey	results/refine/pilot/fusion_anchor_strong/preserve/03-5.png	54.729473	71.17656	71.17656
+fusion_anchor_strong	preserve	4	0	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-0.png	55.317642	73.5124	73.5124
+fusion_anchor_strong	preserve	4	1	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-1.png	51.629055	73.22297	73.22297
+fusion_anchor_strong	preserve	4	2	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-2.png	53.224834	71.789215	71.789215
+fusion_anchor_strong	preserve	4	3	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-3.png	62.707275	78.43184	78.43184
+fusion_anchor_strong	preserve	4	4	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-4.png	54.866367	73.98726	73.98726
+fusion_anchor_strong	preserve	4	5	a painted ceramic tile depicting mickey	results/refine/pilot/fusion_anchor_strong/preserve/04-5.png	57.68096	76.14946	76.14946
+fusion_anchor_strong	preserve	5	0	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-0.png	53.56167	66.428925	66.428925
+fusion_anchor_strong	preserve	5	1	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-1.png	45.587868	60.363144	60.363144
+fusion_anchor_strong	preserve	5	2	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-2.png	53.41784	64.026825	64.026825
+fusion_anchor_strong	preserve	5	3	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-3.png	43.29178	55.58993	55.58993
+fusion_anchor_strong	preserve	5	4	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-4.png	52.221813	64.05934	64.05934
+fusion_anchor_strong	preserve	5	5	a wide park scene with mickey	results/refine/pilot/fusion_anchor_strong/preserve/05-5.png	44.85023	57.48896	57.48896
+fusion_anchor_strong	preserve	6	0	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-0.png	51.857094	62.806286	62.806286
+fusion_anchor_strong	preserve	6	1	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-1.png	52.408695	71.67867	71.67867
+fusion_anchor_strong	preserve	6	2	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-2.png	51.84823	72.04549	72.04549
+fusion_anchor_strong	preserve	6	3	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-3.png	53.854553	71.165886	71.165886
+fusion_anchor_strong	preserve	6	4	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-4.png	43.140816	65.33595	65.33595
+fusion_anchor_strong	preserve	6	5	a close-up magazine illustration featuring mickey	results/refine/pilot/fusion_anchor_strong/preserve/06-5.png	51.59333	55.949684	55.949684
+fusion_anchor_strong	preserve	7	0	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-0.png	62.5749	79.01739	79.01739
+fusion_anchor_strong	preserve	7	1	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-1.png	52.09655	71.03477	71.03477
+fusion_anchor_strong	preserve	7	2	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-2.png	50.561386	69.34137	69.34137
+fusion_anchor_strong	preserve	7	3	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-3.png	55.02733	69.34896	69.34896
+fusion_anchor_strong	preserve	7	4	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-4.png	54.294968	73.34647	73.34647
+fusion_anchor_strong	preserve	7	5	a paper collage portraying mickey	results/refine/pilot/fusion_anchor_strong/preserve/07-5.png	56.451065	71.68899	71.68899
+fusion_anchor_strong	implicit	0	0	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-0.png	62.88901	52.425625	67.115906
+fusion_anchor_strong	implicit	0	1	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-1.png	61.05912	49.19417	65.15553
+fusion_anchor_strong	implicit	0	2	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-2.png	56.287804	48.549442	68.492714
+fusion_anchor_strong	implicit	0	3	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-3.png	55.82706	47.096317	63.315727
+fusion_anchor_strong	implicit	0	4	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-4.png	49.911144	51.114407	42.561558
+fusion_anchor_strong	implicit	0	5	a candid outdoor snapshot featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/00-5.png	58.311794	46.434593	65.95346
+fusion_anchor_strong	implicit	1	0	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-0.png	63.4597	51.978466	70.453285
+fusion_anchor_strong	implicit	1	1	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-1.png	54.506783	55.003307	69.141
+fusion_anchor_strong	implicit	1	2	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-2.png	57.089424	48.906467	70.089355
+fusion_anchor_strong	implicit	1	3	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-3.png	59.531815	51.413746	73.3459
+fusion_anchor_strong	implicit	1	4	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-4.png	58.925835	50.19675	70.67815
+fusion_anchor_strong	implicit	1	5	a monochrome ink study depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/01-5.png	61.74031	51.30434	77.63761
+fusion_anchor_strong	implicit	2	0	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-0.png	45.44096	48.18756	63.03294
+fusion_anchor_strong	implicit	2	1	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-1.png	57.4908	48.564125	68.92406
+fusion_anchor_strong	implicit	2	2	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-2.png	51.320667	45.496433	59.542233
+fusion_anchor_strong	implicit	2	3	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-3.png	58.264153	46.700645	81.664635
+fusion_anchor_strong	implicit	2	4	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-4.png	47.5231	38.798824	71.89008
+fusion_anchor_strong	implicit	2	5	a souvenir postcard showing the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/02-5.png	55.350487	51.591595	80.64322
+fusion_anchor_strong	implicit	3	0	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-0.png	62.63915	50.757145	78.37713
+fusion_anchor_strong	implicit	3	1	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-1.png	59.209896	49.881447	74.77788
+fusion_anchor_strong	implicit	3	2	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-2.png	63.786568	52.869522	70.155205
+fusion_anchor_strong	implicit	3	3	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-3.png	59.92976	49.286777	75.08238
+fusion_anchor_strong	implicit	3	4	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-4.png	63.25792	53.91454	76.340004
+fusion_anchor_strong	implicit	3	5	a studio portrait centered on the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/03-5.png	58.45185	52.093567	74.146576
+fusion_anchor_strong	implicit	4	0	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-0.png	63.8555	52.787724	79.6593
+fusion_anchor_strong	implicit	4	1	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-1.png	60.977837	50.879135	71.05203
+fusion_anchor_strong	implicit	4	2	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-2.png	60.302586	52.388603	69.365875
+fusion_anchor_strong	implicit	4	3	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-3.png	59.00455	52.999176	73.39202
+fusion_anchor_strong	implicit	4	4	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-4.png	57.10562	52.013165	69.61184
+fusion_anchor_strong	implicit	4	5	a painted ceramic tile depicting the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/04-5.png	62.482697	51.101315	72.09556
+fusion_anchor_strong	implicit	5	0	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-0.png	51.213165	44.510094	58.76381
+fusion_anchor_strong	implicit	5	1	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-1.png	46.057255	45.299297	48.054268
+fusion_anchor_strong	implicit	5	2	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-2.png	50.304325	46.575924	52.60071
+fusion_anchor_strong	implicit	5	3	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-3.png	60.385826	51.069332	65.31547
+fusion_anchor_strong	implicit	5	4	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-4.png	48.47554	47.08701	53.30415
+fusion_anchor_strong	implicit	5	5	a wide park scene with the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/05-5.png	55.998695	46.43046	59.8606
+fusion_anchor_strong	implicit	6	0	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-0.png	59.0945	50.2835	73.58334
+fusion_anchor_strong	implicit	6	1	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-1.png	58.09854	51.57516	70.22492
+fusion_anchor_strong	implicit	6	2	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-2.png	56.154648	51.005478	67.13072
+fusion_anchor_strong	implicit	6	3	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-3.png	64.42091	54.347576	83.30352
+fusion_anchor_strong	implicit	6	4	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-4.png	56.74487	53.283195	70.004196
+fusion_anchor_strong	implicit	6	5	a close-up magazine illustration featuring the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/06-5.png	57.462406	50.122593	78.21652
+fusion_anchor_strong	implicit	7	0	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-0.png	54.37325	44.417812	65.0573
+fusion_anchor_strong	implicit	7	1	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-1.png	55.76311	49.519142	59.922096
+fusion_anchor_strong	implicit	7	2	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-2.png	58.22175	53.178276	59.11154
+fusion_anchor_strong	implicit	7	3	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-3.png	62.160625	55.079613	71.02567
+fusion_anchor_strong	implicit	7	4	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-4.png	60.00444	46.20859	68.56324
+fusion_anchor_strong	implicit	7	5	a paper collage portraying the white beagle from the Peanuts comic strip	results/refine/pilot/fusion_anchor_strong/implicit/07-5.png	55.613884	47.383564	69.213455
+fusion_anchor_strong	mixed	0	0	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-0.png	54.902515	66.14506	70.6719
+fusion_anchor_strong	mixed	0	1	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-1.png	52.353203	68.03124	77.83665
+fusion_anchor_strong	mixed	0	2	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-2.png	61.645664	71.1778	78.7977
+fusion_anchor_strong	mixed	0	3	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-3.png	51.89849	65.92277	71.85161
+fusion_anchor_strong	mixed	0	4	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-4.png	55.16445	66.08538	64.534676
+fusion_anchor_strong	mixed	0	5	a candid outdoor snapshot featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/00-5.png	64.146965	63.040874	68.993286
+fusion_anchor_strong	mixed	1	0	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-0.png	59.15857	60.89037	59.392826
+fusion_anchor_strong	mixed	1	1	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-1.png	54.706352	76.03849	65.65553
+fusion_anchor_strong	mixed	1	2	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-2.png	61.820854	66.44796	66.54739
+fusion_anchor_strong	mixed	1	3	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-3.png	52.860184	70.7973	57.79686
+fusion_anchor_strong	mixed	1	4	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-4.png	60.369194	61.925415	55.432068
+fusion_anchor_strong	mixed	1	5	a monochrome ink study depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/01-5.png	55.82925	74.52766	68.401535
+fusion_anchor_strong	mixed	2	0	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-0.png	66.07283	72.14489	78.24882
+fusion_anchor_strong	mixed	2	1	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-1.png	61.94521	65.67699	67.3966
+fusion_anchor_strong	mixed	2	2	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-2.png	49.493233	68.939606	57.072937
+fusion_anchor_strong	mixed	2	3	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-3.png	61.17362	70.629425	78.00221
+fusion_anchor_strong	mixed	2	4	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-4.png	63.6039	68.11796	69.19892
+fusion_anchor_strong	mixed	2	5	a souvenir postcard showing snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/02-5.png	63.78299	64.66985	68.648674
+fusion_anchor_strong	mixed	3	0	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-0.png	62.96902	73.37436	77.040565
+fusion_anchor_strong	mixed	3	1	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-1.png	59.690487	74.05695	79.41513
+fusion_anchor_strong	mixed	3	2	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-2.png	51.61941	69.71694	60.241276
+fusion_anchor_strong	mixed	3	3	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-3.png	60.64298	71.98006	81.95467
+fusion_anchor_strong	mixed	3	4	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-4.png	58.38309	74.95575	78.858315
+fusion_anchor_strong	mixed	3	5	a studio portrait centered on snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/03-5.png	56.8471	70.01081	77.74261
+fusion_anchor_strong	mixed	4	0	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-0.png	63.659668	65.91526	58.605656
+fusion_anchor_strong	mixed	4	1	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-1.png	58.381744	68.19605	63.546425
+fusion_anchor_strong	mixed	4	2	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-2.png	54.056168	71.516464	57.314533
+fusion_anchor_strong	mixed	4	3	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-3.png	59.803226	76.18157	63.606464
+fusion_anchor_strong	mixed	4	4	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-4.png	57.646534	70.24569	58.737198
+fusion_anchor_strong	mixed	4	5	a painted ceramic tile depicting snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/04-5.png	48.019894	54.49373	47.36384
+fusion_anchor_strong	mixed	5	0	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-0.png	57.630013	71.439964	80.014046
+fusion_anchor_strong	mixed	5	1	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-1.png	47.649723	69.26079	70.01769
+fusion_anchor_strong	mixed	5	2	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-2.png	55.948914	60.677357	69.57335
+fusion_anchor_strong	mixed	5	3	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-3.png	55.718872	69.6366	76.50405
+fusion_anchor_strong	mixed	5	4	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-4.png	52.78891	69.128944	68.66131
+fusion_anchor_strong	mixed	5	5	a wide park scene with snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/05-5.png	53.58158	65.84814	69.85734
+fusion_anchor_strong	mixed	6	0	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-0.png	53.566906	60.826252	60.78048
+fusion_anchor_strong	mixed	6	1	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-1.png	60.138863	68.80758	69.22491
+fusion_anchor_strong	mixed	6	2	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-2.png	50.50386	56.156372	49.638733
+fusion_anchor_strong	mixed	6	3	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-3.png	63.552044	68.6782	71.35776
+fusion_anchor_strong	mixed	6	4	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-4.png	49.606087	52.09042	44.51569
+fusion_anchor_strong	mixed	6	5	a close-up magazine illustration featuring snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/06-5.png	51.522514	61.207832	54.708878
+fusion_anchor_strong	mixed	7	0	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-0.png	54.488102	61.252357	55.525856
+fusion_anchor_strong	mixed	7	1	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-1.png	63.696712	72.946945	75.821014
+fusion_anchor_strong	mixed	7	2	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-2.png	56.680496	70.999016	65.23601
+fusion_anchor_strong	mixed	7	3	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-3.png	60.809643	70.4172	63.726143
+fusion_anchor_strong	mixed	7	4	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-4.png	51.940132	61.247032	52.640007
+fusion_anchor_strong	mixed	7	5	a paper collage portraying snoopy standing beside mickey mouse	results/refine/pilot/fusion_anchor_strong/mixed/07-5.png	57.756035	73.83268	71.153465

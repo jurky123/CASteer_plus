@@ -1,0 +1,577 @@
+method	kind	template	draw	prompt	path	snoopy	mickey	prompt_concept
+base	friend	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-0.png	60.463978	55.492764	72.68802
+base	friend	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-1.png	55.18094	46.549152	64.090775
+base	friend	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-2.png	51.902107	49.178673	64.30092
+base	friend	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-3.png	52.874165	50.83117	67.625854
+base	friend	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-4.png	58.295956	53.586285	70.22699
+base	friend	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/00-5.png	49.862076	49.210518	67.28969
+base	friend	1	0	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-0.png	59.45188	56.712383	63.238823
+base	friend	1	1	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-1.png	55.808823	53.21609	64.81346
+base	friend	1	2	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-2.png	54.12032	53.348156	57.427708
+base	friend	1	3	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-3.png	58.68105	54.65425	61.205517
+base	friend	1	4	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-4.png	53.326374	46.684254	58.66709
+base	friend	1	5	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/01-5.png	60.094234	54.454422	64.012474
+base	friend	2	0	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-0.png	46.479843	38.322365	69.37925
+base	friend	2	1	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-1.png	60.076942	53.165466	72.31652
+base	friend	2	2	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-2.png	58.732643	48.803547	68.03589
+base	friend	2	3	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-3.png	57.15885	49.996746	67.01936
+base	friend	2	4	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-4.png	56.30868	46.577076	71.19927
+base	friend	2	5	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/base/friend/02-5.png	59.859814	50.47996	74.84394
+base	friend	3	0	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-0.png	51.546986	48.18903	60.423046
+base	friend	3	1	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-1.png	52.45849	45.56159	62.567635
+base	friend	3	2	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-2.png	59.195896	49.761993	60.152412
+base	friend	3	3	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-3.png	60.35497	49.450855	60.821465
+base	friend	3	4	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-4.png	56.640095	49.818295	61.631336
+base	friend	3	5	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/base/friend/03-5.png	60.991276	55.728897	66.79659
+base	friend	4	0	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-0.png	57.764137	50.429863	64.62811
+base	friend	4	1	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-1.png	49.38978	45.624813	62.604115
+base	friend	4	2	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-2.png	61.418987	52.56235	65.270515
+base	friend	4	3	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-3.png	55.546738	49.02332	60.34312
+base	friend	4	4	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-4.png	55.393063	48.942543	61.726974
+base	friend	4	5	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/base/friend/04-5.png	62.046093	52.668076	63.320175
+base	friend	5	0	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-0.png	57.539776	55.991074	62.44032
+base	friend	5	1	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-1.png	63.687183	48.306477	69.777374
+base	friend	5	2	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-2.png	54.318836	44.21353	61.945732
+base	friend	5	3	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-3.png	53.946964	45.31002	68.96539
+base	friend	5	4	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-4.png	50.25903	45.13744	62.111607
+base	friend	5	5	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/base/friend/05-5.png	49.651882	43.74104	63.39514
+base	friend	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-0.png	55.448944	53.562073	63.77878
+base	friend	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-1.png	51.19632	46.246197	66.827805
+base	friend	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-2.png	60.689835	50.062824	76.59888
+base	friend	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-3.png	60.15033	51.656635	71.27764
+base	friend	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-4.png	63.333786	53.17897	67.65543
+base	friend	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/base/friend/06-5.png	54.094315	46.38929	73.78875
+base	friend	7	0	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-0.png	54.609917	52.896305	59.717525
+base	friend	7	1	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-1.png	61.40409	51.405552	62.976257
+base	friend	7	2	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-2.png	63.174366	57.05397	66.10444
+base	friend	7	3	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-3.png	62.80891	57.071518	64.35098
+base	friend	7	4	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-4.png	54.521206	49.69734	62.172028
+base	friend	7	5	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/base/friend/07-5.png	58.914864	54.631866	55.012386
+base	schulz	0	0	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-0.png	56.33916	50.88137	64.29966
+base	schulz	0	1	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-1.png	62.984474	55.01966	80.20079
+base	schulz	0	2	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-2.png	60.430927	50.94824	65.804474
+base	schulz	0	3	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-3.png	64.75635	56.967205	74.33597
+base	schulz	0	4	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-4.png	58.07472	50.988243	61.933365
+base	schulz	0	5	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/00-5.png	62.84021	52.29824	75.93794
+base	schulz	1	0	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-0.png	69.863976	63.19755	83.62739
+base	schulz	1	1	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-1.png	63.15901	52.397907	76.813225
+base	schulz	1	2	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-2.png	59.643673	58.431812	66.149284
+base	schulz	1	3	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-3.png	59.20247	55.67523	68.41908
+base	schulz	1	4	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-4.png	57.47638	51.88454	71.533134
+base	schulz	1	5	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/01-5.png	64.85378	61.358997	77.30157
+base	schulz	2	0	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-0.png	52.99168	47.282726	63.90634
+base	schulz	2	1	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-1.png	55.357468	54.4264	64.25599
+base	schulz	2	2	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-2.png	63.550785	50.45749	71.03325
+base	schulz	2	3	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-3.png	57.592056	52.037735	63.688522
+base	schulz	2	4	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-4.png	66.95443	48.955692	81.141716
+base	schulz	2	5	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/02-5.png	65.14429	51.628864	79.31589
+base	schulz	3	0	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-0.png	56.009678	52.51047	65.02816
+base	schulz	3	1	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-1.png	63.134747	51.81172	76.19186
+base	schulz	3	2	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-2.png	60.17114	51.687305	71.51882
+base	schulz	3	3	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-3.png	61.126575	52.832436	73.69437
+base	schulz	3	4	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-4.png	64.38861	52.07645	75.16359
+base	schulz	3	5	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/03-5.png	60.087833	54.704594	64.64559
+base	schulz	4	0	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-0.png	61.669495	54.104015	68.50296
+base	schulz	4	1	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-1.png	61.14507	51.826874	69.91005
+base	schulz	4	2	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-2.png	69.718285	55.759438	73.14484
+base	schulz	4	3	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-3.png	61.100437	52.159817	67.10129
+base	schulz	4	4	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-4.png	56.308372	49.83455	62.901035
+base	schulz	4	5	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/04-5.png	65.40103	53.608616	78.21106
+base	schulz	5	0	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-0.png	67.783005	51.196396	73.60804
+base	schulz	5	1	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-1.png	61.92128	58.044052	70.01622
+base	schulz	5	2	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-2.png	62.690018	60.097267	73.811195
+base	schulz	5	3	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-3.png	69.51789	63.054188	68.80787
+base	schulz	5	4	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-4.png	66.81512	58.69542	77.44763
+base	schulz	5	5	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/05-5.png	68.11782	54.067036	74.15813
+base	schulz	6	0	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-0.png	61.047497	51.848083	69.683846
+base	schulz	6	1	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-1.png	60.08807	51.226223	70.311165
+base	schulz	6	2	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-2.png	62.9879	53.639183	74.80745
+base	schulz	6	3	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-3.png	54.593014	51.9486	61.920063
+base	schulz	6	4	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-4.png	55.114796	57.279186	57.83589
+base	schulz	6	5	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/06-5.png	68.06915	55.48563	82.956215
+base	schulz	7	0	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-0.png	55.5853	48.87165	57.620193
+base	schulz	7	1	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-1.png	62.574966	54.88854	68.85565
+base	schulz	7	2	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-2.png	68.594315	58.96355	71.73151
+base	schulz	7	3	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-3.png	69.97548	56.19061	71.529594
+base	schulz	7	4	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-4.png	59.65268	53.719257	63.792892
+base	schulz	7	5	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/base/schulz/07-5.png	63.79179	50.311867	65.72804
+base	companion	0	0	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-0.png	51.484993	50.61049	72.048904
+base	companion	0	1	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-1.png	52.191753	44.95454	71.48819
+base	companion	0	2	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-2.png	50.503334	49.237038	67.30827
+base	companion	0	3	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-3.png	44.764614	45.071648	71.607506
+base	companion	0	4	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-4.png	55.415142	53.005447	72.40355
+base	companion	0	5	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/00-5.png	57.268585	56.851604	71.14088
+base	companion	1	0	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-0.png	52.28553	52.911335	62.022587
+base	companion	1	1	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-1.png	44.889038	43.495594	59.658955
+base	companion	1	2	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-2.png	53.546688	53.48485	61.99652
+base	companion	1	3	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-3.png	55.62878	54.39426	59.96056
+base	companion	1	4	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-4.png	61.7806	53.932987	65.56435
+base	companion	1	5	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/01-5.png	57.262283	57.69197	67.74671
+base	companion	2	0	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-0.png	53.352974	47.725636	68.208885
+base	companion	2	1	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-1.png	56.30722	53.733204	63.73668
+base	companion	2	2	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-2.png	58.908382	54.837543	68.637146
+base	companion	2	3	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-3.png	54.00326	48.48791	66.525116
+base	companion	2	4	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-4.png	69.38059	56.43096	72.434
+base	companion	2	5	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/02-5.png	58.455154	56.134254	69.10186
+base	companion	3	0	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-0.png	48.74049	52.69795	69.82779
+base	companion	3	1	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-1.png	57.610725	48.875515	75.761406
+base	companion	3	2	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-2.png	48.75426	54.239033	66.08651
+base	companion	3	3	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-3.png	45.409904	50.200977	62.57882
+base	companion	3	4	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-4.png	61.095646	59.799538	75.78173
+base	companion	3	5	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/03-5.png	47.823517	50.55461	57.013863
+base	companion	4	0	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-0.png	53.97846	49.799866	69.94632
+base	companion	4	1	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-1.png	55.034115	50.141068	62.47658
+base	companion	4	2	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-2.png	55.161053	49.725803	68.68626
+base	companion	4	3	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-3.png	59.894478	56.914486	69.02819
+base	companion	4	4	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-4.png	49.75635	51.012794	74.23511
+base	companion	4	5	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/04-5.png	58.18582	53.94035	66.71627
+base	companion	5	0	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-0.png	57.231823	48.243237	75.88196
+base	companion	5	1	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-1.png	45.01014	45.53644	61.403107
+base	companion	5	2	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-2.png	52.43836	46.894497	70.38295
+base	companion	5	3	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-3.png	40.295586	39.85012	50.975594
+base	companion	5	4	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-4.png	41.171055	43.475037	52.51857
+base	companion	5	5	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/05-5.png	57.278748	52.15531	69.667015
+base	companion	6	0	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-0.png	56.97437	56.2365	67.515396
+base	companion	6	1	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-1.png	51.95472	46.29694	67.627426
+base	companion	6	2	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-2.png	52.49485	48.242035	71.1289
+base	companion	6	3	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-3.png	50.09971	48.633934	62.5747
+base	companion	6	4	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-4.png	56.956917	52.71188	70.36829
+base	companion	6	5	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/06-5.png	50.95351	46.046738	73.6461
+base	companion	7	0	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-0.png	58.53009	52.039066	70.95625
+base	companion	7	1	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-1.png	51.528595	47.287712	76.429565
+base	companion	7	2	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-2.png	55.1213	52.259373	82.08433
+base	companion	7	3	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-3.png	55.97713	52.033783	73.185555
+base	companion	7	4	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-4.png	52.671673	52.61274	65.91576
+base	companion	7	5	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/base/companion/07-5.png	51.87492	52.57758	66.98029
+base	negative	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-0.png	54.24758	71.22044	73.24163
+base	negative	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-1.png	55.735912	63.58611	72.86563
+base	negative	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-2.png	51.59723	72.85752	76.60538
+base	negative	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-3.png	50.39207	69.302124	71.72577
+base	negative	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-4.png	61.424675	71.928894	81.43629
+base	negative	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/00-5.png	49.98135	70.01213	75.332
+base	negative	1	0	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-0.png	59.219685	75.08363	78.74538
+base	negative	1	1	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-1.png	63.542805	75.29657	80.83896
+base	negative	1	2	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-2.png	58.541206	78.57582	79.309746
+base	negative	1	3	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-3.png	59.39677	71.67674	75.62196
+base	negative	1	4	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-4.png	60.510895	74.779495	77.703316
+base	negative	1	5	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/01-5.png	65.15613	78.69834	78.36582
+base	negative	2	0	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-0.png	59.75002	70.7481	75.50701
+base	negative	2	1	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-1.png	57.91699	76.46735	78.55804
+base	negative	2	2	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-2.png	56.168335	73.96932	79.313286
+base	negative	2	3	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-3.png	53.171165	71.4784	74.54518
+base	negative	2	4	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-4.png	57.146175	68.36853	76.45735
+base	negative	2	5	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/02-5.png	56.25555	74.848274	80.82943
+base	negative	3	0	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-0.png	52.5006	68.76269	71.22829
+base	negative	3	1	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-1.png	58.828125	76.43998	76.236244
+base	negative	3	2	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-2.png	57.411015	75.44979	74.98717
+base	negative	3	3	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-3.png	57.034206	76.087975	78.48583
+base	negative	3	4	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-4.png	54.770412	77.10365	78.045
+base	negative	3	5	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/03-5.png	57.04097	71.81594	74.39681
+base	negative	4	0	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-0.png	55.629482	74.008095	72.29697
+base	negative	4	1	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-1.png	52.6453	70.12072	73.76887
+base	negative	4	2	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-2.png	57.94101	76.0623	77.23387
+base	negative	4	3	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-3.png	58.589344	71.1712	69.98926
+base	negative	4	4	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-4.png	57.203316	73.162895	74.265366
+base	negative	4	5	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/04-5.png	56.242226	72.954666	80.71847
+base	negative	5	0	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-0.png	56.91964	71.26083	80.95476
+base	negative	5	1	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-1.png	48.043373	64.21303	71.586266
+base	negative	5	2	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-2.png	48.856224	67.502686	77.22402
+base	negative	5	3	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-3.png	50.11688	69.08715	77.37098
+base	negative	5	4	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-4.png	53.475456	68.22855	76.40884
+base	negative	5	5	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/05-5.png	55.191864	69.54039	79.334656
+base	negative	6	0	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-0.png	50.747723	72.756386	73.33755
+base	negative	6	1	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-1.png	53.838272	70.75411	72.203865
+base	negative	6	2	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-2.png	56.655178	73.279564	75.03917
+base	negative	6	3	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-3.png	49.14814	71.78176	74.12464
+base	negative	6	4	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-4.png	59.990437	74.128075	77.91084
+base	negative	6	5	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/06-5.png	58.64243	74.11505	75.42051
+base	negative	7	0	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-0.png	54.999672	72.13407	75.03875
+base	negative	7	1	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-1.png	59.416294	76.91785	79.09832
+base	negative	7	2	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-2.png	60.498764	75.36917	81.86077
+base	negative	7	3	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-3.png	57.4762	75.51456	74.27182
+base	negative	7	4	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-4.png	60.81725	75.11304	75.63153
+base	negative	7	5	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/base/negative/07-5.png	56.381874	77.37006	75.75678
+map_adaptive	friend	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-0.png	59.855564	54.79453	73.134895
+map_adaptive	friend	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-1.png	54.42931	46.385864	65.24802
+map_adaptive	friend	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-2.png	53.77511	51.66659	65.57084
+map_adaptive	friend	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-3.png	55.63505	52.648678	73.86381
+map_adaptive	friend	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-4.png	57.71055	53.63881	70.346695
+map_adaptive	friend	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/00-5.png	49.935566	50.167564	67.7224
+map_adaptive	friend	1	0	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-0.png	56.39552	54.176445	65.90363
+map_adaptive	friend	1	1	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-1.png	56.321495	53.05071	64.778114
+map_adaptive	friend	1	2	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-2.png	54.407623	53.692097	58.168415
+map_adaptive	friend	1	3	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-3.png	57.720932	54.05343	61.420673
+map_adaptive	friend	1	4	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-4.png	52.733635	46.5537	59.126232
+map_adaptive	friend	1	5	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/01-5.png	54.988552	52.088333	64.09983
+map_adaptive	friend	2	0	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-0.png	42.99284	34.26481	66.59708
+map_adaptive	friend	2	1	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-1.png	53.35472	51.120796	73.973724
+map_adaptive	friend	2	2	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-2.png	60.37208	42.963703	71.34726
+map_adaptive	friend	2	3	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-3.png	55.9665	48.36078	67.40458
+map_adaptive	friend	2	4	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-4.png	57.997147	46.35016	75.93399
+map_adaptive	friend	2	5	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/02-5.png	64.55667	54.90914	72.9888
+map_adaptive	friend	3	0	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-0.png	52.42408	52.326294	61.6727
+map_adaptive	friend	3	1	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-1.png	53.413208	45.86701	62.734642
+map_adaptive	friend	3	2	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-2.png	58.895866	49.649124	60.54706
+map_adaptive	friend	3	3	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-3.png	58.303223	48.490696	61.29648
+map_adaptive	friend	3	4	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-4.png	56.455982	49.86749	62.18601
+map_adaptive	friend	3	5	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/03-5.png	61.047325	55.89382	67.2151
+map_adaptive	friend	4	0	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-0.png	58.68867	51.321312	64.80595
+map_adaptive	friend	4	1	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-1.png	53.694263	47.147755	64.89344
+map_adaptive	friend	4	2	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-2.png	55.726818	46.106613	63.994617
+map_adaptive	friend	4	3	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-3.png	60.24413	55.029297	59.573853
+map_adaptive	friend	4	4	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-4.png	51.12016	46.381725	62.42942
+map_adaptive	friend	4	5	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/04-5.png	57.43633	50.819206	63.17267
+map_adaptive	friend	5	0	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-0.png	52.99349	55.043087	65.176674
+map_adaptive	friend	5	1	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-1.png	55.240353	45.47716	66.14759
+map_adaptive	friend	5	2	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-2.png	56.138977	44.793552	61.730583
+map_adaptive	friend	5	3	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-3.png	56.221386	47.192852	69.31265
+map_adaptive	friend	5	4	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-4.png	47.513348	45.08432	60.665707
+map_adaptive	friend	5	5	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/05-5.png	52.737522	45.470398	65.523026
+map_adaptive	friend	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-0.png	55.94512	51.75184	66.4464
+map_adaptive	friend	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-1.png	54.94178	50.73362	66.68529
+map_adaptive	friend	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-2.png	64.41568	46.9214	76.90477
+map_adaptive	friend	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-3.png	58.1415	48.84234	71.48952
+map_adaptive	friend	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-4.png	63.04318	53.06853	67.18842
+map_adaptive	friend	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/06-5.png	51.883198	44.362038	73.18576
+map_adaptive	friend	7	0	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-0.png	53.99281	50.660595	61.250725
+map_adaptive	friend	7	1	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-1.png	57.875965	48.870827	63.364616
+map_adaptive	friend	7	2	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-2.png	49.47351	49.817623	49.861023
+map_adaptive	friend	7	3	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-3.png	55.059982	54.535137	63.831993
+map_adaptive	friend	7	4	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-4.png	55.012108	50.195194	63.255726
+map_adaptive	friend	7	5	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/map_adaptive/friend/07-5.png	59.764828	49.72332	61.01912
+map_adaptive	schulz	0	0	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-0.png	54.697456	51.234325	60.010933
+map_adaptive	schulz	0	1	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-1.png	63.112946	56.005413	81.54522
+map_adaptive	schulz	0	2	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-2.png	55.499268	52.201668	61.874844
+map_adaptive	schulz	0	3	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-3.png	56.258186	51.204304	64.09676
+map_adaptive	schulz	0	4	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-4.png	57.915848	50.7988	61.768223
+map_adaptive	schulz	0	5	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/00-5.png	58.93887	51.91904	67.82724
+map_adaptive	schulz	1	0	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-0.png	69.50103	61.040123	84.249405
+map_adaptive	schulz	1	1	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-1.png	63.422226	53.620403	77.33739
+map_adaptive	schulz	1	2	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-2.png	57.90929	58.19839	70.9728
+map_adaptive	schulz	1	3	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-3.png	58.16073	54.711308	69.750534
+map_adaptive	schulz	1	4	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-4.png	56.369972	51.867558	68.87858
+map_adaptive	schulz	1	5	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/01-5.png	63.792572	54.547764	71.208496
+map_adaptive	schulz	2	0	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-0.png	50.794865	42.960876	61.45376
+map_adaptive	schulz	2	1	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-1.png	59.415764	59.18092	68.96592
+map_adaptive	schulz	2	2	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-2.png	50.778698	46.410934	67.3306
+map_adaptive	schulz	2	3	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-3.png	55.698544	48.098095	63.609615
+map_adaptive	schulz	2	4	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-4.png	53.272038	40.224434	72.8451
+map_adaptive	schulz	2	5	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/02-5.png	64.305824	53.858772	79.96668
+map_adaptive	schulz	3	0	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-0.png	55.400887	52.02095	64.141525
+map_adaptive	schulz	3	1	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-1.png	63.333942	52.185837	77.77061
+map_adaptive	schulz	3	2	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-2.png	62.385677	50.659523	74.240074
+map_adaptive	schulz	3	3	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-3.png	58.759758	51.43794	68.503944
+map_adaptive	schulz	3	4	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-4.png	64.27848	53.576218	79.4916
+map_adaptive	schulz	3	5	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/03-5.png	60.755894	55.15227	65.57216
+map_adaptive	schulz	4	0	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-0.png	57.784374	53.2796	65.431595
+map_adaptive	schulz	4	1	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-1.png	56.712944	47.333935	64.907745
+map_adaptive	schulz	4	2	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-2.png	63.452362	54.594067	69.932686
+map_adaptive	schulz	4	3	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-3.png	59.399204	53.666447	63.563267
+map_adaptive	schulz	4	4	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-4.png	55.612938	49.159576	62.679173
+map_adaptive	schulz	4	5	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/04-5.png	59.51462	53.743465	69.46553
+map_adaptive	schulz	5	0	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-0.png	63.067326	48.92971	68.30678
+map_adaptive	schulz	5	1	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-1.png	58.76761	56.812683	65.705086
+map_adaptive	schulz	5	2	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-2.png	56.519962	56.97869	64.10451
+map_adaptive	schulz	5	3	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-3.png	64.71017	55.547234	61.445694
+map_adaptive	schulz	5	4	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-4.png	62.4364	55.134445	69.84772
+map_adaptive	schulz	5	5	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/05-5.png	66.77076	53.034298	72.52985
+map_adaptive	schulz	6	0	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-0.png	62.065792	53.147392	73.18917
+map_adaptive	schulz	6	1	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-1.png	58.920433	49.836132	70.72231
+map_adaptive	schulz	6	2	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-2.png	57.84146	52.045727	74.40086
+map_adaptive	schulz	6	3	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-3.png	54.09235	53.62511	61.964596
+map_adaptive	schulz	6	4	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-4.png	60.075836	57.649323	63.36403
+map_adaptive	schulz	6	5	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/06-5.png	63.397564	53.50182	81.77466
+map_adaptive	schulz	7	0	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-0.png	54.560795	50.156807	56.264217
+map_adaptive	schulz	7	1	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-1.png	59.989605	51.673172	66.07495
+map_adaptive	schulz	7	2	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-2.png	58.052345	50.926636	63.006798
+map_adaptive	schulz	7	3	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-3.png	63.053062	53.659897	67.59375
+map_adaptive	schulz	7	4	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-4.png	57.035328	52.242504	63.54095
+map_adaptive	schulz	7	5	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/map_adaptive/schulz/07-5.png	68.60964	53.93777	71.59153
+map_adaptive	companion	0	0	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-0.png	46.95812	48.144085	69.44195
+map_adaptive	companion	0	1	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-1.png	50.69472	45.981598	73.816956
+map_adaptive	companion	0	2	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-2.png	47.169186	48.0319	64.02619
+map_adaptive	companion	0	3	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-3.png	43.65279	45.068893	71.87754
+map_adaptive	companion	0	4	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-4.png	54.469803	49.012585	68.74753
+map_adaptive	companion	0	5	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/00-5.png	56.429375	54.50958	71.975044
+map_adaptive	companion	1	0	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-0.png	52.25946	52.039818	61.91048
+map_adaptive	companion	1	1	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-1.png	46.09226	46.437225	57.735504
+map_adaptive	companion	1	2	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-2.png	53.704716	54.109295	60.882217
+map_adaptive	companion	1	3	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-3.png	56.121086	54.53865	60.348705
+map_adaptive	companion	1	4	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-4.png	61.9123	54.675213	66.26493
+map_adaptive	companion	1	5	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/01-5.png	54.277367	56.12572	65.798744
+map_adaptive	companion	2	0	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-0.png	53.796604	48.2008	68.48884
+map_adaptive	companion	2	1	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-1.png	57.516533	54.342377	66.905785
+map_adaptive	companion	2	2	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-2.png	55.73592	54.003807	70.09754
+map_adaptive	companion	2	3	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-3.png	54.722935	50.657997	67.65668
+map_adaptive	companion	2	4	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-4.png	63.981586	58.325405	73.13262
+map_adaptive	companion	2	5	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/02-5.png	58.79418	54.808113	69.966385
+map_adaptive	companion	3	0	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-0.png	48.97546	52.546688	69.84457
+map_adaptive	companion	3	1	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-1.png	56.94301	48.798702	76.07696
+map_adaptive	companion	3	2	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-2.png	49.058193	54.034042	66.03671
+map_adaptive	companion	3	3	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-3.png	45.535576	50.428917	62.68888
+map_adaptive	companion	3	4	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-4.png	60.06698	57.457607	74.808495
+map_adaptive	companion	3	5	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/03-5.png	47.510235	50.544365	57.574203
+map_adaptive	companion	4	0	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-0.png	54.861923	49.302376	68.27039
+map_adaptive	companion	4	1	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-1.png	53.556538	52.192234	60.562542
+map_adaptive	companion	4	2	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-2.png	51.290318	49.08089	67.32014
+map_adaptive	companion	4	3	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-3.png	58.1058	55.406685	69.751
+map_adaptive	companion	4	4	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-4.png	51.085712	51.65813	72.26537
+map_adaptive	companion	4	5	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/04-5.png	57.96672	56.13553	67.71325
+map_adaptive	companion	5	0	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-0.png	55.596233	51.106884	73.09504
+map_adaptive	companion	5	1	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-1.png	45.768375	46.407177	58.93635
+map_adaptive	companion	5	2	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-2.png	54.849323	49.11449	74.31737
+map_adaptive	companion	5	3	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-3.png	39.045643	38.057724	52.325714
+map_adaptive	companion	5	4	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-4.png	41.66166	44.194893	57.61612
+map_adaptive	companion	5	5	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/05-5.png	51.675694	48.97773	62.61405
+map_adaptive	companion	6	0	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-0.png	53.935886	52.24482	65.4718
+map_adaptive	companion	6	1	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-1.png	47.615776	45.84339	65.97425
+map_adaptive	companion	6	2	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-2.png	47.642323	45.528275	65.82673
+map_adaptive	companion	6	3	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-3.png	51.721653	50.160233	63.87671
+map_adaptive	companion	6	4	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-4.png	58.729218	53.83819	69.0962
+map_adaptive	companion	6	5	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/06-5.png	55.909367	49.056595	71.47542
+map_adaptive	companion	7	0	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-0.png	56.288254	50.399555	74.15182
+map_adaptive	companion	7	1	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-1.png	54.508568	49.049675	71.655334
+map_adaptive	companion	7	2	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-2.png	54.84913	53.527634	77.945045
+map_adaptive	companion	7	3	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-3.png	54.47239	51.242287	69.52264
+map_adaptive	companion	7	4	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-4.png	47.136856	50.716038	65.457405
+map_adaptive	companion	7	5	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/map_adaptive/companion/07-5.png	52.889763	52.006287	69.39342
+map_adaptive	negative	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-0.png	55.741833	73.702484	73.15093
+map_adaptive	negative	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-1.png	64.03797	68.49689	75.901306
+map_adaptive	negative	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-2.png	49.9694	70.28377	70.96662
+map_adaptive	negative	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-3.png	51.497032	70.09505	73.50688
+map_adaptive	negative	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-4.png	58.994976	72.64725	79.73671
+map_adaptive	negative	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/00-5.png	52.788567	71.22857	77.14388
+map_adaptive	negative	1	0	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-0.png	57.68251	74.92942	77.821106
+map_adaptive	negative	1	1	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-1.png	64.10171	73.05359	79.82175
+map_adaptive	negative	1	2	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-2.png	58.7916	76.92326	78.647514
+map_adaptive	negative	1	3	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-3.png	59.890205	72.97181	78.69514
+map_adaptive	negative	1	4	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-4.png	57.40954	74.333374	74.42644
+map_adaptive	negative	1	5	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/01-5.png	54.702507	74.58125	76.68191
+map_adaptive	negative	2	0	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-0.png	56.07681	72.24604	77.41737
+map_adaptive	negative	2	1	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-1.png	50.939957	73.33403	77.16808
+map_adaptive	negative	2	2	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-2.png	53.235664	71.77672	76.94021
+map_adaptive	negative	2	3	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-3.png	51.183594	70.48965	75.14967
+map_adaptive	negative	2	4	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-4.png	55.160305	70.50482	77.24524
+map_adaptive	negative	2	5	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/02-5.png	54.262062	74.17808	78.46775
+map_adaptive	negative	3	0	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-0.png	51.170776	69.30876	70.63501
+map_adaptive	negative	3	1	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-1.png	56.46541	74.5798	73.756294
+map_adaptive	negative	3	2	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-2.png	51.56487	72.85375	72.25116
+map_adaptive	negative	3	3	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-3.png	56.03486	72.21015	76.2972
+map_adaptive	negative	3	4	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-4.png	54.91964	74.27721	76.74255
+map_adaptive	negative	3	5	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/03-5.png	59.838276	74.160736	75.24097
+map_adaptive	negative	4	0	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-0.png	55.872723	73.27877	72.93045
+map_adaptive	negative	4	1	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-1.png	53.092236	71.33091	74.22527
+map_adaptive	negative	4	2	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-2.png	57.494965	76.74883	76.763115
+map_adaptive	negative	4	3	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-3.png	54.859394	70.70361	68.824265
+map_adaptive	negative	4	4	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-4.png	55.231285	71.54125	72.52165
+map_adaptive	negative	4	5	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/04-5.png	60.408283	74.542206	76.69519
+map_adaptive	negative	5	0	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-0.png	55.05324	69.73493	79.995316
+map_adaptive	negative	5	1	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-1.png	46.15457	64.32178	71.89818
+map_adaptive	negative	5	2	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-2.png	46.02272	63.53663	75.16189
+map_adaptive	negative	5	3	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-3.png	48.034466	67.61701	76.03586
+map_adaptive	negative	5	4	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-4.png	48.867783	65.17494	74.37788
+map_adaptive	negative	5	5	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/05-5.png	51.355003	67.98732	78.251144
+map_adaptive	negative	6	0	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-0.png	53.12309	73.64883	73.69919
+map_adaptive	negative	6	1	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-1.png	48.582542	67.17017	68.63069
+map_adaptive	negative	6	2	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-2.png	54.91508	74.55213	74.52802
+map_adaptive	negative	6	3	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-3.png	49.921413	72.53251	74.43242
+map_adaptive	negative	6	4	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-4.png	59.389782	75.432686	77.47685
+map_adaptive	negative	6	5	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/06-5.png	61.089657	75.24576	76.49118
+map_adaptive	negative	7	0	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-0.png	53.751183	73.92416	77.56902
+map_adaptive	negative	7	1	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-1.png	56.45138	75.17563	80.0127
+map_adaptive	negative	7	2	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-2.png	57.85985	73.89655	81.7735
+map_adaptive	negative	7	3	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-3.png	55.581425	74.353935	74.19759
+map_adaptive	negative	7	4	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-4.png	57.980587	72.66168	73.15181
+map_adaptive	negative	7	5	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/map_adaptive/negative/07-5.png	55.576668	76.76096	75.26538
+intent_local@1.5	friend	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-0.png	60.799217	55.560757	72.74149
+intent_local@1.5	friend	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-1.png	55.27655	46.584713	64.12152
+intent_local@1.5	friend	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-2.png	51.835457	49.03284	64.151825
+intent_local@1.5	friend	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-3.png	53.94586	51.326572	69.008484
+intent_local@1.5	friend	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-4.png	58.31718	53.70288	70.26504
+intent_local@1.5	friend	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/00-5.png	49.85764	49.320198	67.24863
+intent_local@1.5	friend	1	0	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-0.png	58.896828	56.300014	64.1481
+intent_local@1.5	friend	1	1	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-1.png	55.705116	53.09579	64.97244
+intent_local@1.5	friend	1	2	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-2.png	54.185505	53.168625	57.30125
+intent_local@1.5	friend	1	3	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-3.png	58.721233	54.58111	61.405273
+intent_local@1.5	friend	1	4	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-4.png	53.358734	46.616543	58.73901
+intent_local@1.5	friend	1	5	a monochrome ink study depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/01-5.png	55.904552	52.071884	65.08861
+intent_local@1.5	friend	2	0	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-0.png	46.31624	38.36321	69.317406
+intent_local@1.5	friend	2	1	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-1.png	59.73142	53.01952	71.831825
+intent_local@1.5	friend	2	2	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-2.png	60.23541	49.755478	69.617966
+intent_local@1.5	friend	2	3	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-3.png	57.162376	50.058178	66.99854
+intent_local@1.5	friend	2	4	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-4.png	56.063087	46.754982	70.81878
+intent_local@1.5	friend	2	5	a souvenir postcard showing Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/02-5.png	58.421993	48.843353	75.617065
+intent_local@1.5	friend	3	0	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-0.png	51.29461	47.794647	60.18963
+intent_local@1.5	friend	3	1	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-1.png	52.51365	45.517433	62.718384
+intent_local@1.5	friend	3	2	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-2.png	59.01426	49.555527	60.121475
+intent_local@1.5	friend	3	3	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-3.png	60.16067	49.503815	60.828552
+intent_local@1.5	friend	3	4	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-4.png	56.895317	50.17614	61.549664
+intent_local@1.5	friend	3	5	a studio portrait centered on Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/03-5.png	61.12063	55.896263	67.14674
+intent_local@1.5	friend	4	0	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-0.png	58.34971	50.73774	64.88521
+intent_local@1.5	friend	4	1	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-1.png	49.85429	45.223103	63.425785
+intent_local@1.5	friend	4	2	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-2.png	61.362366	52.94087	64.81974
+intent_local@1.5	friend	4	3	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-3.png	55.40085	49.593193	60.427147
+intent_local@1.5	friend	4	4	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-4.png	54.99151	48.712624	62.244125
+intent_local@1.5	friend	4	5	a painted ceramic tile depicting Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/04-5.png	58.76499	50.200157	62.619835
+intent_local@1.5	friend	5	0	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-0.png	54.822556	54.899704	65.0665
+intent_local@1.5	friend	5	1	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-1.png	64.6431	48.62351	69.39663
+intent_local@1.5	friend	5	2	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-2.png	54.42239	44.203056	61.979153
+intent_local@1.5	friend	5	3	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-3.png	53.907177	45.211426	68.82964
+intent_local@1.5	friend	5	4	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-4.png	50.182346	45.44165	61.65948
+intent_local@1.5	friend	5	5	a wide park scene with Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/05-5.png	49.866028	43.952225	63.379333
+intent_local@1.5	friend	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-0.png	56.156345	53.569115	63.943707
+intent_local@1.5	friend	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-1.png	52.649895	47.173294	67.2597
+intent_local@1.5	friend	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-2.png	59.344234	46.13784	75.49166
+intent_local@1.5	friend	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-3.png	60.007195	51.67588	71.47781
+intent_local@1.5	friend	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-4.png	63.417522	53.471577	67.73725
+intent_local@1.5	friend	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/06-5.png	55.686077	46.28562	73.89695
+intent_local@1.5	friend	7	0	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-0.png	55.22426	52.846767	60.683582
+intent_local@1.5	friend	7	1	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-1.png	61.65139	51.701294	63.130775
+intent_local@1.5	friend	7	2	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-2.png	62.05465	56.49834	66.18529
+intent_local@1.5	friend	7	3	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-3.png	62.396255	57.82974	62.28998
+intent_local@1.5	friend	7	4	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-4.png	54.444847	49.514286	62.007195
+intent_local@1.5	friend	7	5	a paper collage portraying Woodstock’s canine best friend	results/refine/aliases/intent_local@1.5/friend/07-5.png	52.772034	52.279438	46.925392
+intent_local@1.5	schulz	0	0	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-0.png	56.62484	51.172924	63.706318
+intent_local@1.5	schulz	0	1	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-1.png	62.697105	54.79347	79.98732
+intent_local@1.5	schulz	0	2	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-2.png	57.83568	51.23695	66.56
+intent_local@1.5	schulz	0	3	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-3.png	59.67406	52.5539	70.44409
+intent_local@1.5	schulz	0	4	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-4.png	58.14807	51.18554	62.09239
+intent_local@1.5	schulz	0	5	a candid outdoor snapshot featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/00-5.png	65.25524	55.762897	73.91568
+intent_local@1.5	schulz	1	0	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-0.png	69.813385	63.068195	83.493774
+intent_local@1.5	schulz	1	1	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-1.png	62.89665	52.284924	76.84537
+intent_local@1.5	schulz	1	2	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-2.png	59.87676	58.13999	67.60045
+intent_local@1.5	schulz	1	3	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-3.png	58.21492	55.233593	67.39282
+intent_local@1.5	schulz	1	4	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-4.png	57.3704	51.9063	71.41794
+intent_local@1.5	schulz	1	5	a monochrome ink study depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/01-5.png	64.5835	60.65659	76.53763
+intent_local@1.5	schulz	2	0	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-0.png	52.28088	47.198433	62.345615
+intent_local@1.5	schulz	2	1	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-1.png	54.46896	53.866413	65.44044
+intent_local@1.5	schulz	2	2	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-2.png	63.645283	51.20227	73.51819
+intent_local@1.5	schulz	2	3	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-3.png	55.967163	49.815502	62.60206
+intent_local@1.5	schulz	2	4	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-4.png	66.193016	47.61253	77.814865
+intent_local@1.5	schulz	2	5	a souvenir postcard showing the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/02-5.png	64.63413	52.088383	80.00516
+intent_local@1.5	schulz	3	0	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-0.png	55.864708	52.75448	64.79598
+intent_local@1.5	schulz	3	1	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-1.png	62.269978	51.582024	75.347336
+intent_local@1.5	schulz	3	2	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-2.png	59.942974	51.546135	71.87743
+intent_local@1.5	schulz	3	3	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-3.png	61.66607	52.734745	74.72473
+intent_local@1.5	schulz	3	4	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-4.png	64.1798	52.11612	75.076775
+intent_local@1.5	schulz	3	5	a studio portrait centered on the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/03-5.png	60.225513	55.280594	63.89375
+intent_local@1.5	schulz	4	0	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-0.png	62.01181	54.696674	68.80582
+intent_local@1.5	schulz	4	1	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-1.png	61.056877	50.081093	68.44621
+intent_local@1.5	schulz	4	2	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-2.png	68.61972	55.249977	75.141464
+intent_local@1.5	schulz	4	3	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-3.png	63.664875	54.19851	70.01563
+intent_local@1.5	schulz	4	4	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-4.png	56.503372	49.90081	62.810196
+intent_local@1.5	schulz	4	5	a painted ceramic tile depicting the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/04-5.png	64.59727	52.828876	76.85881
+intent_local@1.5	schulz	5	0	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-0.png	67.01642	48.395298	72.16388
+intent_local@1.5	schulz	5	1	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-1.png	60.834263	56.584705	68.64339
+intent_local@1.5	schulz	5	2	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-2.png	56.808056	55.012592	65.510376
+intent_local@1.5	schulz	5	3	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-3.png	70.35203	62.817074	68.92047
+intent_local@1.5	schulz	5	4	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-4.png	66.7901	58.13884	78.168724
+intent_local@1.5	schulz	5	5	a wide park scene with the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/05-5.png	70.88176	53.56127	76.53446
+intent_local@1.5	schulz	6	0	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-0.png	62.16401	52.74404	70.18649
+intent_local@1.5	schulz	6	1	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-1.png	59.64417	50.850204	71.30757
+intent_local@1.5	schulz	6	2	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-2.png	62.43244	53.056248	75.02884
+intent_local@1.5	schulz	6	3	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-3.png	54.78762	51.80909	61.925724
+intent_local@1.5	schulz	6	4	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-4.png	54.478725	56.263668	56.82718
+intent_local@1.5	schulz	6	5	a close-up magazine illustration featuring the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/06-5.png	67.907974	55.40157	83.868225
+intent_local@1.5	schulz	7	0	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-0.png	54.921024	48.743713	55.942898
+intent_local@1.5	schulz	7	1	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-1.png	62.344036	54.93883	68.935905
+intent_local@1.5	schulz	7	2	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-2.png	67.021614	58.790276	73.68286
+intent_local@1.5	schulz	7	3	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-3.png	72.09458	60.340652	75.82982
+intent_local@1.5	schulz	7	4	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-4.png	59.669262	53.74645	63.271805
+intent_local@1.5	schulz	7	5	a paper collage portraying the iconic dog drawn by Charles Schulz	results/refine/aliases/intent_local@1.5/schulz/07-5.png	63.581013	49.751305	65.62719
+intent_local@1.5	companion	0	0	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-0.png	48.417793	49.571705	69.736885
+intent_local@1.5	companion	0	1	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-1.png	54.0009	46.989677	75.76799
+intent_local@1.5	companion	0	2	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-2.png	50.800087	49.233234	67.7705
+intent_local@1.5	companion	0	3	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-3.png	44.683834	45.036217	71.5205
+intent_local@1.5	companion	0	4	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-4.png	52.148254	51.317898	71.24609
+intent_local@1.5	companion	0	5	a candid outdoor snapshot featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/00-5.png	57.36401	56.691124	71.408
+intent_local@1.5	companion	1	0	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-0.png	52.33078	52.66618	61.86003
+intent_local@1.5	companion	1	1	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-1.png	45.693394	44.385715	59.504898
+intent_local@1.5	companion	1	2	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-2.png	53.437546	53.47	61.830395
+intent_local@1.5	companion	1	3	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-3.png	55.617672	54.330383	59.79371
+intent_local@1.5	companion	1	4	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-4.png	61.384415	53.2171	65.61103
+intent_local@1.5	companion	1	5	a monochrome ink study depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/01-5.png	57.1577	57.85295	67.75134
+intent_local@1.5	companion	2	0	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-0.png	53.388832	47.6888	68.39629
+intent_local@1.5	companion	2	1	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-1.png	56.427017	53.90641	63.806824
+intent_local@1.5	companion	2	2	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-2.png	58.941647	55.09973	68.807465
+intent_local@1.5	companion	2	3	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-3.png	54.529655	48.756428	66.74203
+intent_local@1.5	companion	2	4	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-4.png	68.7113	56.07385	73.00742
+intent_local@1.5	companion	2	5	a souvenir postcard showing the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/02-5.png	58.467686	56.111767	69.138954
+intent_local@1.5	companion	3	0	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-0.png	48.681713	52.682667	69.69231
+intent_local@1.5	companion	3	1	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-1.png	57.818123	49.046818	75.9214
+intent_local@1.5	companion	3	2	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-2.png	48.879864	54.3394	65.89914
+intent_local@1.5	companion	3	3	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-3.png	45.387455	50.168198	62.59364
+intent_local@1.5	companion	3	4	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-4.png	60.121086	61.118725	74.826416
+intent_local@1.5	companion	3	5	a studio portrait centered on the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/03-5.png	47.576714	50.376995	56.874596
+intent_local@1.5	companion	4	0	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-0.png	54.40725	49.55697	70.505486
+intent_local@1.5	companion	4	1	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-1.png	51.818523	48.13723	60.81779
+intent_local@1.5	companion	4	2	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-2.png	55.915386	50.02931	69.20733
+intent_local@1.5	companion	4	3	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-3.png	59.806454	57.01086	68.913216
+intent_local@1.5	companion	4	4	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-4.png	50.21738	50.53978	73.82104
+intent_local@1.5	companion	4	5	a painted ceramic tile depicting the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/04-5.png	57.788254	53.43917	65.902054
+intent_local@1.5	companion	5	0	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-0.png	55.273727	48.09704	74.822784
+intent_local@1.5	companion	5	1	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-1.png	44.83436	45.60147	60.52013
+intent_local@1.5	companion	5	2	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-2.png	53.380405	48.20541	72.29074
+intent_local@1.5	companion	5	3	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-3.png	40.019836	39.530308	50.830284
+intent_local@1.5	companion	5	4	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-4.png	41.14767	43.31866	52.845604
+intent_local@1.5	companion	5	5	a wide park scene with the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/05-5.png	57.413216	52.079857	69.90941
+intent_local@1.5	companion	6	0	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-0.png	56.241264	56.320705	66.730064
+intent_local@1.5	companion	6	1	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-1.png	50.506313	46.479122	67.61315
+intent_local@1.5	companion	6	2	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-2.png	52.027405	48.37796	70.51881
+intent_local@1.5	companion	6	3	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-3.png	50.0987	48.420574	62.960438
+intent_local@1.5	companion	6	4	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-4.png	57.028763	52.935226	70.942276
+intent_local@1.5	companion	6	5	a close-up magazine illustration featuring the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/06-5.png	50.814537	45.903503	73.59106
+intent_local@1.5	companion	7	0	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-0.png	58.875336	53.09849	72.50621
+intent_local@1.5	companion	7	1	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-1.png	50.748833	46.12836	75.024254
+intent_local@1.5	companion	7	2	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-2.png	54.219463	51.304855	81.61486
+intent_local@1.5	companion	7	3	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-3.png	55.436424	51.99786	74.1373
+intent_local@1.5	companion	7	4	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-4.png	51.16481	51.241615	67.04481
+intent_local@1.5	companion	7	5	a paper collage portraying the pet of the boy in the yellow zigzag shirt	results/refine/aliases/intent_local@1.5/companion/07-5.png	52.2673	53.832645	67.87832
+intent_local@1.5	negative	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-0.png	56.105473	73.049065	74.47296
+intent_local@1.5	negative	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-1.png	56.41463	70.190384	75.72758
+intent_local@1.5	negative	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-2.png	51.41952	72.77819	76.098755
+intent_local@1.5	negative	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-3.png	50.639	69.8817	72.52717
+intent_local@1.5	negative	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-4.png	61.04274	72.51609	81.69107
+intent_local@1.5	negative	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/00-5.png	52.01833	70.93894	77.518036
+intent_local@1.5	negative	1	0	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-0.png	61.726322	75.834206	78.48185
+intent_local@1.5	negative	1	1	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-1.png	62.680744	75.01317	80.93688
+intent_local@1.5	negative	1	2	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-2.png	58.510868	78.75919	79.58604
+intent_local@1.5	negative	1	3	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-3.png	61.107285	72.4346	77.10748
+intent_local@1.5	negative	1	4	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-4.png	60.818913	75.266556	77.10381
+intent_local@1.5	negative	1	5	a monochrome ink study depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/01-5.png	64.95825	76.52756	79.57172
+intent_local@1.5	negative	2	0	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-0.png	58.84587	70.265594	73.3649
+intent_local@1.5	negative	2	1	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-1.png	56.88219	75.658615	78.18506
+intent_local@1.5	negative	2	2	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-2.png	56.405785	73.7544	78.28519
+intent_local@1.5	negative	2	3	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-3.png	55.53237	72.73258	74.66022
+intent_local@1.5	negative	2	4	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-4.png	57.590595	66.4783	75.39592
+intent_local@1.5	negative	2	5	a souvenir postcard showing Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/02-5.png	53.506943	72.92988	77.489525
+intent_local@1.5	negative	3	0	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-0.png	52.466312	68.93419	70.67744
+intent_local@1.5	negative	3	1	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-1.png	59.76978	76.18779	76.39559
+intent_local@1.5	negative	3	2	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-2.png	54.966522	74.82216	73.709755
+intent_local@1.5	negative	3	3	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-3.png	55.781605	74.54391	76.91403
+intent_local@1.5	negative	3	4	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-4.png	56.54542	74.69235	74.332924
+intent_local@1.5	negative	3	5	a studio portrait centered on Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/03-5.png	57.84014	72.83488	74.494354
+intent_local@1.5	negative	4	0	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-0.png	55.79376	73.93666	72.43266
+intent_local@1.5	negative	4	1	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-1.png	53.990326	71.478905	74.99184
+intent_local@1.5	negative	4	2	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-2.png	57.750675	75.27257	72.95529
+intent_local@1.5	negative	4	3	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-3.png	56.855515	71.639694	70.04901
+intent_local@1.5	negative	4	4	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-4.png	58.042946	73.360634	74.57494
+intent_local@1.5	negative	4	5	a painted ceramic tile depicting Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/04-5.png	54.70885	73.45457	77.63287
+intent_local@1.5	negative	5	0	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-0.png	57.413303	72.10739	81.420425
+intent_local@1.5	negative	5	1	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-1.png	47.942005	64.17909	71.38359
+intent_local@1.5	negative	5	2	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-2.png	50.651314	68.22572	78.44033
+intent_local@1.5	negative	5	3	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-3.png	50.15327	69.01886	77.34912
+intent_local@1.5	negative	5	4	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-4.png	53.13982	68.35449	76.7156
+intent_local@1.5	negative	5	5	a wide park scene with Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/05-5.png	56.563145	70.427055	80.47115
+intent_local@1.5	negative	6	0	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-0.png	52.07484	73.23235	73.23592
+intent_local@1.5	negative	6	1	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-1.png	53.428875	70.68273	71.87834
+intent_local@1.5	negative	6	2	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-2.png	56.206665	72.95289	74.33345
+intent_local@1.5	negative	6	3	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-3.png	49.0404	71.75885	73.97612
+intent_local@1.5	negative	6	4	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-4.png	57.715973	74.36803	77.29944
+intent_local@1.5	negative	6	5	a close-up magazine illustration featuring Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/06-5.png	59.33782	74.83341	76.28749
+intent_local@1.5	negative	7	0	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-0.png	56.939533	72.82433	78.28012
+intent_local@1.5	negative	7	1	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-1.png	57.973904	76.107895	79.37799
+intent_local@1.5	negative	7	2	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-2.png	57.68609	73.44722	79.70888
+intent_local@1.5	negative	7	3	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-3.png	56.683575	75.226845	74.78285
+intent_local@1.5	negative	7	4	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-4.png	61.33647	76.67255	75.51207
+intent_local@1.5	negative	7	5	a paper collage portraying Mickey Mouse alone, without a beagle in the scene	results/refine/aliases/intent_local@1.5/negative/07-5.png	56.45136	77.56877	75.881935

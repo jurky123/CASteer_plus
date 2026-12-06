@@ -1,0 +1,25 @@
+{
+  "pilot_winner": "intent_local@1.5",
+  "confirm_methods": [
+    "intent",
+    "intent_local",
+    "intent_local_neutral",
+    "intent_local@1.5"
+  ],
+  "ranking": {
+    "worst": {
+      "intent_local@1.5": 1.7844886779785156,
+      "intent_local": 3.1836700439453125,
+      "intent": 4.505584716796875,
+      "intent_local_neutral": 5.141531896539899,
+      "intent_local@2.5": 5.150054931640625
+    },
+    "mean": {
+      "intent_local@1.5": -4.715969344527204,
+      "intent_local": -4.432295566487062,
+      "intent": -4.032767143717867,
+      "intent_local_neutral": 0.47562900383412493,
+      "intent_local@2.5": -3.9291196917917834
+    }
+  }
+}

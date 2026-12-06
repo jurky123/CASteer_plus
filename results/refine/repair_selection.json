@@ -1,0 +1,16 @@
+{
+  "winner": "fusion_anchor_strong",
+  "ranks": {
+    "worst": {
+      "fusion_anchor_strong": 4.071258544921875,
+      "fusion_anchor": 7.1860198974609375,
+      "fusion_anchor_light": 22.096458435058594
+    },
+    "mean": {
+      "fusion_anchor_strong": -6.602623085509421,
+      "fusion_anchor": -6.045049641091471,
+      "fusion_anchor_light": -3.1200467945956265
+    }
+  },
+  "origin": "follow-up to mixed Mickey failure on original confirmation; fresh split not seen"
+}

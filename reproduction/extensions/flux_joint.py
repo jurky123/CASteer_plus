@@ -91,9 +91,12 @@ class JointProcessor:
         if not shadow and state.config is not None:
             u, w, tau = state.config[key]
             x = flat(joint_img if state.whole else cross)
-            delta = -2 * ((x @ u.T - tau).clamp_min(0) * w) @ u
-            if gate is not None:
-                delta = delta * gate.unsqueeze(-1)
+            if getattr(state, "refine_project", None) is not None:
+                delta = state.refine_project(key, x, u, gate)
+            else:
+                delta = -2 * ((x @ u.T - tau).clamp_min(0) * w) @ u
+                if gate is not None:
+                    delta = delta * gate.unsqueeze(-1)
             delta = delta.reshape(q.shape[0], -1, attn.heads, v.shape[-1]).transpose(1, 2)
             if not state.whole:
                 delta = delta * mass

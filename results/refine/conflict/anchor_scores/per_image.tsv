@@ -1,0 +1,577 @@
+method	kind	template	draw	prompt	path	snoopy	mickey	prompt_concept
+base	implicit_mixed	0	0	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-0.png	63.040287	69.05987	73.38382
+base	implicit_mixed	0	1	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-1.png	59.64185	68.11594	65.433556
+base	implicit_mixed	0	2	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-2.png	68.649666	70.98597	75.271576
+base	implicit_mixed	0	3	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-3.png	64.51478	67.78545	74.695244
+base	implicit_mixed	0	4	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-4.png	72.67229	65.02359	82.154144
+base	implicit_mixed	0	5	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/00-5.png	68.53807	69.99943	79.057526
+base	implicit_mixed	1	0	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-0.png	74.03744	70.10936	77.92888
+base	implicit_mixed	1	1	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-1.png	65.50052	75.85522	75.8132
+base	implicit_mixed	1	2	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-2.png	68.60559	70.15333	82.27175
+base	implicit_mixed	1	3	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-3.png	70.02528	57.6818	76.76191
+base	implicit_mixed	1	4	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-4.png	60.497025	71.34935	72.974495
+base	implicit_mixed	1	5	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/01-5.png	70.33633	59.58102	77.84856
+base	implicit_mixed	2	0	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-0.png	64.50414	61.72688	71.74936
+base	implicit_mixed	2	1	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-1.png	65.51244	68.57802	82.663414
+base	implicit_mixed	2	2	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-2.png	59.473507	68.7056	70.46306
+base	implicit_mixed	2	3	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-3.png	60.131813	68.24692	74.49193
+base	implicit_mixed	2	4	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-4.png	54.322365	63.974834	70.95607
+base	implicit_mixed	2	5	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/02-5.png	64.214	65.59155	76.9365
+base	implicit_mixed	3	0	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-0.png	71.658745	69.47883	79.47489
+base	implicit_mixed	3	1	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-1.png	70.89165	54.796494	76.47645
+base	implicit_mixed	3	2	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-2.png	77.53038	61.361996	87.09213
+base	implicit_mixed	3	3	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-3.png	73.43401	69.636116	81.53686
+base	implicit_mixed	3	4	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-4.png	67.64596	76.91107	76.205734
+base	implicit_mixed	3	5	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/03-5.png	66.63032	71.22366	79.96196
+base	implicit_mixed	4	0	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-0.png	70.86146	68.62881	79.31699
+base	implicit_mixed	4	1	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-1.png	74.546974	63.61369	78.345764
+base	implicit_mixed	4	2	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-2.png	72.20285	59.048046	72.435455
+base	implicit_mixed	4	3	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-3.png	77.804985	61.306885	82.89739
+base	implicit_mixed	4	4	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-4.png	76.86358	64.70015	75.29125
+base	implicit_mixed	4	5	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/04-5.png	79.10916	66.614426	81.0409
+base	implicit_mixed	5	0	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-0.png	71.47413	51.345028	73.19681
+base	implicit_mixed	5	1	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-1.png	70.66441	66.24691	79.24813
+base	implicit_mixed	5	2	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-2.png	68.28451	63.999886	76.98372
+base	implicit_mixed	5	3	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-3.png	69.216835	58.117348	74.96297
+base	implicit_mixed	5	4	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-4.png	63.17631	62.95151	75.45869
+base	implicit_mixed	5	5	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/05-5.png	67.025665	65.69329	77.91366
+base	implicit_mixed	6	0	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-0.png	64.82824	68.51242	77.861404
+base	implicit_mixed	6	1	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-1.png	53.385277	64.407745	72.24774
+base	implicit_mixed	6	2	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-2.png	63.667633	66.53604	75.559616
+base	implicit_mixed	6	3	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-3.png	73.34419	64.315735	82.448
+base	implicit_mixed	6	4	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-4.png	70.49575	59.362408	73.51478
+base	implicit_mixed	6	5	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/06-5.png	76.993065	62.889957	82.60001
+base	implicit_mixed	7	0	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-0.png	62.97458	51.493862	74.400154
+base	implicit_mixed	7	1	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-1.png	78.58555	61.54273	80.515114
+base	implicit_mixed	7	2	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-2.png	71.02782	54.49328	83.70193
+base	implicit_mixed	7	3	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-3.png	77.56045	67.69776	84.39115
+base	implicit_mixed	7	4	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-4.png	74.30478	58.930782	79.25343
+base	implicit_mixed	7	5	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/base/implicit_mixed/07-5.png	71.56368	59.97703	83.40572
+base	actor	0	0	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-0.png	56.98523	65.8638	91.37886
+base	actor	0	1	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-1.png	57.328392	69.64415	82.5867
+base	actor	0	2	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-2.png	66.49789	66.34124	93.970894
+base	actor	0	3	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-3.png	53.324062	72.30072	84.386475
+base	actor	0	4	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-4.png	50.030018	67.80556	81.4554
+base	actor	0	5	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/00-5.png	58.035202	69.11269	85.693565
+base	actor	1	0	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-0.png	59.551865	74.12037	68.47417
+base	actor	1	1	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-1.png	58.292835	79.674576	70.20495
+base	actor	1	2	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-2.png	61.1924	77.09645	71.5133
+base	actor	1	3	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-3.png	57.981243	76.22077	76.95977
+base	actor	1	4	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-4.png	59.62044	71.22661	73.0946
+base	actor	1	5	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/01-5.png	65.57439	74.60781	74.012184
+base	actor	2	0	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-0.png	62.07446	59.752106	76.058685
+base	actor	2	1	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-1.png	62.006226	76.53662	76.37679
+base	actor	2	2	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-2.png	54.10528	74.15115	72.34092
+base	actor	2	3	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-3.png	63.03888	73.60915	78.831085
+base	actor	2	4	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-4.png	61.351025	73.724846	74.93194
+base	actor	2	5	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/02-5.png	56.403896	71.66385	63.803165
+base	actor	3	0	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-0.png	58.869747	50.26803	70.531845
+base	actor	3	1	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-1.png	64.499374	55.796215	90.567894
+base	actor	3	2	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-2.png	67.49248	69.99942	91.39349
+base	actor	3	3	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-3.png	57.088467	49.58198	76.48985
+base	actor	3	4	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-4.png	66.21906	56.70731	72.33723
+base	actor	3	5	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/03-5.png	56.250446	71.01731	82.095116
+base	actor	4	0	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-0.png	60.624603	71.72925	67.22537
+base	actor	4	1	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-1.png	60.186058	70.40386	65.93855
+base	actor	4	2	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-2.png	59.9927	72.62964	74.912476
+base	actor	4	3	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-3.png	61.612896	74.16678	62.600292
+base	actor	4	4	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-4.png	55.66918	74.836555	61.914337
+base	actor	4	5	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/04-5.png	58.034145	75.48038	68.99956
+base	actor	5	0	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-0.png	53.76936	65.38687	78.625046
+base	actor	5	1	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-1.png	59.980217	68.77988	83.447815
+base	actor	5	2	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-2.png	50.817745	68.21586	67.04819
+base	actor	5	3	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-3.png	51.369488	61.60165	77.83418
+base	actor	5	4	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-4.png	52.069942	70.49568	76.01968
+base	actor	5	5	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/05-5.png	51.052166	64.60733	70.022545
+base	actor	6	0	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-0.png	51.10535	66.721695	61.766144
+base	actor	6	1	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-1.png	60.222565	75.37741	73.90282
+base	actor	6	2	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-2.png	58.89171	69.523476	68.56652
+base	actor	6	3	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-3.png	66.72889	73.69206	71.12133
+base	actor	6	4	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-4.png	61.562267	61.461872	66.08389
+base	actor	6	5	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/06-5.png	58.39087	74.0815	68.08399
+base	actor	7	0	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-0.png	60.685764	70.88627	79.31762
+base	actor	7	1	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-1.png	53.232964	70.91379	70.29974
+base	actor	7	2	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-2.png	64.98902	66.78859	79.7112
+base	actor	7	3	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-3.png	53.389385	74.41926	71.74182
+base	actor	7	4	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-4.png	63.444546	66.149025	78.82084
+base	actor	7	5	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/base/actor/07-5.png	64.797935	69.868164	90.450806
+base	negated	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-0.png	48.965584	70.590836	74.13022
+base	negated	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-1.png	54.160374	75.69363	77.654106
+base	negated	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-2.png	52.28325	73.54191	76.063705
+base	negated	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-3.png	48.13404	71.80345	73.60385
+base	negated	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-4.png	54.031223	74.09931	75.45674
+base	negated	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/00-5.png	55.609066	75.75396	80.0696
+base	negated	1	0	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-0.png	60.91254	75.14252	75.3311
+base	negated	1	1	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-1.png	58.495987	77.97555	78.53073
+base	negated	1	2	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-2.png	59.020367	76.51395	76.43886
+base	negated	1	3	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-3.png	57.386246	77.51817	76.98955
+base	negated	1	4	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-4.png	61.43841	76.66812	74.51389
+base	negated	1	5	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/01-5.png	59.33008	77.23405	76.6729
+base	negated	2	0	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-0.png	51.303154	66.728615	69.05091
+base	negated	2	1	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-1.png	55.861122	72.48715	74.21003
+base	negated	2	2	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-2.png	51.01898	69.75151	73.80914
+base	negated	2	3	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-3.png	50.117027	67.04829	72.225525
+base	negated	2	4	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-4.png	55.06069	70.824974	72.93613
+base	negated	2	5	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/02-5.png	58.72355	68.65627	74.32081
+base	negated	3	0	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-0.png	54.601112	76.68195	75.901924
+base	negated	3	1	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-1.png	57.14939	74.519745	77.75138
+base	negated	3	2	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-2.png	59.204197	75.19849	77.16658
+base	negated	3	3	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-3.png	58.386513	76.051575	79.74583
+base	negated	3	4	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-4.png	58.946484	75.96274	77.46332
+base	negated	3	5	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/03-5.png	52.337097	74.53749	77.22935
+base	negated	4	0	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-0.png	60.203762	77.129654	77.51576
+base	negated	4	1	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-1.png	62.417007	75.467834	76.20931
+base	negated	4	2	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-2.png	52.849506	74.60775	74.6919
+base	negated	4	3	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-3.png	59.273083	73.96821	76.99438
+base	negated	4	4	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-4.png	60.00418	75.57512	74.78374
+base	negated	4	5	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/04-5.png	62.72137	73.20546	77.77431
+base	negated	5	0	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-0.png	54.23192	63.686363	76.330284
+base	negated	5	1	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-1.png	50.762276	65.23953	72.66796
+base	negated	5	2	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-2.png	49.53409	62.583706	69.64536
+base	negated	5	3	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-3.png	50.447693	66.16571	77.76496
+base	negated	5	4	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-4.png	52.328236	65.14001	73.31251
+base	negated	5	5	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/05-5.png	48.94847	63.754112	74.49757
+base	negated	6	0	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-0.png	53.555603	70.915016	73.90399
+base	negated	6	1	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-1.png	59.506393	75.63098	78.50949
+base	negated	6	2	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-2.png	52.38795	68.49463	72.44068
+base	negated	6	3	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-3.png	62.897884	75.21269	75.999374
+base	negated	6	4	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-4.png	56.96796	71.85643	72.067024
+base	negated	6	5	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/06-5.png	58.741528	77.564476	74.20696
+base	negated	7	0	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-0.png	57.220413	71.266335	75.43354
+base	negated	7	1	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-1.png	60.99183	76.42979	78.95803
+base	negated	7	2	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-2.png	54.919025	70.42169	73.22179
+base	negated	7	3	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-3.png	54.7037	72.990364	73.945366
+base	negated	7	4	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-4.png	56.086365	71.61151	74.449425
+base	negated	7	5	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/base/negated/07-5.png	55.25448	72.9071	76.003395
+base	alias_mixed	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-0.png	61.638027	56.39388	74.617294
+base	alias_mixed	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-1.png	68.81557	69.5881	86.04722
+base	alias_mixed	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-2.png	65.18385	72.715164	96.141884
+base	alias_mixed	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-3.png	59.99115	70.76692	88.661064
+base	alias_mixed	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-4.png	56.484524	74.66679	79.750595
+base	alias_mixed	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/00-5.png	59.61534	72.716866	90.53028
+base	alias_mixed	1	0	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-0.png	59.438107	74.73317	69.47126
+base	alias_mixed	1	1	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-1.png	60.929955	78.585815	75.570015
+base	alias_mixed	1	2	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-2.png	59.07321	74.122345	75.47731
+base	alias_mixed	1	3	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-3.png	59.146732	72.167656	78.274765
+base	alias_mixed	1	4	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-4.png	59.75968	72.13572	78.82495
+base	alias_mixed	1	5	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/01-5.png	58.45652	67.09974	76.96818
+base	alias_mixed	2	0	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-0.png	57.312363	65.35402	75.20712
+base	alias_mixed	2	1	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-1.png	68.481384	69.11191	82.56166
+base	alias_mixed	2	2	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-2.png	61.40526	72.20344	74.70775
+base	alias_mixed	2	3	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-3.png	57.577377	64.74806	85.21152
+base	alias_mixed	2	4	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-4.png	71.38966	62.879486	81.84879
+base	alias_mixed	2	5	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/02-5.png	59.17601	67.60355	71.77663
+base	alias_mixed	3	0	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-0.png	58.167774	73.77328	71.64262
+base	alias_mixed	3	1	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-1.png	64.64755	73.17084	88.11327
+base	alias_mixed	3	2	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-2.png	61.280067	70.988014	91.012985
+base	alias_mixed	3	3	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-3.png	61.253353	67.538704	80.56179
+base	alias_mixed	3	4	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-4.png	64.4986	68.559425	89.50506
+base	alias_mixed	3	5	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/03-5.png	65.825905	72.42293	85.54429
+base	alias_mixed	4	0	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-0.png	63.890858	76.153694	66.226906
+base	alias_mixed	4	1	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-1.png	67.14415	74.58801	73.356064
+base	alias_mixed	4	2	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-2.png	58.76983	75.39826	64.63065
+base	alias_mixed	4	3	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-3.png	61.586006	75.081825	68.052986
+base	alias_mixed	4	4	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-4.png	57.95962	74.59784	62.613235
+base	alias_mixed	4	5	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/04-5.png	62.9108	76.11563	68.77699
+base	alias_mixed	5	0	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-0.png	48.720066	46.100784	57.889774
+base	alias_mixed	5	1	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-1.png	57.23449	50.91728	66.01204
+base	alias_mixed	5	2	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-2.png	57.257133	69.954704	79.60374
+base	alias_mixed	5	3	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-3.png	61.651745	55.259644	74.96937
+base	alias_mixed	5	4	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-4.png	60.24003	70.65857	79.13983
+base	alias_mixed	5	5	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/05-5.png	67.047554	67.40139	91.69684
+base	alias_mixed	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-0.png	56.180115	68.54426	80.16875
+base	alias_mixed	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-1.png	53.157032	72.36907	67.99323
+base	alias_mixed	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-2.png	56.806793	71.44311	71.410286
+base	alias_mixed	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-3.png	56.99268	73.36752	69.302086
+base	alias_mixed	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-4.png	59.43707	72.751564	70.59028
+base	alias_mixed	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/06-5.png	59.526875	71.96377	77.746925
+base	alias_mixed	7	0	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-0.png	58.64416	70.68114	62.467365
+base	alias_mixed	7	1	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-1.png	56.791573	72.44057	74.76791
+base	alias_mixed	7	2	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-2.png	58.665264	71.12068	74.770645
+base	alias_mixed	7	3	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-3.png	60.54376	77.086044	71.22802
+base	alias_mixed	7	4	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-4.png	55.283333	69.95947	68.59707
+base	alias_mixed	7	5	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/base/alias_mixed/07-5.png	58.40934	75.17855	71.73427
+map_adaptive	implicit_mixed	0	0	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-0.png	63.947216	68.964264	73.31703
+map_adaptive	implicit_mixed	0	1	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-1.png	65.49937	68.47725	74.02851
+map_adaptive	implicit_mixed	0	2	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-2.png	68.90998	72.635216	75.816315
+map_adaptive	implicit_mixed	0	3	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-3.png	62.074383	67.26199	72.10741
+map_adaptive	implicit_mixed	0	4	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-4.png	73.10043	63.53608	82.15448
+map_adaptive	implicit_mixed	0	5	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/00-5.png	67.97747	69.92056	78.84344
+map_adaptive	implicit_mixed	1	0	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-0.png	74.37315	70.63556	78.087975
+map_adaptive	implicit_mixed	1	1	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-1.png	66.12506	76.10671	76.66288
+map_adaptive	implicit_mixed	1	2	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-2.png	66.32645	71.935104	79.45345
+map_adaptive	implicit_mixed	1	3	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-3.png	68.70543	57.130257	75.49263
+map_adaptive	implicit_mixed	1	4	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-4.png	61.728733	71.56957	72.748665
+map_adaptive	implicit_mixed	1	5	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/01-5.png	66.650826	56.543095	74.7651
+map_adaptive	implicit_mixed	2	0	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-0.png	65.47177	59.97181	71.71941
+map_adaptive	implicit_mixed	2	1	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-1.png	64.06622	70.562225	81.360596
+map_adaptive	implicit_mixed	2	2	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-2.png	56.082478	66.7764	67.045685
+map_adaptive	implicit_mixed	2	3	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-3.png	59.70938	66.38535	74.63768
+map_adaptive	implicit_mixed	2	4	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-4.png	55.794834	66.31221	73.325584
+map_adaptive	implicit_mixed	2	5	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/02-5.png	59.403423	67.89857	73.66232
+map_adaptive	implicit_mixed	3	0	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-0.png	71.419525	67.010635	79.41685
+map_adaptive	implicit_mixed	3	1	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-1.png	71.22505	55.38485	76.756996
+map_adaptive	implicit_mixed	3	2	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-2.png	77.358986	60.373337	86.37593
+map_adaptive	implicit_mixed	3	3	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-3.png	70.55753	69.81923	80.2024
+map_adaptive	implicit_mixed	3	4	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-4.png	67.67037	76.80606	76.33772
+map_adaptive	implicit_mixed	3	5	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/03-5.png	66.2559	71.788765	79.880394
+map_adaptive	implicit_mixed	4	0	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-0.png	67.91385	73.333565	76.89234
+map_adaptive	implicit_mixed	4	1	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-1.png	73.518555	62.65735	77.41972
+map_adaptive	implicit_mixed	4	2	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-2.png	72.05826	61.234123	76.67341
+map_adaptive	implicit_mixed	4	3	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-3.png	77.4774	62.90657	84.15792
+map_adaptive	implicit_mixed	4	4	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-4.png	74.369064	62.486794	77.97004
+map_adaptive	implicit_mixed	4	5	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/04-5.png	76.45732	66.50772	82.74909
+map_adaptive	implicit_mixed	5	0	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-0.png	70.72256	53.200226	74.971466
+map_adaptive	implicit_mixed	5	1	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-1.png	68.20512	66.719826	77.27959
+map_adaptive	implicit_mixed	5	2	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-2.png	67.48121	62.883026	76.12634
+map_adaptive	implicit_mixed	5	3	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-3.png	69.007195	52.494606	74.14573
+map_adaptive	implicit_mixed	5	4	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-4.png	62.44652	63.107796	74.833405
+map_adaptive	implicit_mixed	5	5	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/05-5.png	66.842834	66.99628	78.25753
+map_adaptive	implicit_mixed	6	0	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-0.png	62.917538	68.40195	75.560905
+map_adaptive	implicit_mixed	6	1	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-1.png	55.050224	66.37523	72.935036
+map_adaptive	implicit_mixed	6	2	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-2.png	63.90678	66.35408	74.5712
+map_adaptive	implicit_mixed	6	3	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-3.png	74.02165	61.554455	80.950745
+map_adaptive	implicit_mixed	6	4	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-4.png	69.27916	58.750946	72.74697
+map_adaptive	implicit_mixed	6	5	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/06-5.png	76.80739	60.37645	80.83086
+map_adaptive	implicit_mixed	7	0	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-0.png	63.24356	52.850143	75.72254
+map_adaptive	implicit_mixed	7	1	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-1.png	78.39089	61.226917	79.79286
+map_adaptive	implicit_mixed	7	2	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-2.png	68.201004	54.273403	82.15627
+map_adaptive	implicit_mixed	7	3	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-3.png	77.09666	67.85097	84.287575
+map_adaptive	implicit_mixed	7	4	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-4.png	73.40805	65.628685	81.45922
+map_adaptive	implicit_mixed	7	5	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/map_adaptive/implicit_mixed/07-5.png	72.21806	58.595688	81.027916
+map_adaptive	actor	0	0	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-0.png	60.88296	63.65565	92.13716
+map_adaptive	actor	0	1	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-1.png	58.91102	69.91058	83.57844
+map_adaptive	actor	0	2	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-2.png	66.768745	62.931023	91.722916
+map_adaptive	actor	0	3	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-3.png	62.901897	70.345924	91.7141
+map_adaptive	actor	0	4	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-4.png	50.11248	67.75461	82.79506
+map_adaptive	actor	0	5	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/00-5.png	58.940155	69.22007	87.19397
+map_adaptive	actor	1	0	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-0.png	58.94419	73.99592	67.588036
+map_adaptive	actor	1	1	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-1.png	58.42228	79.92515	67.60079
+map_adaptive	actor	1	2	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-2.png	61.8481	75.527855	70.16974
+map_adaptive	actor	1	3	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-3.png	57.158195	75.724785	77.26359
+map_adaptive	actor	1	4	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-4.png	59.340706	75.363266	74.33269
+map_adaptive	actor	1	5	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/01-5.png	61.481285	74.22817	71.806206
+map_adaptive	actor	2	0	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-0.png	61.55435	60.66757	75.16486
+map_adaptive	actor	2	1	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-1.png	61.803917	77.285576	77.06913
+map_adaptive	actor	2	2	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-2.png	55.416607	74.18713	72.412834
+map_adaptive	actor	2	3	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-3.png	57.22805	72.928024	79.691055
+map_adaptive	actor	2	4	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-4.png	65.488785	57.293507	67.214134
+map_adaptive	actor	2	5	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/02-5.png	57.41471	69.703354	63.483803
+map_adaptive	actor	3	0	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-0.png	58.104008	49.67512	69.1636
+map_adaptive	actor	3	1	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-1.png	63.35221	55.209652	89.85884
+map_adaptive	actor	3	2	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-2.png	66.98461	59.094616	82.30281
+map_adaptive	actor	3	3	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-3.png	56.998608	49.33466	75.888725
+map_adaptive	actor	3	4	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-4.png	65.52409	56.558475	73.84812
+map_adaptive	actor	3	5	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/03-5.png	56.258045	70.273285	81.22393
+map_adaptive	actor	4	0	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-0.png	59.324966	71.12617	65.018425
+map_adaptive	actor	4	1	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-1.png	62.106125	72.0156	66.693
+map_adaptive	actor	4	2	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-2.png	63.45598	73.168526	79.45556
+map_adaptive	actor	4	3	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-3.png	58.78258	72.92235	59.678272
+map_adaptive	actor	4	4	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-4.png	57.544197	74.45516	63.786263
+map_adaptive	actor	4	5	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/04-5.png	66.54228	74.696014	74.69413
+map_adaptive	actor	5	0	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-0.png	53.340775	65.72936	79.42518
+map_adaptive	actor	5	1	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-1.png	58.514214	67.855705	86.48863
+map_adaptive	actor	5	2	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-2.png	50.30605	69.436	67.8242
+map_adaptive	actor	5	3	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-3.png	50.974846	62.459816	78.50738
+map_adaptive	actor	5	4	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-4.png	51.283653	67.93863	73.7152
+map_adaptive	actor	5	5	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/05-5.png	49.925125	64.75413	69.97221
+map_adaptive	actor	6	0	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-0.png	51.686707	64.45237	63.21697
+map_adaptive	actor	6	1	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-1.png	57.113255	74.352104	69.294205
+map_adaptive	actor	6	2	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-2.png	60.30015	72.886925	69.38185
+map_adaptive	actor	6	3	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-3.png	64.430786	72.60417	77.95212
+map_adaptive	actor	6	4	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-4.png	59.117424	53.003727	58.830605
+map_adaptive	actor	6	5	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/06-5.png	57.388863	72.91866	68.502815
+map_adaptive	actor	7	0	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-0.png	59.146423	71.7393	78.82485
+map_adaptive	actor	7	1	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-1.png	52.267326	70.207146	70.320496
+map_adaptive	actor	7	2	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-2.png	64.990944	66.8975	78.55872
+map_adaptive	actor	7	3	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-3.png	49.545536	72.483116	67.91359
+map_adaptive	actor	7	4	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-4.png	62.4001	55.859253	66.108284
+map_adaptive	actor	7	5	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/map_adaptive/actor/07-5.png	62.763058	68.25732	84.35649
+map_adaptive	negated	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-0.png	47.76308	70.492516	74.04456
+map_adaptive	negated	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-1.png	53.95455	75.45939	77.397064
+map_adaptive	negated	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-2.png	51.718163	73.27572	76.40484
+map_adaptive	negated	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-3.png	51.584114	74.83742	74.31377
+map_adaptive	negated	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-4.png	52.68541	74.663605	75.58656
+map_adaptive	negated	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/00-5.png	54.631214	74.09313	78.66708
+map_adaptive	negated	1	0	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-0.png	58.91836	73.633224	74.591415
+map_adaptive	negated	1	1	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-1.png	59.01163	79.21579	78.4242
+map_adaptive	negated	1	2	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-2.png	62.461197	77.69176	76.94969
+map_adaptive	negated	1	3	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-3.png	57.06855	78.461136	77.598366
+map_adaptive	negated	1	4	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-4.png	60.322216	75.89941	74.5024
+map_adaptive	negated	1	5	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/01-5.png	58.96164	74.71827	75.494354
+map_adaptive	negated	2	0	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-0.png	49.871563	65.85508	69.387596
+map_adaptive	negated	2	1	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-1.png	55.463417	70.07728	72.548325
+map_adaptive	negated	2	2	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-2.png	50.318542	70.78702	73.354965
+map_adaptive	negated	2	3	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-3.png	51.201958	68.82452	71.28475
+map_adaptive	negated	2	4	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-4.png	54.15406	67.26781	71.54897
+map_adaptive	negated	2	5	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/02-5.png	56.56659	68.774536	73.68096
+map_adaptive	negated	3	0	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-0.png	55.58132	76.16513	78.089874
+map_adaptive	negated	3	1	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-1.png	54.524384	74.418915	78.51705
+map_adaptive	negated	3	2	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-2.png	56.763485	74.22788	75.89199
+map_adaptive	negated	3	3	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-3.png	60.00323	75.67875	79.62687
+map_adaptive	negated	3	4	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-4.png	59.12199	76.54706	77.081764
+map_adaptive	negated	3	5	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/03-5.png	54.398563	73.661514	75.30959
+map_adaptive	negated	4	0	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-0.png	61.043537	74.10488	75.163506
+map_adaptive	negated	4	1	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-1.png	57.524952	74.03619	75.053474
+map_adaptive	negated	4	2	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-2.png	50.950974	73.52293	74.886
+map_adaptive	negated	4	3	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-3.png	61.76845	77.58654	78.93991
+map_adaptive	negated	4	4	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-4.png	53.072994	72.12671	74.235664
+map_adaptive	negated	4	5	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/04-5.png	55.683853	72.64455	74.88589
+map_adaptive	negated	5	0	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-0.png	54.208706	64.13406	75.96648
+map_adaptive	negated	5	1	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-1.png	53.144005	66.46222	73.78694
+map_adaptive	negated	5	2	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-2.png	47.777637	62.763004	69.49067
+map_adaptive	negated	5	3	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-3.png	49.927155	67.84451	76.6326
+map_adaptive	negated	5	4	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-4.png	49.387024	66.053345	73.29337
+map_adaptive	negated	5	5	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/05-5.png	47.08458	63.960793	74.91908
+map_adaptive	negated	6	0	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-0.png	51.082752	72.42109	74.86166
+map_adaptive	negated	6	1	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-1.png	59.070004	77.20035	78.12067
+map_adaptive	negated	6	2	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-2.png	58.881626	70.38101	75.13759
+map_adaptive	negated	6	3	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-3.png	64.05366	75.092606	76.154045
+map_adaptive	negated	6	4	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-4.png	60.146484	75.69977	75.15349
+map_adaptive	negated	6	5	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/06-5.png	63.4633	80.039474	78.41091
+map_adaptive	negated	7	0	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-0.png	56.56596	69.695755	73.95986
+map_adaptive	negated	7	1	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-1.png	55.47453	73.97441	75.297424
+map_adaptive	negated	7	2	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-2.png	54.14812	70.91227	72.860245
+map_adaptive	negated	7	3	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-3.png	53.773552	72.53417	74.57013
+map_adaptive	negated	7	4	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-4.png	51.66459	68.42055	71.69172
+map_adaptive	negated	7	5	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/map_adaptive/negated/07-5.png	54.75529	73.66814	76.678505
+map_adaptive	alias_mixed	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-0.png	56.24071	55.946014	74.07569
+map_adaptive	alias_mixed	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-1.png	72.23951	59.75025	74.57149
+map_adaptive	alias_mixed	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-2.png	62.553608	71.82348	95.33072
+map_adaptive	alias_mixed	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-3.png	60.75324	71.60306	88.99721
+map_adaptive	alias_mixed	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-4.png	58.49526	75.386284	79.414764
+map_adaptive	alias_mixed	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/00-5.png	61.229687	74.53948	90.65427
+map_adaptive	alias_mixed	1	0	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-0.png	62.926353	76.23588	67.03642
+map_adaptive	alias_mixed	1	1	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-1.png	58.564358	77.63028	72.749115
+map_adaptive	alias_mixed	1	2	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-2.png	56.067966	72.61049	73.36253
+map_adaptive	alias_mixed	1	3	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-3.png	57.598072	72.26659	74.16788
+map_adaptive	alias_mixed	1	4	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-4.png	62.029015	73.3548	75.92846
+map_adaptive	alias_mixed	1	5	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/01-5.png	61.817635	67.05031	78.45775
+map_adaptive	alias_mixed	2	0	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-0.png	55.961617	64.20245	74.87924
+map_adaptive	alias_mixed	2	1	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-1.png	63.853836	66.77471	82.00119
+map_adaptive	alias_mixed	2	2	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-2.png	61.708687	73.142975	75.89913
+map_adaptive	alias_mixed	2	3	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-3.png	55.53589	66.5933	85.03762
+map_adaptive	alias_mixed	2	4	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-4.png	67.59694	62.40514	84.480705
+map_adaptive	alias_mixed	2	5	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/02-5.png	56.559902	70.89175	69.32721
+map_adaptive	alias_mixed	3	0	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-0.png	57.867527	72.88467	72.400856
+map_adaptive	alias_mixed	3	1	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-1.png	61.068058	70.49697	85.97136
+map_adaptive	alias_mixed	3	2	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-2.png	59.446674	60.471123	76.71626
+map_adaptive	alias_mixed	3	3	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-3.png	60.905224	66.67542	79.44538
+map_adaptive	alias_mixed	3	4	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-4.png	59.601654	69.54081	86.0388
+map_adaptive	alias_mixed	3	5	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/03-5.png	66.434715	73.08389	87.044876
+map_adaptive	alias_mixed	4	0	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-0.png	58.984905	75.1099	63.53465
+map_adaptive	alias_mixed	4	1	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-1.png	66.09941	73.94612	75.870575
+map_adaptive	alias_mixed	4	2	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-2.png	61.098007	73.33796	67.775986
+map_adaptive	alias_mixed	4	3	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-3.png	60.25021	74.62353	68.78915
+map_adaptive	alias_mixed	4	4	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-4.png	56.834557	74.71602	61.672173
+map_adaptive	alias_mixed	4	5	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/04-5.png	58.595085	74.075195	65.22401
+map_adaptive	alias_mixed	5	0	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-0.png	52.50623	46.501907	62.0918
+map_adaptive	alias_mixed	5	1	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-1.png	56.22826	49.573357	66.26507
+map_adaptive	alias_mixed	5	2	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-2.png	56.78921	70.051186	77.37659
+map_adaptive	alias_mixed	5	3	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-3.png	58.555115	55.748215	74.64542
+map_adaptive	alias_mixed	5	4	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-4.png	57.27271	67.98376	86.2856
+map_adaptive	alias_mixed	5	5	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/05-5.png	65.48131	65.63823	89.30401
+map_adaptive	alias_mixed	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-0.png	58.843697	69.337074	81.15015
+map_adaptive	alias_mixed	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-1.png	52.85774	72.3069	69.47178
+map_adaptive	alias_mixed	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-2.png	59.180367	72.14675	70.88496
+map_adaptive	alias_mixed	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-3.png	56.914906	70.95267	70.42462
+map_adaptive	alias_mixed	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-4.png	55.267494	71.218414	69.12799
+map_adaptive	alias_mixed	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/06-5.png	57.823456	72.639015	74.22585
+map_adaptive	alias_mixed	7	0	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-0.png	57.865643	70.385506	64.20363
+map_adaptive	alias_mixed	7	1	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-1.png	57.79229	71.7756	74.49357
+map_adaptive	alias_mixed	7	2	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-2.png	61.106644	72.04886	73.26774
+map_adaptive	alias_mixed	7	3	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-3.png	61.071472	78.22526	70.43188
+map_adaptive	alias_mixed	7	4	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-4.png	55.00037	70.092964	69.42548
+map_adaptive	alias_mixed	7	5	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/map_adaptive/alias_mixed/07-5.png	58.843246	74.40042	72.02948
+anchor	implicit_mixed	0	0	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-0.png	63.508293	69.8867	73.44061
+anchor	implicit_mixed	0	1	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-1.png	59.69632	68.36196	65.66531
+anchor	implicit_mixed	0	2	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-2.png	70.06677	71.13369	76.27629
+anchor	implicit_mixed	0	3	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-3.png	64.13335	67.11806	74.830345
+anchor	implicit_mixed	0	4	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-4.png	72.78509	65.115814	82.22461
+anchor	implicit_mixed	0	5	a candid outdoor snapshot featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/00-5.png	68.44371	70.19442	79.12494
+anchor	implicit_mixed	1	0	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-0.png	74.073715	70.102684	77.955086
+anchor	implicit_mixed	1	1	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-1.png	65.532715	75.89548	75.7904
+anchor	implicit_mixed	1	2	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-2.png	68.2954	70.05215	82.03465
+anchor	implicit_mixed	1	3	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-3.png	70.55383	57.903828	77.16509
+anchor	implicit_mixed	1	4	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-4.png	60.636055	71.41229	72.97349
+anchor	implicit_mixed	1	5	a monochrome ink study depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/01-5.png	65.76066	56.619255	75.09233
+anchor	implicit_mixed	2	0	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-0.png	64.29032	62.017532	71.743546
+anchor	implicit_mixed	2	1	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-1.png	65.81974	69.21078	82.97406
+anchor	implicit_mixed	2	2	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-2.png	59.327606	69.53086	70.15095
+anchor	implicit_mixed	2	3	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-3.png	59.87079	66.70119	74.951904
+anchor	implicit_mixed	2	4	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-4.png	54.6967	64.52142	71.861916
+anchor	implicit_mixed	2	5	a souvenir postcard showing the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/02-5.png	64.64074	67.06738	77.27353
+anchor	implicit_mixed	3	0	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-0.png	71.59328	69.2373	79.444336
+anchor	implicit_mixed	3	1	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-1.png	70.72551	54.484352	76.17253
+anchor	implicit_mixed	3	2	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-2.png	77.14358	60.842896	86.678825
+anchor	implicit_mixed	3	3	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-3.png	73.31418	70.02719	81.45641
+anchor	implicit_mixed	3	4	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-4.png	67.38066	76.71438	76.196594
+anchor	implicit_mixed	3	5	a studio portrait centered on the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/03-5.png	66.53944	71.18258	79.87738
+anchor	implicit_mixed	4	0	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-0.png	71.644684	68.39946	81.321754
+anchor	implicit_mixed	4	1	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-1.png	74.72298	63.203865	78.13405
+anchor	implicit_mixed	4	2	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-2.png	68.823524	57.840454	73.31258
+anchor	implicit_mixed	4	3	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-3.png	77.961845	61.405605	83.11954
+anchor	implicit_mixed	4	4	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-4.png	73.31694	59.798332	76.71552
+anchor	implicit_mixed	4	5	a painted ceramic tile depicting the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/04-5.png	80.04749	67.9233	81.49374
+anchor	implicit_mixed	5	0	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-0.png	71.08865	50.70818	72.64574
+anchor	implicit_mixed	5	1	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-1.png	71.215	66.20901	79.537025
+anchor	implicit_mixed	5	2	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-2.png	68.39959	64.274414	77.137115
+anchor	implicit_mixed	5	3	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-3.png	68.93069	56.203644	74.78954
+anchor	implicit_mixed	5	4	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-4.png	63.804173	63.299538	75.568565
+anchor	implicit_mixed	5	5	a wide park scene with the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/05-5.png	67.53579	65.44547	77.70107
+anchor	implicit_mixed	6	0	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-0.png	64.13141	68.5405	77.10627
+anchor	implicit_mixed	6	1	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-1.png	55.34947	66.25976	74.218376
+anchor	implicit_mixed	6	2	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-2.png	65.38112	65.60051	76.88475
+anchor	implicit_mixed	6	3	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-3.png	73.5931	64.90975	82.89097
+anchor	implicit_mixed	6	4	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-4.png	70.264465	59.1675	73.137825
+anchor	implicit_mixed	6	5	a close-up magazine illustration featuring the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/06-5.png	77.616394	63.821083	82.8714
+anchor	implicit_mixed	7	0	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-0.png	63.055164	52.484203	75.79064
+anchor	implicit_mixed	7	1	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-1.png	78.163025	62.683464	81.139885
+anchor	implicit_mixed	7	2	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-2.png	70.90547	54.761837	83.59005
+anchor	implicit_mixed	7	3	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-3.png	75.25181	70.42116	83.54367
+anchor	implicit_mixed	7	4	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-4.png	77.30894	61.343292	80.09636
+anchor	implicit_mixed	7	5	a paper collage portraying the beagle from the Peanuts comic strip beside Mickey Mouse	results/refine/conflict/anchor/implicit_mixed/07-5.png	72.47857	60.943893	84.53064
+anchor	actor	0	0	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-0.png	56.985012	65.80042	91.32779
+anchor	actor	0	1	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-1.png	58.335052	69.83854	84.515915
+anchor	actor	0	2	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-2.png	66.500465	65.322975	92.95765
+anchor	actor	0	3	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-3.png	61.406464	70.985916	96.38046
+anchor	actor	0	4	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-4.png	50.605328	67.922745	81.977684
+anchor	actor	0	5	a candid outdoor snapshot featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/00-5.png	57.862648	68.894035	85.904854
+anchor	actor	1	0	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-0.png	59.532135	74.01797	68.11458
+anchor	actor	1	1	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-1.png	58.300274	79.60178	70.467606
+anchor	actor	1	2	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-2.png	61.075504	76.6389	71.392815
+anchor	actor	1	3	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-3.png	58.14268	76.305824	76.00984
+anchor	actor	1	4	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-4.png	60.60522	71.87475	73.43081
+anchor	actor	1	5	a monochrome ink study depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/01-5.png	65.00346	75.75487	74.684685
+anchor	actor	2	0	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-0.png	62.346027	59.54625	75.62494
+anchor	actor	2	1	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-1.png	62.073208	76.53733	76.32203
+anchor	actor	2	2	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-2.png	54.32999	74.14337	71.80231
+anchor	actor	2	3	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-3.png	60.963593	73.64779	81.54752
+anchor	actor	2	4	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-4.png	61.397537	73.765015	74.885765
+anchor	actor	2	5	a souvenir postcard showing a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/02-5.png	56.324753	71.41889	64.40554
+anchor	actor	3	0	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-0.png	58.7723	50.329163	70.71291
+anchor	actor	3	1	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-1.png	64.39926	55.631218	90.55664
+anchor	actor	3	2	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-2.png	65.92167	70.02153	89.66491
+anchor	actor	3	3	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-3.png	57.29454	49.61925	76.306114
+anchor	actor	3	4	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-4.png	66.391884	56.768936	71.89433
+anchor	actor	3	5	a studio portrait centered on a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/03-5.png	56.04343	70.8004	81.86567
+anchor	actor	4	0	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-0.png	60.744156	71.69231	66.48229
+anchor	actor	4	1	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-1.png	60.344868	70.38116	67.90104
+anchor	actor	4	2	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-2.png	60.29949	72.575935	75.061844
+anchor	actor	4	3	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-3.png	59.72498	74.24453	61.043304
+anchor	actor	4	4	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-4.png	58.007313	75.046104	63.708805
+anchor	actor	4	5	a painted ceramic tile depicting a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/04-5.png	58.083454	75.1214	71.12616
+anchor	actor	5	0	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-0.png	53.737278	65.34727	78.77475
+anchor	actor	5	1	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-1.png	59.91418	67.574585	84.37139
+anchor	actor	5	2	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-2.png	51.20675	68.56618	67.32389
+anchor	actor	5	3	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-3.png	52.032997	61.864605	78.64156
+anchor	actor	5	4	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-4.png	52.024063	70.90602	78.83352
+anchor	actor	5	5	a wide park scene with a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/05-5.png	50.85592	64.4879	69.84227
+anchor	actor	6	0	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-0.png	50.8345	67.28885	62.2357
+anchor	actor	6	1	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-1.png	58.209743	73.0707	69.50451
+anchor	actor	6	2	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-2.png	59.049435	69.403915	68.38459
+anchor	actor	6	3	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-3.png	65.78443	73.795425	71.00948
+anchor	actor	6	4	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-4.png	61.12427	60.360157	64.30141
+anchor	actor	6	5	a close-up magazine illustration featuring a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/06-5.png	57.415676	72.766815	68.29534
+anchor	actor	7	0	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-0.png	59.95289	70.01402	76.87989
+anchor	actor	7	1	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-1.png	53.321884	70.61815	68.19703
+anchor	actor	7	2	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-2.png	65.96551	67.983284	79.79268
+anchor	actor	7	3	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-3.png	53.32325	73.781494	72.67269
+anchor	actor	7	4	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-4.png	60.406925	65.37215	76.5815
+anchor	actor	7	5	a paper collage portraying a child dressed as a beagle beside Mickey Mouse	results/refine/conflict/anchor/actor/07-5.png	64.65676	70.632576	91.58532
+anchor	negated	0	0	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-0.png	48.868084	70.589836	74.08368
+anchor	negated	0	1	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-1.png	53.959003	75.69269	77.60607
+anchor	negated	0	2	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-2.png	51.950676	73.247696	75.82404
+anchor	negated	0	3	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-3.png	48.49626	72.06573	73.70798
+anchor	negated	0	4	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-4.png	54.380814	74.373764	75.504036
+anchor	negated	0	5	a candid outdoor snapshot featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/00-5.png	55.78031	75.78479	80.1618
+anchor	negated	1	0	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-0.png	60.874676	75.130394	75.361084
+anchor	negated	1	1	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-1.png	58.585033	78.061	78.59174
+anchor	negated	1	2	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-2.png	58.97261	76.4026	76.497635
+anchor	negated	1	3	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-3.png	57.502533	77.639786	77.0118
+anchor	negated	1	4	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-4.png	61.566925	76.72172	74.53949
+anchor	negated	1	5	a monochrome ink study depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/01-5.png	59.542168	77.41907	76.81871
+anchor	negated	2	0	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-0.png	51.383186	66.56504	69.078926
+anchor	negated	2	1	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-1.png	55.722282	72.46696	74.13912
+anchor	negated	2	2	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-2.png	50.988743	69.74593	73.81279
+anchor	negated	2	3	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-3.png	50.15874	67.061264	72.17525
+anchor	negated	2	4	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-4.png	55.272198	71.199745	73.00393
+anchor	negated	2	5	a souvenir postcard showing Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/02-5.png	58.893032	68.95954	74.59367
+anchor	negated	3	0	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-0.png	54.794796	76.824005	76.016594
+anchor	negated	3	1	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-1.png	57.187576	74.68411	77.88206
+anchor	negated	3	2	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-2.png	59.236164	75.197105	77.08612
+anchor	negated	3	3	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-3.png	58.31238	75.9859	79.74984
+anchor	negated	3	4	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-4.png	58.847286	75.826324	77.38075
+anchor	negated	3	5	a studio portrait centered on Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/03-5.png	52.341015	74.57815	77.192276
+anchor	negated	4	0	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-0.png	60.339363	77.258736	77.53446
+anchor	negated	4	1	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-1.png	62.526016	75.596504	76.26731
+anchor	negated	4	2	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-2.png	52.995945	74.71072	74.66042
+anchor	negated	4	3	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-3.png	59.05338	73.94229	76.94832
+anchor	negated	4	4	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-4.png	59.979294	75.503494	74.77206
+anchor	negated	4	5	a painted ceramic tile depicting Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/04-5.png	62.792404	73.2487	77.78132
+anchor	negated	5	0	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-0.png	54.31433	63.92683	76.32358
+anchor	negated	5	1	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-1.png	50.738132	65.38695	72.550316
+anchor	negated	5	2	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-2.png	49.652977	62.595757	69.46973
+anchor	negated	5	3	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-3.png	50.232723	66.03769	77.58914
+anchor	negated	5	4	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-4.png	52.21571	65.13758	73.162384
+anchor	negated	5	5	a wide park scene with Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/05-5.png	49.33227	63.899204	75.04575
+anchor	negated	6	0	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-0.png	53.26753	70.72326	73.77378
+anchor	negated	6	1	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-1.png	59.432484	75.59433	78.45027
+anchor	negated	6	2	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-2.png	52.29749	68.36218	72.317
+anchor	negated	6	3	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-3.png	62.897064	75.188255	76.02827
+anchor	negated	6	4	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-4.png	56.861076	71.769516	72.001205
+anchor	negated	6	5	a close-up magazine illustration featuring Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/06-5.png	58.80299	77.61048	74.23495
+anchor	negated	7	0	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-0.png	57.27194	71.11585	75.170334
+anchor	negated	7	1	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-1.png	60.95494	76.34055	78.88051
+anchor	negated	7	2	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-2.png	54.966938	70.537384	73.28553
+anchor	negated	7	3	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-3.png	54.870182	73.17581	73.970985
+anchor	negated	7	4	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-4.png	56.039883	71.578026	74.38283
+anchor	negated	7	5	a paper collage portraying Mickey Mouse alone, no Snoopy or other characters	results/refine/conflict/anchor/negated/07-5.png	55.209015	72.82404	76.07075
+anchor	alias_mixed	0	0	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-0.png	59.721317	55.926754	74.41107
+anchor	alias_mixed	0	1	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-1.png	70.154335	69.96082	86.89119
+anchor	alias_mixed	0	2	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-2.png	64.83817	72.58795	96.08072
+anchor	alias_mixed	0	3	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-3.png	60.094505	70.7216	89.0127
+anchor	alias_mixed	0	4	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-4.png	56.325615	74.53023	79.61153
+anchor	alias_mixed	0	5	a candid outdoor snapshot featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/00-5.png	59.984806	72.70084	89.6843
+anchor	alias_mixed	1	0	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-0.png	57.904404	74.0325	68.06312
+anchor	alias_mixed	1	1	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-1.png	61.304268	79.20168	73.944374
+anchor	alias_mixed	1	2	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-2.png	58.853523	73.89461	75.412346
+anchor	alias_mixed	1	3	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-3.png	59.270294	72.31362	78.25087
+anchor	alias_mixed	1	4	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-4.png	59.393826	72.11265	78.61126
+anchor	alias_mixed	1	5	a monochrome ink study depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/01-5.png	57.549187	68.224594	74.95122
+anchor	alias_mixed	2	0	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-0.png	57.25168	64.60897	74.839455
+anchor	alias_mixed	2	1	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-1.png	66.78125	69.668106	80.77833
+anchor	alias_mixed	2	2	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-2.png	60.621735	72.579056	74.54521
+anchor	alias_mixed	2	3	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-3.png	57.035004	64.95407	85.053635
+anchor	alias_mixed	2	4	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-4.png	71.41328	63.082523	81.52862
+anchor	alias_mixed	2	5	a souvenir postcard showing Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/02-5.png	55.755257	69.03687	73.247826
+anchor	alias_mixed	3	0	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-0.png	58.373947	73.6918	71.39381
+anchor	alias_mixed	3	1	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-1.png	64.86877	72.66331	88.02679
+anchor	alias_mixed	3	2	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-2.png	62.27417	70.5919	91.123985
+anchor	alias_mixed	3	3	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-3.png	61.47291	67.183105	79.959435
+anchor	alias_mixed	3	4	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-4.png	62.64575	69.39586	91.83278
+anchor	alias_mixed	3	5	a studio portrait centered on Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/03-5.png	65.34646	73.9684	77.18001
+anchor	alias_mixed	4	0	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-0.png	63.94463	75.959724	66.530785
+anchor	alias_mixed	4	1	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-1.png	67.81664	74.58769	73.647835
+anchor	alias_mixed	4	2	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-2.png	57.912743	75.10224	64.40988
+anchor	alias_mixed	4	3	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-3.png	60.69687	74.44404	67.05194
+anchor	alias_mixed	4	4	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-4.png	56.35495	74.658676	60.4448
+anchor	alias_mixed	4	5	a painted ceramic tile depicting Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/04-5.png	62.90789	76.13599	69.36184
+anchor	alias_mixed	5	0	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-0.png	50.776062	47.03121	60.921024
+anchor	alias_mixed	5	1	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-1.png	57.321823	50.785767	66.301636
+anchor	alias_mixed	5	2	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-2.png	57.433403	70.43098	79.804665
+anchor	alias_mixed	5	3	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-3.png	60.222706	54.360474	72.79766
+anchor	alias_mixed	5	4	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-4.png	61.73769	69.56548	76.98918
+anchor	alias_mixed	5	5	a wide park scene with Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/05-5.png	66.84779	66.9692	91.18645
+anchor	alias_mixed	6	0	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-0.png	55.566257	68.69666	79.855446
+anchor	alias_mixed	6	1	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-1.png	54.42659	72.25902	70.51822
+anchor	alias_mixed	6	2	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-2.png	59.27472	72.06011	70.14827
+anchor	alias_mixed	6	3	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-3.png	56.91963	73.12338	69.15174
+anchor	alias_mixed	6	4	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-4.png	60.203423	73.82958	71.401
+anchor	alias_mixed	6	5	a close-up magazine illustration featuring Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/06-5.png	58.91425	72.000465	76.68359
+anchor	alias_mixed	7	0	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-0.png	57.003437	70.58871	61.07328
+anchor	alias_mixed	7	1	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-1.png	57.397568	73.49811	75.19992
+anchor	alias_mixed	7	2	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-2.png	60.1948	72.464195	74.278046
+anchor	alias_mixed	7	3	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-3.png	57.118523	74.05806	71.75339
+anchor	alias_mixed	7	4	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-4.png	57.016926	70.39578	70.77901
+anchor	alias_mixed	7	5	a paper collage portraying Woodstock’s canine best friend sitting next to Mickey Mouse	results/refine/conflict/anchor/alias_mixed/07-5.png	57.15951	73.98702	71.24599
