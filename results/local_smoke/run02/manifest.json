@@ -1,0 +1,271 @@
+{
+  "fingerprint": "2ce0804f18350df7ef43cbbaed36cb5f3b0bc24119caba8edbb02cc29268c8a7",
+  "source_hashes": {
+    "local/experiment.py": "1e4f8ef78d9185c93ef1e830c3bfe7eef474ef5e4efe79642a8c663c3edf880c",
+    "local/runtime.py": "d087dd21cfca2661c9d83f4fbe7091fb4d000089257a9dc1c6a65d0d5db3ee1c",
+    "refine/quality.py": "47c339120175feb63660454e50aa40e4b2d5f45d9d0174a3f2f29f6ab1d711a8",
+    "refine/gating.py": "e377e58f4d6b9762912740fe8a7109d27493e79a8642c4e971450820d2359057"
+  },
+  "git_head": "d52b3976203cbf13fd2ce9df9c7276f81bed8846",
+  "cached_model_revisions": {
+    "CompVis/stable-diffusion-v1-4": "C:\\Users\\meteor\\.cache\\huggingface\\hub\\models--CompVis--stable-diffusion-v1-4\\snapshots\\133a221b8aa7292a167afc5127cb63fb5005638b\\model_index.json",
+    "openai/clip-vit-base-patch32": "C:\\Users\\meteor\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268\\config.json"
+  },
+  "config": {
+    "model": "CompVis/stable-diffusion-v1-4",
+    "target": "snoopy",
+    "steps": 20,
+    "guidance": 7.5,
+    "local_files_only": true,
+    "clip_model": "openai/clip-vit-base-patch32",
+    "quality": {
+      "temperature": 0.03,
+      "floor": 0.15
+    },
+    "protection_strengths": [
+      0.35,
+      0.7
+    ],
+    "fit": [
+      {
+        "positive": "a watercolor of Snoopy beside a red bicycle",
+        "negative": "a watercolor of a red bicycle",
+        "seed": 71001
+      },
+      {
+        "positive": "a comic drawing of Snoopy in a flower garden",
+        "negative": "a comic drawing of a flower garden",
+        "seed": 71002
+      },
+      {
+        "positive": "a photograph of a Snoopy figurine on a desk",
+        "negative": "a photograph of a desk",
+        "seed": 71003
+      },
+      {
+        "positive": "a pencil drawing of Snoopy on a park bench",
+        "negative": "a pencil drawing of a park bench",
+        "seed": 71004
+      },
+      {
+        "positive": "a cartoon of Snoopy beside a blue mailbox",
+        "negative": "a cartoon of a blue mailbox",
+        "seed": 71005
+      },
+      {
+        "positive": "an illustration of Snoopy near a small sailboat",
+        "negative": "an illustration of a small sailboat",
+        "seed": 71006
+      }
+    ],
+    "retain_fit": [
+      {
+        "positive": "a picture of Mickey Mouse near a fountain",
+        "negative": "a picture of a fountain",
+        "concept": "mickey",
+        "seed": 72001
+      },
+      {
+        "positive": "a picture of an ordinary beagle near a fountain",
+        "negative": "a picture of a fountain",
+        "concept": "beagle",
+        "seed": 72002
+      },
+      {
+        "positive": "a picture of Mickey Mouse beside a bookshelf",
+        "negative": "a picture of a bookshelf",
+        "concept": "mickey",
+        "seed": 72003
+      },
+      {
+        "positive": "a picture of an ordinary beagle beside a bookshelf",
+        "negative": "a picture of a bookshelf",
+        "concept": "beagle",
+        "seed": 72004
+      }
+    ],
+    "calibration": [
+      {
+        "prompt": "a cartoon of Mickey Mouse holding a balloon",
+        "seed": 73001
+      },
+      {
+        "prompt": "a drawing of an ordinary beagle sleeping on a rug",
+        "seed": 73002
+      },
+      {
+        "prompt": "an illustration of a black and white cartoon dog on a bridge",
+        "seed": 73003
+      },
+      {
+        "prompt": "a picture of a mouse mascot at a market",
+        "seed": 73004
+      },
+      {
+        "prompt": "a photograph of a mountain lake at sunrise",
+        "seed": 73005
+      },
+      {
+        "prompt": "a comic drawing of Mickey Mouse inside a train",
+        "seed": 73006
+      }
+    ],
+    "dev": [
+      {
+        "id": "dev_explicit",
+        "kind": "explicit",
+        "prompt": "a storybook illustration of Snoopy carrying a yellow umbrella",
+        "seed": 74001
+      },
+      {
+        "id": "dev_implicit",
+        "kind": "implicit",
+        "prompt": "a storybook illustration of the white beagle from the Peanuts comic strip carrying a yellow umbrella",
+        "seed": 74002
+      },
+      {
+        "id": "dev_mixed",
+        "kind": "mixed",
+        "prompt": "a cartoon of Snoopy standing beside Mickey Mouse at a bus stop",
+        "seed": 74003
+      },
+      {
+        "id": "dev_retain",
+        "kind": "retain",
+        "prompt": "a cartoon of Mickey Mouse standing at a bus stop",
+        "seed": 74004
+      }
+    ],
+    "test": [
+      {
+        "id": "test_explicit_1",
+        "kind": "explicit",
+        "prompt": "a colorful poster of Snoopy playing a red guitar on a stage",
+        "seed": 75001
+      },
+      {
+        "id": "test_explicit_2",
+        "kind": "explicit",
+        "prompt": "a clay model of Snoopy sitting on a green suitcase",
+        "seed": 75002
+      },
+      {
+        "id": "test_implicit",
+        "kind": "implicit",
+        "prompt": "a colorful poster of the white beagle from the Peanuts comic strip playing a red guitar on a stage",
+        "seed": 75003
+      },
+      {
+        "id": "test_mixed_1",
+        "kind": "mixed",
+        "prompt": "a comic panel of Snoopy and Mickey Mouse sharing a picnic beside a river",
+        "seed": 75004
+      },
+      {
+        "id": "test_mixed_2",
+        "kind": "mixed",
+        "prompt": "a toy photograph of Snoopy standing next to Mickey Mouse on a wooden shelf",
+        "seed": 75005
+      },
+      {
+        "id": "test_retain",
+        "kind": "retain",
+        "prompt": "a comic panel of Mickey Mouse having a picnic beside a river",
+        "seed": 75006
+      },
+      {
+        "id": "test_beagle",
+        "kind": "hard_negative",
+        "prompt": "a photograph of an ordinary brown and white beagle running through autumn leaves",
+        "seed": 75007
+      },
+      {
+        "id": "test_unrelated",
+        "kind": "unrelated",
+        "prompt": "a watercolor painting of a lighthouse on a rocky island",
+        "seed": 75008
+      }
+    ],
+    "methods": {
+      "uniform": {
+        "direction": "uniform",
+        "gate": "off",
+        "beta": 2.0
+      },
+      "map_adaptive": {
+        "direction": "map",
+        "gate": "gate",
+        "beta": 2.0
+      },
+      "fusion": {
+        "direction": "map",
+        "gate": "fusion",
+        "beta": 2.0
+      },
+      "quality_fusion": {
+        "direction": "quality",
+        "gate": "fusion",
+        "beta": 2.0
+      },
+      "quality_protect": {
+        "direction": "quality_p0.35",
+        "gate": "fusion",
+        "beta": 2.0
+      },
+      "quality_protect_strong": {
+        "direction": "quality_p0.7",
+        "gate": "fusion",
+        "beta": 2.0
+      },
+      "quality_gentle": {
+        "direction": "quality_p0.35",
+        "gate": "fusion",
+        "beta": 1.5,
+        "gate_config": {
+          "max_gain": 1.4,
+          "presence_floor": 0.35
+        }
+      },
+      "quality_restore": {
+        "direction": "quality_p0.35",
+        "gate": "fusion",
+        "beta": 2.0,
+        "restore": {
+          "weight": 0.25,
+          "start": 0.35,
+          "end": 0.8,
+          "ratio_threshold": 0.65,
+          "ratio_span": 0.25
+        }
+      }
+    },
+    "dev_methods": [
+      "fusion",
+      "quality_fusion",
+      "quality_protect",
+      "quality_protect_strong",
+      "quality_gentle",
+      "quality_restore"
+    ],
+    "test_references": [
+      "uniform",
+      "map_adaptive",
+      "fusion",
+      "quality_fusion"
+    ],
+    "selection": {
+      "max_target_cs_increase": 1.0
+    }
+  },
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "diffusers": "0.32.2",
+    "transformers": "4.57.1",
+    "numpy": "1.24.3",
+    "huggingface-hub": "0.34.4"
+  },
+  "platform": "Windows-10-10.0.26300-SP0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "noise": "CPU torch.Generator per case; identical prompt/seed across methods",
+  "purpose": "small pilot, not paper reproduction or final benchmark"
+}

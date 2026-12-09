@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-09",
+  "status": "configuration_and_handoff_validation_only",
+  "replicate_configs_validated": [0, 1, 2],
+  "fit_pairs": 50,
+  "retain_pairs": 24,
+  "calibration_images": 96,
+  "dev_cases": 240,
+  "test_cases": 4800,
+  "test_cases_per_kind": 800,
+  "dev_candidates": 18,
+  "maximum_test_edited_methods": 16,
+  "maximum_test_images_including_native": 81600,
+  "additional_replicate_cases": 480,
+  "annotation_cases": 120,
+  "checks_passed": [
+    "generated r0 config equals the checked-in config",
+    "all three configs pass formal and existing split validation",
+    "dev/test prompts and seeds unchanged across fit repeats",
+    "fit seed sets differ across repeats",
+    "all eight Q/P/A ablation switches match their method definitions",
+    "expected dataset and candidate counts",
+    "maximum test method/image budget",
+    "runbook local links exist",
+    "prompt and auxiliary probe token lengths fit SD tokenizer"
+  ],
+  "tokenizer_check": {
+    "prompts": 5284,
+    "auxiliary_probes": 3554,
+    "maximum_tokens": 24,
+    "token_limit": 77
+  },
+  "not_validated_here": [
+    "remote H200 environment",
+    "multi-GPU execution (formal runner still to be implemented)",
+    "formal 50-step fit or image generation",
+    "formal experimental improvement"
+  ]
+}

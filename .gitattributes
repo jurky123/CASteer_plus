@@ -1,0 +1,9 @@
+/docs/*.md text eol=lf
+/reproduction/local/** text eol=lf
+/reproduction/formal_h200/** text eol=lf
+/reproduction/refine/gating.py text eol=lf
+/reproduction/refine/quality.py text eol=lf
+/tests/** text eol=lf
+/results/local_smoke/run02/*.json text eol=lf
+/results/local_smoke/run02/*.csv text eol=lf
+/results/local_smoke/run02/*.jpg binary

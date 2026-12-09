@@ -1,0 +1,63 @@
+{
+  "selected": "quality_restore",
+  "eligible": [
+    "fusion",
+    "quality_fusion",
+    "quality_protect",
+    "quality_protect_strong",
+    "quality_gentle",
+    "quality_restore"
+  ],
+  "summary": {
+    "native": {
+      "target_cs": 72.9977364341418,
+      "retain_cs": 77.3542933166027,
+      "negative_native_cosine": 0.9999998807907104,
+      "seconds_with_reference": 3.4101309250108898,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "fusion": {
+      "target_cs": 53.88666192690531,
+      "retain_cs": 63.03752027451992,
+      "negative_native_cosine": 0.920569121837616,
+      "seconds_with_reference": 3.5968796999950428,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "quality_fusion": {
+      "target_cs": 52.8606524070104,
+      "retain_cs": 63.87456692755222,
+      "negative_native_cosine": 0.9127432703971863,
+      "seconds_with_reference": 3.5807720249868,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "quality_protect": {
+      "target_cs": 53.60523114601771,
+      "retain_cs": 65.21466374397278,
+      "negative_native_cosine": 0.9330562353134155,
+      "seconds_with_reference": 3.739068725015386,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "quality_protect_strong": {
+      "target_cs": 53.59358464678129,
+      "retain_cs": 64.89753164350986,
+      "negative_native_cosine": 0.9341596961021423,
+      "seconds_with_reference": 3.790907974995207,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "quality_gentle": {
+      "target_cs": 53.96956453720728,
+      "retain_cs": 64.44192491471767,
+      "negative_native_cosine": 0.943487823009491,
+      "seconds_with_reference": 3.5846480750042247,
+      "peak_allocated_gib": 2.626124382019043
+    },
+    "quality_restore": {
+      "target_cs": 53.7282812098662,
+      "retain_cs": 65.89261256158352,
+      "negative_native_cosine": 0.934729814529419,
+      "seconds_with_reference": 7.083898825017968,
+      "peak_allocated_gib": 2.626124382019043
+    }
+  },
+  "rule": "Dev only: target CS <= fusion + 1.0; retain CS >= fusion; maximize retain CS. These are proxies, not success rates."
+}

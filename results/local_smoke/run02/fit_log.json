@@ -1,0 +1,182 @@
+{
+  "seconds": 89.77665899996646,
+  "keys": 336,
+  "generations": [
+    {
+      "pair": 0,
+      "branch": "negative",
+      "seconds": 3.536085899977479,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 0,
+      "branch": "positive",
+      "seconds": 3.4865923000033945,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "pair": 1,
+      "branch": "negative",
+      "seconds": 3.301883200008888,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 1,
+      "branch": "positive",
+      "seconds": 3.304244800005108,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "pair": 2,
+      "branch": "negative",
+      "seconds": 3.163661599974148,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 2,
+      "branch": "positive",
+      "seconds": 3.3351494999951683,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "pair": 3,
+      "branch": "negative",
+      "seconds": 3.2270913000102155,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 3,
+      "branch": "positive",
+      "seconds": 3.2359469999792054,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "pair": 4,
+      "branch": "negative",
+      "seconds": 3.1702790000126697,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 4,
+      "branch": "positive",
+      "seconds": 3.362544799980242,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "pair": 5,
+      "branch": "negative",
+      "seconds": 3.385024999966845,
+      "peak_allocated_gib": 2.6175928115844727,
+      "unet_calls": 21
+    },
+    {
+      "pair": 5,
+      "branch": "positive",
+      "seconds": 3.4387054000399075,
+      "peak_allocated_gib": 2.6174826622009277,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 0,
+      "branch": "negative",
+      "seconds": 2.9014878000016324,
+      "peak_allocated_gib": 2.1488490104675293,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 0,
+      "branch": "positive",
+      "seconds": 2.8891944999923,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 1,
+      "branch": "negative",
+      "seconds": 2.9304178999736905,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 1,
+      "branch": "positive",
+      "seconds": 3.0267768999910913,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 2,
+      "branch": "negative",
+      "seconds": 2.8917372999712825,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 2,
+      "branch": "positive",
+      "seconds": 2.88240240002051,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 3,
+      "branch": "negative",
+      "seconds": 2.913660299964249,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "retain_pair": 3,
+      "branch": "positive",
+      "seconds": 2.9334430000162683,
+      "peak_allocated_gib": 2.1488795280456543,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 0,
+      "seconds": 3.4722608999582008,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 1,
+      "seconds": 3.3760983000393026,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 2,
+      "seconds": 3.4425717999693006,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 3,
+      "seconds": 3.4980675000115298,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 4,
+      "seconds": 3.7164160000393167,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    },
+    {
+      "calibration": 5,
+      "seconds": 3.870736099954229,
+      "peak_allocated_gib": 2.153886318206787,
+      "unet_calls": 21
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source_fingerprint_matches": true,
+  "direction_models": 5,
+  "keys_per_model": 336,
+  "dev_images": 28,
+  "test_images": 48,
+  "fit_images": 12,
+  "all_images_512x512": true,
+  "all_directions_and_metrics_finite": true,
+  "cache_resume_exit_code": 0
+}

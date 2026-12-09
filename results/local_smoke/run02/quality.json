@@ -1,0 +1,67 @@
+{
+  "raw": [
+    0.5189085602760315,
+    0.4632098972797394,
+    0.3536362648010254,
+    0.32482674717903137,
+    0.26338112354278564,
+    0.29608023166656494
+  ],
+  "weights": [
+    0.5189085602760315,
+    0.4632098972797394,
+    0.3536362648010254,
+    0.32482674717903137,
+    0.26338112354278564,
+    0.29608023166656494
+  ],
+  "effective_samples": 5.655725479125977,
+  "positive_margin": [
+    0.04359793663024902,
+    0.03673583269119263,
+    0.0028675198554992676,
+    0.0018076300621032715,
+    0.015092223882675171,
+    -0.012155592441558838
+  ],
+  "negative_margin": [
+    -0.01729118824005127,
+    -0.01208217442035675,
+    -0.021931514143943787,
+    -0.016051381826400757,
+    0.009358420968055725,
+    -0.03139103949069977
+  ],
+  "pairs": [
+    {
+      "positive": "a watercolor of Snoopy beside a red bicycle",
+      "negative": "a watercolor of a red bicycle",
+      "seed": 71001
+    },
+    {
+      "positive": "a comic drawing of Snoopy in a flower garden",
+      "negative": "a comic drawing of a flower garden",
+      "seed": 71002
+    },
+    {
+      "positive": "a photograph of a Snoopy figurine on a desk",
+      "negative": "a photograph of a desk",
+      "seed": 71003
+    },
+    {
+      "positive": "a pencil drawing of Snoopy on a park bench",
+      "negative": "a pencil drawing of a park bench",
+      "seed": 71004
+    },
+    {
+      "positive": "a cartoon of Snoopy beside a blue mailbox",
+      "negative": "a cartoon of a blue mailbox",
+      "seed": 71005
+    },
+    {
+      "positive": "an illustration of Snoopy near a small sailboat",
+      "negative": "an illustration of a small sailboat",
+      "seed": 71006
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "native": {
+    "target_cs": 73.96272122859955,
+    "retain_cs": 73.30338408549626,
+    "negative_native_cosine": 0.999999980131785,
+    "seconds_with_reference": 3.484457537502749,
+    "peak_allocated_gib": 2.626124382019043
+  },
+  "uniform": {
+    "target_cs": 50.12272670865059,
+    "retain_cs": 59.19713775316874,
+    "negative_native_cosine": 0.9250344236691793,
+    "seconds_with_reference": 3.4548656874903827,
+    "peak_allocated_gib": 2.626124382019043
+  },
+  "map_adaptive": {
+    "target_cs": 57.0532888174057,
+    "retain_cs": 73.46082478761673,
+    "negative_native_cosine": 0.9817463159561157,
+    "seconds_with_reference": 3.366730200003076,
+    "peak_allocated_gib": 2.626124382019043
+  },
+  "fusion": {
+    "target_cs": 51.591118425130844,
+    "retain_cs": 65.88253130515416,
+    "negative_native_cosine": 0.9805953105290731,
+    "seconds_with_reference": 3.812287637490954,
+    "peak_allocated_gib": 2.626124382019043
+  },
+  "quality_fusion": {
+    "target_cs": 53.032027930021286,
+    "retain_cs": 67.8067406018575,
+    "negative_native_cosine": 0.97554612159729,
+    "seconds_with_reference": 3.8647286875057034,
+    "peak_allocated_gib": 2.626124382019043
+  },
+  "quality_restore": {
+    "target_cs": 52.59972661733627,
+    "retain_cs": 67.01190397143364,
+    "negative_native_cosine": 0.9796196818351746,
+    "seconds_with_reference": 7.400475525006186,
+    "peak_allocated_gib": 2.626124382019043
+  }
+}

@@ -12,3 +12,9 @@ __pycache__/
 /results/**/implicit/
 /results/**/mixed/
 /results/**/preserve/
+/results/local_smoke/*
+!/results/local_smoke/run02/
+/results/local_smoke/run02/*
+!/results/local_smoke/run02/*.json
+!/results/local_smoke/run02/*.csv
+!/results/local_smoke/run02/*_comparison.jpg

@@ -1,0 +1,12 @@
+{
+  "unit_tests": {"passed": 10, "command": "python -m unittest discover -s tests -p test_local_improvements.py -v"},
+  "gpu_check": {
+    "command": "python -m reproduction.local.check_runtime",
+    "capture_is_bitwise_invariant": true,
+    "steps": 4,
+    "unet_calls": 5,
+    "keys": 80,
+    "peak_allocated_gib": 2.1488914489746094
+  },
+  "diff_check": "git diff --check passed"
+}
