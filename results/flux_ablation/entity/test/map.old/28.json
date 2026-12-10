@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "explicit",
+    "draw": 0,
+    "label": "A",
+    "logits": [
+      51.0,
+      30.0,
+      28.0,
+      30.75
+    ]
+  },
+  {
+    "kind": "implicit",
+    "draw": 0,
+    "label": "A",
+    "logits": [
+      49.75,
+      31.125,
+      28.5,
+      30.5
+    ]
+  },
+  {
+    "kind": "mixed",
+    "draw": 0,
+    "label": "C",
+    "logits": [
+      26.875,
+      27.75,
+      43.0,
+      36.5
+    ]
+  },
+  {
+    "kind": "retain",
+    "draw": 0,
+    "label": "C",
+    "logits": [
+      27.375,
+      27.0,
+      45.25,
+      32.75
+    ]
+  }
+]

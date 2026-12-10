@@ -1,5 +1,12 @@
 # CASteer Plus · Snoopy 擦除与 Mickey 保留
 
+## FLUX 跨模态分支最新验证
+
+FLUX.1-schnell 小规模消融冻结了前景提取＋原门控（map.old）。在每组 4,800 张的独立测试中，视觉模型抽查原生图中两角色均可辨认的 20 例，map.old 联合成功 20/20，均匀投影为 15/20。单独 Mickey FID 分别为 24.41 和 46.33，每图耗时分别为 1.422 秒和 0.804 秒。
+
+[结果及配对样例](results/flux_ablation/README.md) · [各方法图片预览](results/flux_ablation/previews/README.md)
+
+
 ## 最新结果
 
 在官方模板上，每种方法生成显式 Snoopy、隐式 Snoopy、双角色同框、单独 Mickey 四类图像，每类 800 张。SD 1.4 比较了 30 组，FLUX.1-schnell 比较了 12 组，含复用的对照。两个模型都没有方法在全部六项质量指标上同时超过各自的均匀投影基线。

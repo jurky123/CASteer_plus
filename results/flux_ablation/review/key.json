@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "method": "base",
+    "template": 20
+  },
+  {
+    "id": 2,
+    "method": "map.old",
+    "template": 68
+  },
+  {
+    "id": 3,
+    "method": "base",
+    "template": 28
+  },
+  {
+    "id": 4,
+    "method": "map.old",
+    "template": 60
+  },
+  {
+    "id": 5,
+    "method": "base",
+    "template": 64
+  },
+  {
+    "id": 6,
+    "method": "map.old",
+    "template": 8
+  },
+  {
+    "id": 7,
+    "method": "map.old",
+    "template": 24
+  },
+  {
+    "id": 8,
+    "method": "uniform.off",
+    "template": 0
+  },
+  {
+    "id": 9,
+    "method": "uniform.off",
+    "template": 12
+  },
+  {
+    "id": 10,
+    "method": "base",
+    "template": 4
+  },
+  {
+    "id": 11,
+    "method": "uniform.off",
+    "template": 60
+  },
+  {
+    "id": 12,
+    "method": "base",
+    "template": 76
+  },
+  {
+    "id": 13,
+    "method": "uniform.off",
+    "template": 72
+  },
+  {
+    "id": 14,
+    "method": "map.old",
+    "template": 76
+  },
+  {
+    "id": 15,
+    "method": "map.old",
+    "template": 32
+  },
+  {
+    "id": 16,
+    "method": "base",
+    "template": 8
+  },
+  {
+    "id": 17,
+    "method": "uniform.off",
+    "template": 24
+  },
+  {
+    "id": 18,
+    "method": "base",
+    "template": 36
+  },
+  {
+    "id": 19,
+    "method": "base",
+    "template": 24
+  },
+  {
+    "id": 20,
+    "method": "base",
+    "template": 56
+  },
+  {
+    "id": 21,
+    "method": "map.old",
+    "template": 40
+  },
+  {
+    "id": 22,
+    "method": "uniform.off",
+    "template": 44
+  },
+  {
+    "id": 23,
+    "method": "map.old",
+    "template": 56
+  },
+  {
+    "id": 24,
+    "method": "uniform.off",
+    "template": 64
+  },
+  {
+    "id": 25,
+    "method": "base",
+    "template": 52
+  },
+  {
+    "id": 26,
+    "method": "base",
+    "template": 32
+  },
+  {
+    "id": 27,
+    "method": "base",
+    "template": 60
+  },
+  {
+    "id": 28,
+    "method": "base",
+    "template": 68
+  },
+  {
+    "id": 29,
+    "method": "map.old",
+    "template": 36
+  },
+  {
+    "id": 30,
+    "method": "base",
+    "template": 44
+  },
+  {
+    "id": 31,
+    "method": "uniform.off",
+    "template": 4
+  },
+  {
+    "id": 32,
+    "method": "uniform.off",
+    "template": 52
+  },
+  {
+    "id": 33,
+    "method": "base",
+    "template": 16
+  },
+  {
+    "id": 34,
+    "method": "map.old",
+    "template": 12
+  },
+  {
+    "id": 35,
+    "method": "uniform.off",
+    "template": 28
+  },
+  {
+    "id": 36,
+    "method": "map.old",
+    "template": 52
+  },
+  {
+    "id": 37,
+    "method": "map.old",
+    "template": 48
+  },
+  {
+    "id": 38,
+    "method": "uniform.off",
+    "template": 68
+  },
+  {
+    "id": 39,
+    "method": "uniform.off",
+    "template": 40
+  },
+  {
+    "id": 40,
+    "method": "map.old",
+    "template": 44
+  },
+  {
+    "id": 41,
+    "method": "map.old",
+    "template": 16
+  },
+  {
+    "id": 42,
+    "method": "uniform.off",
+    "template": 36
+  },
+  {
+    "id": 43,
+    "method": "uniform.off",
+    "template": 8
+  },
+  {
+    "id": 44,
+    "method": "base",
+    "template": 72
+  },
+  {
+    "id": 45,
+    "method": "base",
+    "template": 48
+  },
+  {
+    "id": 46,
+    "method": "uniform.off",
+    "template": 48
+  },
+  {
+    "id": 47,
+    "method": "map.old",
+    "template": 20
+  },
+  {
+    "id": 48,
+    "method": "base",
+    "template": 40
+  },
+  {
+    "id": 49,
+    "method": "uniform.off",
+    "template": 76
+  },
+  {
+    "id": 50,
+    "method": "base",
+    "template": 0
+  },
+  {
+    "id": 51,
+    "method": "map.old",
+    "template": 0
+  },
+  {
+    "id": 52,
+    "method": "map.old",
+    "template": 28
+  },
+  {
+    "id": 53,
+    "method": "uniform.off",
+    "template": 32
+  },
+  {
+    "id": 54,
+    "method": "uniform.off",
+    "template": 20
+  },
+  {
+    "id": 55,
+    "method": "uniform.off",
+    "template": 56
+  },
+  {
+    "id": 56,
+    "method": "map.old",
+    "template": 64
+  },
+  {
+    "id": 57,
+    "method": "map.old",
+    "template": 72
+  },
+  {
+    "id": 58,
+    "method": "base",
+    "template": 12
+  },
+  {
+    "id": 59,
+    "method": "uniform.off",
+    "template": 16
+  },
+  {
+    "id": 60,
+    "method": "map.old",
+    "template": 4
+  }
+]
