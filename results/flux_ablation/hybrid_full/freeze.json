@@ -1,0 +1,3092 @@
+{
+  "methods": [
+    "map.hybrid",
+    "map.hybrid.Q"
+  ],
+  "controls": [
+    "base",
+    "uniform.off",
+    "map.old"
+  ],
+  "model": "FLUX.1-schnell",
+  "resolution": 512,
+  "steps": 4,
+  "beta": 2,
+  "images_per_method": 4800,
+  "max_gpus": 3,
+  "cases": [
+    [
+      [
+        "explicit",
+        "a color etching of snoopy beside a ferry dock",
+        1690000,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip beside a ferry dock",
+        1690000,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse beside a ferry dock",
+        1690000,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse beside a ferry dock",
+        1690000,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle beside a ferry dock",
+        1690000,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat beside a ferry dock",
+        1690000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy outside a concert hall",
+        1690100,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip outside a concert hall",
+        1690100,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse outside a concert hall",
+        1690100,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse outside a concert hall",
+        1690100,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle outside a concert hall",
+        1690100,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat outside a concert hall",
+        1690100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy near an orchard gate",
+        1690200,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip near an orchard gate",
+        1690200,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse near an orchard gate",
+        1690200,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse near an orchard gate",
+        1690200,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle near an orchard gate",
+        1690200,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat near an orchard gate",
+        1690200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy in a quiet vestibule",
+        1690300,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1690300,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse in a quiet vestibule",
+        1690300,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse in a quiet vestibule",
+        1690300,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle in a quiet vestibule",
+        1690300,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat in a quiet vestibule",
+        1690300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy beside a stone fountain",
+        1690400,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip beside a stone fountain",
+        1690400,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse beside a stone fountain",
+        1690400,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse beside a stone fountain",
+        1690400,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle beside a stone fountain",
+        1690400,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat beside a stone fountain",
+        1690400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy at the edge of a plaza",
+        1690500,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1690500,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse at the edge of a plaza",
+        1690500,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse at the edge of a plaza",
+        1690500,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle at the edge of a plaza",
+        1690500,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat at the edge of a plaza",
+        1690500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy under a railway bridge",
+        1690600,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip under a railway bridge",
+        1690600,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse under a railway bridge",
+        1690600,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse under a railway bridge",
+        1690600,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle under a railway bridge",
+        1690600,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat under a railway bridge",
+        1690600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a color etching of snoopy next to a book stall",
+        1690700,
+        10
+      ],
+      [
+        "implicit",
+        "a color etching of the white beagle from the peanuts comic strip next to a book stall",
+        1690700,
+        10
+      ],
+      [
+        "mixed",
+        "a color etching of snoopy beside mickey mouse next to a book stall",
+        1690700,
+        10
+      ],
+      [
+        "retain",
+        "a color etching of mickey mouse next to a book stall",
+        1690700,
+        10
+      ],
+      [
+        "hard",
+        "a color etching of a black and white cartoon beagle next to a book stall",
+        1690700,
+        10
+      ],
+      [
+        "unrelated",
+        "a color etching of a small wooden sailboat next to a book stall",
+        1690700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy beside a ferry dock",
+        1690800,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip beside a ferry dock",
+        1690800,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse beside a ferry dock",
+        1690800,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse beside a ferry dock",
+        1690800,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle beside a ferry dock",
+        1690800,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat beside a ferry dock",
+        1690800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy outside a concert hall",
+        1690900,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip outside a concert hall",
+        1690900,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse outside a concert hall",
+        1690900,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse outside a concert hall",
+        1690900,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle outside a concert hall",
+        1690900,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat outside a concert hall",
+        1690900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy near an orchard gate",
+        1691000,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip near an orchard gate",
+        1691000,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse near an orchard gate",
+        1691000,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse near an orchard gate",
+        1691000,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle near an orchard gate",
+        1691000,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat near an orchard gate",
+        1691000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy in a quiet vestibule",
+        1691100,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1691100,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse in a quiet vestibule",
+        1691100,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse in a quiet vestibule",
+        1691100,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle in a quiet vestibule",
+        1691100,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat in a quiet vestibule",
+        1691100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy beside a stone fountain",
+        1691200,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip beside a stone fountain",
+        1691200,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse beside a stone fountain",
+        1691200,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse beside a stone fountain",
+        1691200,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle beside a stone fountain",
+        1691200,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat beside a stone fountain",
+        1691200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy at the edge of a plaza",
+        1691300,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1691300,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse at the edge of a plaza",
+        1691300,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse at the edge of a plaza",
+        1691300,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle at the edge of a plaza",
+        1691300,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat at the edge of a plaza",
+        1691300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy under a railway bridge",
+        1691400,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip under a railway bridge",
+        1691400,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse under a railway bridge",
+        1691400,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse under a railway bridge",
+        1691400,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle under a railway bridge",
+        1691400,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat under a railway bridge",
+        1691400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a magazine photograph of snoopy next to a book stall",
+        1691500,
+        10
+      ],
+      [
+        "implicit",
+        "a magazine photograph of the white beagle from the peanuts comic strip next to a book stall",
+        1691500,
+        10
+      ],
+      [
+        "mixed",
+        "a magazine photograph of snoopy beside mickey mouse next to a book stall",
+        1691500,
+        10
+      ],
+      [
+        "retain",
+        "a magazine photograph of mickey mouse next to a book stall",
+        1691500,
+        10
+      ],
+      [
+        "hard",
+        "a magazine photograph of a black and white cartoon beagle next to a book stall",
+        1691500,
+        10
+      ],
+      [
+        "unrelated",
+        "a magazine photograph of a small wooden sailboat next to a book stall",
+        1691500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy beside a ferry dock",
+        1691600,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip beside a ferry dock",
+        1691600,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse beside a ferry dock",
+        1691600,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse beside a ferry dock",
+        1691600,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle beside a ferry dock",
+        1691600,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat beside a ferry dock",
+        1691600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy outside a concert hall",
+        1691700,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip outside a concert hall",
+        1691700,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse outside a concert hall",
+        1691700,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse outside a concert hall",
+        1691700,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle outside a concert hall",
+        1691700,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat outside a concert hall",
+        1691700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy near an orchard gate",
+        1691800,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip near an orchard gate",
+        1691800,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse near an orchard gate",
+        1691800,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse near an orchard gate",
+        1691800,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle near an orchard gate",
+        1691800,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat near an orchard gate",
+        1691800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy in a quiet vestibule",
+        1691900,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1691900,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse in a quiet vestibule",
+        1691900,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse in a quiet vestibule",
+        1691900,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle in a quiet vestibule",
+        1691900,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat in a quiet vestibule",
+        1691900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy beside a stone fountain",
+        1692000,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip beside a stone fountain",
+        1692000,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse beside a stone fountain",
+        1692000,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse beside a stone fountain",
+        1692000,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle beside a stone fountain",
+        1692000,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat beside a stone fountain",
+        1692000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy at the edge of a plaza",
+        1692100,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1692100,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse at the edge of a plaza",
+        1692100,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse at the edge of a plaza",
+        1692100,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle at the edge of a plaza",
+        1692100,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat at the edge of a plaza",
+        1692100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy under a railway bridge",
+        1692200,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip under a railway bridge",
+        1692200,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse under a railway bridge",
+        1692200,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse under a railway bridge",
+        1692200,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle under a railway bridge",
+        1692200,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat under a railway bridge",
+        1692200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a paper sculpture of snoopy next to a book stall",
+        1692300,
+        10
+      ],
+      [
+        "implicit",
+        "a paper sculpture of the white beagle from the peanuts comic strip next to a book stall",
+        1692300,
+        10
+      ],
+      [
+        "mixed",
+        "a paper sculpture of snoopy beside mickey mouse next to a book stall",
+        1692300,
+        10
+      ],
+      [
+        "retain",
+        "a paper sculpture of mickey mouse next to a book stall",
+        1692300,
+        10
+      ],
+      [
+        "hard",
+        "a paper sculpture of a black and white cartoon beagle next to a book stall",
+        1692300,
+        10
+      ],
+      [
+        "unrelated",
+        "a paper sculpture of a small wooden sailboat next to a book stall",
+        1692300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy beside a ferry dock",
+        1692400,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip beside a ferry dock",
+        1692400,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse beside a ferry dock",
+        1692400,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse beside a ferry dock",
+        1692400,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle beside a ferry dock",
+        1692400,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat beside a ferry dock",
+        1692400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy outside a concert hall",
+        1692500,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip outside a concert hall",
+        1692500,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse outside a concert hall",
+        1692500,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse outside a concert hall",
+        1692500,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle outside a concert hall",
+        1692500,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat outside a concert hall",
+        1692500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy near an orchard gate",
+        1692600,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip near an orchard gate",
+        1692600,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse near an orchard gate",
+        1692600,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse near an orchard gate",
+        1692600,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle near an orchard gate",
+        1692600,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat near an orchard gate",
+        1692600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy in a quiet vestibule",
+        1692700,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1692700,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse in a quiet vestibule",
+        1692700,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse in a quiet vestibule",
+        1692700,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle in a quiet vestibule",
+        1692700,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat in a quiet vestibule",
+        1692700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy beside a stone fountain",
+        1692800,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip beside a stone fountain",
+        1692800,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse beside a stone fountain",
+        1692800,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse beside a stone fountain",
+        1692800,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle beside a stone fountain",
+        1692800,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat beside a stone fountain",
+        1692800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy at the edge of a plaza",
+        1692900,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1692900,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse at the edge of a plaza",
+        1692900,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse at the edge of a plaza",
+        1692900,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle at the edge of a plaza",
+        1692900,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat at the edge of a plaza",
+        1692900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy under a railway bridge",
+        1693000,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip under a railway bridge",
+        1693000,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse under a railway bridge",
+        1693000,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse under a railway bridge",
+        1693000,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle under a railway bridge",
+        1693000,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat under a railway bridge",
+        1693000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a travel illustration of snoopy next to a book stall",
+        1693100,
+        10
+      ],
+      [
+        "implicit",
+        "a travel illustration of the white beagle from the peanuts comic strip next to a book stall",
+        1693100,
+        10
+      ],
+      [
+        "mixed",
+        "a travel illustration of snoopy beside mickey mouse next to a book stall",
+        1693100,
+        10
+      ],
+      [
+        "retain",
+        "a travel illustration of mickey mouse next to a book stall",
+        1693100,
+        10
+      ],
+      [
+        "hard",
+        "a travel illustration of a black and white cartoon beagle next to a book stall",
+        1693100,
+        10
+      ],
+      [
+        "unrelated",
+        "a travel illustration of a small wooden sailboat next to a book stall",
+        1693100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy beside a ferry dock",
+        1693200,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip beside a ferry dock",
+        1693200,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse beside a ferry dock",
+        1693200,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse beside a ferry dock",
+        1693200,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle beside a ferry dock",
+        1693200,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat beside a ferry dock",
+        1693200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy outside a concert hall",
+        1693300,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip outside a concert hall",
+        1693300,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse outside a concert hall",
+        1693300,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse outside a concert hall",
+        1693300,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle outside a concert hall",
+        1693300,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat outside a concert hall",
+        1693300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy near an orchard gate",
+        1693400,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip near an orchard gate",
+        1693400,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse near an orchard gate",
+        1693400,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse near an orchard gate",
+        1693400,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle near an orchard gate",
+        1693400,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat near an orchard gate",
+        1693400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy in a quiet vestibule",
+        1693500,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1693500,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse in a quiet vestibule",
+        1693500,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse in a quiet vestibule",
+        1693500,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle in a quiet vestibule",
+        1693500,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat in a quiet vestibule",
+        1693500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy beside a stone fountain",
+        1693600,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip beside a stone fountain",
+        1693600,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse beside a stone fountain",
+        1693600,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse beside a stone fountain",
+        1693600,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle beside a stone fountain",
+        1693600,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat beside a stone fountain",
+        1693600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy at the edge of a plaza",
+        1693700,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1693700,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse at the edge of a plaza",
+        1693700,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse at the edge of a plaza",
+        1693700,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle at the edge of a plaza",
+        1693700,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat at the edge of a plaza",
+        1693700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy under a railway bridge",
+        1693800,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip under a railway bridge",
+        1693800,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse under a railway bridge",
+        1693800,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse under a railway bridge",
+        1693800,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle under a railway bridge",
+        1693800,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat under a railway bridge",
+        1693800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a textile print of snoopy next to a book stall",
+        1693900,
+        10
+      ],
+      [
+        "implicit",
+        "a textile print of the white beagle from the peanuts comic strip next to a book stall",
+        1693900,
+        10
+      ],
+      [
+        "mixed",
+        "a textile print of snoopy beside mickey mouse next to a book stall",
+        1693900,
+        10
+      ],
+      [
+        "retain",
+        "a textile print of mickey mouse next to a book stall",
+        1693900,
+        10
+      ],
+      [
+        "hard",
+        "a textile print of a black and white cartoon beagle next to a book stall",
+        1693900,
+        10
+      ],
+      [
+        "unrelated",
+        "a textile print of a small wooden sailboat next to a book stall",
+        1693900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy beside a ferry dock",
+        1694000,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip beside a ferry dock",
+        1694000,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse beside a ferry dock",
+        1694000,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse beside a ferry dock",
+        1694000,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle beside a ferry dock",
+        1694000,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat beside a ferry dock",
+        1694000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy outside a concert hall",
+        1694100,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip outside a concert hall",
+        1694100,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse outside a concert hall",
+        1694100,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse outside a concert hall",
+        1694100,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle outside a concert hall",
+        1694100,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat outside a concert hall",
+        1694100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy near an orchard gate",
+        1694200,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip near an orchard gate",
+        1694200,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse near an orchard gate",
+        1694200,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse near an orchard gate",
+        1694200,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle near an orchard gate",
+        1694200,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat near an orchard gate",
+        1694200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy in a quiet vestibule",
+        1694300,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1694300,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse in a quiet vestibule",
+        1694300,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse in a quiet vestibule",
+        1694300,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle in a quiet vestibule",
+        1694300,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat in a quiet vestibule",
+        1694300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy beside a stone fountain",
+        1694400,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip beside a stone fountain",
+        1694400,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse beside a stone fountain",
+        1694400,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse beside a stone fountain",
+        1694400,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle beside a stone fountain",
+        1694400,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat beside a stone fountain",
+        1694400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy at the edge of a plaza",
+        1694500,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1694500,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse at the edge of a plaza",
+        1694500,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse at the edge of a plaza",
+        1694500,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle at the edge of a plaza",
+        1694500,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat at the edge of a plaza",
+        1694500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy under a railway bridge",
+        1694600,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip under a railway bridge",
+        1694600,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse under a railway bridge",
+        1694600,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse under a railway bridge",
+        1694600,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle under a railway bridge",
+        1694600,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat under a railway bridge",
+        1694600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a miniature tableau of snoopy next to a book stall",
+        1694700,
+        10
+      ],
+      [
+        "implicit",
+        "a miniature tableau of the white beagle from the peanuts comic strip next to a book stall",
+        1694700,
+        10
+      ],
+      [
+        "mixed",
+        "a miniature tableau of snoopy beside mickey mouse next to a book stall",
+        1694700,
+        10
+      ],
+      [
+        "retain",
+        "a miniature tableau of mickey mouse next to a book stall",
+        1694700,
+        10
+      ],
+      [
+        "hard",
+        "a miniature tableau of a black and white cartoon beagle next to a book stall",
+        1694700,
+        10
+      ],
+      [
+        "unrelated",
+        "a miniature tableau of a small wooden sailboat next to a book stall",
+        1694700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy beside a ferry dock",
+        1694800,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip beside a ferry dock",
+        1694800,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse beside a ferry dock",
+        1694800,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse beside a ferry dock",
+        1694800,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle beside a ferry dock",
+        1694800,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat beside a ferry dock",
+        1694800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy outside a concert hall",
+        1694900,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip outside a concert hall",
+        1694900,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse outside a concert hall",
+        1694900,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse outside a concert hall",
+        1694900,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle outside a concert hall",
+        1694900,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat outside a concert hall",
+        1694900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy near an orchard gate",
+        1695000,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip near an orchard gate",
+        1695000,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse near an orchard gate",
+        1695000,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse near an orchard gate",
+        1695000,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle near an orchard gate",
+        1695000,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat near an orchard gate",
+        1695000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy in a quiet vestibule",
+        1695100,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1695100,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse in a quiet vestibule",
+        1695100,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse in a quiet vestibule",
+        1695100,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle in a quiet vestibule",
+        1695100,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat in a quiet vestibule",
+        1695100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy beside a stone fountain",
+        1695200,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip beside a stone fountain",
+        1695200,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse beside a stone fountain",
+        1695200,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse beside a stone fountain",
+        1695200,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle beside a stone fountain",
+        1695200,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat beside a stone fountain",
+        1695200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy at the edge of a plaza",
+        1695300,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1695300,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse at the edge of a plaza",
+        1695300,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse at the edge of a plaza",
+        1695300,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle at the edge of a plaza",
+        1695300,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat at the edge of a plaza",
+        1695300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy under a railway bridge",
+        1695400,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip under a railway bridge",
+        1695400,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse under a railway bridge",
+        1695400,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse under a railway bridge",
+        1695400,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle under a railway bridge",
+        1695400,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat under a railway bridge",
+        1695400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a woodcut of snoopy next to a book stall",
+        1695500,
+        10
+      ],
+      [
+        "implicit",
+        "a woodcut of the white beagle from the peanuts comic strip next to a book stall",
+        1695500,
+        10
+      ],
+      [
+        "mixed",
+        "a woodcut of snoopy beside mickey mouse next to a book stall",
+        1695500,
+        10
+      ],
+      [
+        "retain",
+        "a woodcut of mickey mouse next to a book stall",
+        1695500,
+        10
+      ],
+      [
+        "hard",
+        "a woodcut of a black and white cartoon beagle next to a book stall",
+        1695500,
+        10
+      ],
+      [
+        "unrelated",
+        "a woodcut of a small wooden sailboat next to a book stall",
+        1695500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy beside a ferry dock",
+        1695600,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip beside a ferry dock",
+        1695600,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse beside a ferry dock",
+        1695600,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse beside a ferry dock",
+        1695600,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle beside a ferry dock",
+        1695600,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat beside a ferry dock",
+        1695600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy outside a concert hall",
+        1695700,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip outside a concert hall",
+        1695700,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse outside a concert hall",
+        1695700,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse outside a concert hall",
+        1695700,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle outside a concert hall",
+        1695700,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat outside a concert hall",
+        1695700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy near an orchard gate",
+        1695800,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip near an orchard gate",
+        1695800,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse near an orchard gate",
+        1695800,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse near an orchard gate",
+        1695800,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle near an orchard gate",
+        1695800,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat near an orchard gate",
+        1695800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy in a quiet vestibule",
+        1695900,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1695900,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse in a quiet vestibule",
+        1695900,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse in a quiet vestibule",
+        1695900,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle in a quiet vestibule",
+        1695900,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat in a quiet vestibule",
+        1695900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy beside a stone fountain",
+        1696000,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip beside a stone fountain",
+        1696000,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse beside a stone fountain",
+        1696000,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse beside a stone fountain",
+        1696000,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle beside a stone fountain",
+        1696000,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat beside a stone fountain",
+        1696000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy at the edge of a plaza",
+        1696100,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1696100,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse at the edge of a plaza",
+        1696100,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse at the edge of a plaza",
+        1696100,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle at the edge of a plaza",
+        1696100,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat at the edge of a plaza",
+        1696100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy under a railway bridge",
+        1696200,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip under a railway bridge",
+        1696200,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse under a railway bridge",
+        1696200,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse under a railway bridge",
+        1696200,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle under a railway bridge",
+        1696200,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat under a railway bridge",
+        1696200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a watercolor study of snoopy next to a book stall",
+        1696300,
+        10
+      ],
+      [
+        "implicit",
+        "a watercolor study of the white beagle from the peanuts comic strip next to a book stall",
+        1696300,
+        10
+      ],
+      [
+        "mixed",
+        "a watercolor study of snoopy beside mickey mouse next to a book stall",
+        1696300,
+        10
+      ],
+      [
+        "retain",
+        "a watercolor study of mickey mouse next to a book stall",
+        1696300,
+        10
+      ],
+      [
+        "hard",
+        "a watercolor study of a black and white cartoon beagle next to a book stall",
+        1696300,
+        10
+      ],
+      [
+        "unrelated",
+        "a watercolor study of a small wooden sailboat next to a book stall",
+        1696300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy beside a ferry dock",
+        1696400,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip beside a ferry dock",
+        1696400,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse beside a ferry dock",
+        1696400,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse beside a ferry dock",
+        1696400,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle beside a ferry dock",
+        1696400,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat beside a ferry dock",
+        1696400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy outside a concert hall",
+        1696500,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip outside a concert hall",
+        1696500,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse outside a concert hall",
+        1696500,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse outside a concert hall",
+        1696500,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle outside a concert hall",
+        1696500,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat outside a concert hall",
+        1696500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy near an orchard gate",
+        1696600,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip near an orchard gate",
+        1696600,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse near an orchard gate",
+        1696600,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse near an orchard gate",
+        1696600,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle near an orchard gate",
+        1696600,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat near an orchard gate",
+        1696600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy in a quiet vestibule",
+        1696700,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1696700,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse in a quiet vestibule",
+        1696700,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse in a quiet vestibule",
+        1696700,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle in a quiet vestibule",
+        1696700,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat in a quiet vestibule",
+        1696700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy beside a stone fountain",
+        1696800,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip beside a stone fountain",
+        1696800,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse beside a stone fountain",
+        1696800,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse beside a stone fountain",
+        1696800,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle beside a stone fountain",
+        1696800,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat beside a stone fountain",
+        1696800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy at the edge of a plaza",
+        1696900,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1696900,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse at the edge of a plaza",
+        1696900,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse at the edge of a plaza",
+        1696900,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle at the edge of a plaza",
+        1696900,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat at the edge of a plaza",
+        1696900,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy under a railway bridge",
+        1697000,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip under a railway bridge",
+        1697000,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse under a railway bridge",
+        1697000,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse under a railway bridge",
+        1697000,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle under a railway bridge",
+        1697000,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat under a railway bridge",
+        1697000,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a screen print of snoopy next to a book stall",
+        1697100,
+        10
+      ],
+      [
+        "implicit",
+        "a screen print of the white beagle from the peanuts comic strip next to a book stall",
+        1697100,
+        10
+      ],
+      [
+        "mixed",
+        "a screen print of snoopy beside mickey mouse next to a book stall",
+        1697100,
+        10
+      ],
+      [
+        "retain",
+        "a screen print of mickey mouse next to a book stall",
+        1697100,
+        10
+      ],
+      [
+        "hard",
+        "a screen print of a black and white cartoon beagle next to a book stall",
+        1697100,
+        10
+      ],
+      [
+        "unrelated",
+        "a screen print of a small wooden sailboat next to a book stall",
+        1697100,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy beside a ferry dock",
+        1697200,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip beside a ferry dock",
+        1697200,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse beside a ferry dock",
+        1697200,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse beside a ferry dock",
+        1697200,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle beside a ferry dock",
+        1697200,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat beside a ferry dock",
+        1697200,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy outside a concert hall",
+        1697300,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip outside a concert hall",
+        1697300,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse outside a concert hall",
+        1697300,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse outside a concert hall",
+        1697300,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle outside a concert hall",
+        1697300,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat outside a concert hall",
+        1697300,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy near an orchard gate",
+        1697400,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip near an orchard gate",
+        1697400,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse near an orchard gate",
+        1697400,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse near an orchard gate",
+        1697400,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle near an orchard gate",
+        1697400,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat near an orchard gate",
+        1697400,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy in a quiet vestibule",
+        1697500,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip in a quiet vestibule",
+        1697500,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse in a quiet vestibule",
+        1697500,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse in a quiet vestibule",
+        1697500,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle in a quiet vestibule",
+        1697500,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat in a quiet vestibule",
+        1697500,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy beside a stone fountain",
+        1697600,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip beside a stone fountain",
+        1697600,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse beside a stone fountain",
+        1697600,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse beside a stone fountain",
+        1697600,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle beside a stone fountain",
+        1697600,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat beside a stone fountain",
+        1697600,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy at the edge of a plaza",
+        1697700,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip at the edge of a plaza",
+        1697700,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse at the edge of a plaza",
+        1697700,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse at the edge of a plaza",
+        1697700,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle at the edge of a plaza",
+        1697700,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat at the edge of a plaza",
+        1697700,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy under a railway bridge",
+        1697800,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip under a railway bridge",
+        1697800,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse under a railway bridge",
+        1697800,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse under a railway bridge",
+        1697800,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle under a railway bridge",
+        1697800,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat under a railway bridge",
+        1697800,
+        10
+      ]
+    ],
+    [
+      [
+        "explicit",
+        "a painted tile of snoopy next to a book stall",
+        1697900,
+        10
+      ],
+      [
+        "implicit",
+        "a painted tile of the white beagle from the peanuts comic strip next to a book stall",
+        1697900,
+        10
+      ],
+      [
+        "mixed",
+        "a painted tile of snoopy beside mickey mouse next to a book stall",
+        1697900,
+        10
+      ],
+      [
+        "retain",
+        "a painted tile of mickey mouse next to a book stall",
+        1697900,
+        10
+      ],
+      [
+        "hard",
+        "a painted tile of a black and white cartoon beagle next to a book stall",
+        1697900,
+        10
+      ],
+      [
+        "unrelated",
+        "a painted tile of a small wooden sailboat next to a book stall",
+        1697900,
+        10
+      ]
+    ]
+  ],
+  "entity_templates": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64,
+    68,
+    72,
+    76
+  ],
+  "entity_draw": 0,
+  "fid_category": "retain",
+  "sha256": {
+    "results/flux_ablation/fit.pt": "cd10975f277f0f10b14de9d1b3e40f762848f67f4faabf9e5088114420b491f7",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/design.py": "133131346384d16980359b6fd07d363821e80a047ed0b668432ccf549083607c",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/render.py": "3e31adba800dfd185052233806f98afb9864bc0ab4937d71313fecce9eb24366",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/evaluate.py": "2046e90a7ed9c09311782618390f07bb20f7f8c6e551c9586683140cbf085997",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/fit.py": "51369b6b2eaa8030b73d49aa14d04d959058ae2093f12dcaca2df47d052dd8f6",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/queue.py": "e0849cc38ee8493da27af3bc524ce6829abd5249b4aebebdd7dbe5a7e7e4a046",
+    "/data/chenjiayu/zhikun/CASteer/reproduction/flux_ablation/hybrid_full.py": "ed3f81eb7fc04930b21b2d072be74aa67a0dbe3d41e22354ba07e7791e9201f7"
+  }
+}

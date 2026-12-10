@@ -1,5 +1,7 @@
 # FLUX 图像跨模态消融与独立验证
 
+两组冻结 hybrid 配置各完成 4,800 张。两组同框联合成功均为 20/20，隐式残存均为 0/10；单独 Mickey FID 分别为 37.30 和 36.65，高于 map.old 的 24.41。[完整测试报告](hybrid_full/RESULTS.md) · [指标表](hybrid_full/summary.csv) · [100 组配对预览](hybrid_full/paired100)
+
 [最终结果](RESULTS.md) · [逐图原始分数](per_image.csv) · [指标 CSV](final.csv) · [冻结协议](../../reproduction/flux_ablation/PROTOCOL.md)
 
 ![相同提示与噪声下的四组同框对照](visuals/mixed.jpg)
