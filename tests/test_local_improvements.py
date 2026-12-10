@@ -118,6 +118,125 @@ class ImprovementsTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 init_run(root, cfg)
 
+    def test_smooth_cos_gate_is_probe_free_and_per_image_independent(self):
+        # 8x8 grid = 64 tokens, 8 channels; single isolated target spike at token 27
+        x = torch.zeros(2, 64, 8)
+        x[:, :, 1] = 1.0  # neutral background orthogonal to u
+        u = torch.tensor([[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]])
+        x[0, 27, 0] = 5.0
+        x[0, 27, 1] = 0.0
+        stats = (torch.tensor(0.2), torch.tensor(2.0))
+        gate_smooth, proj_smooth = edit_gate(
+            "smooth_cos", x, u, None, stats, 5, 21, "layer", 0, config=GateConfig(smooth_kernel=3)
+        )
+        gate_raw, _ = edit_gate(
+            "smooth_cos", x, u, None, stats, 5, 21, "layer", 0, config=GateConfig(smooth_kernel=1)
+        )
+        self.assertTrue((gate_smooth >= 0).all() and (gate_smooth <= 1).all())
+        self.assertLess(gate_smooth[0, 27, 0], gate_raw[0, 27, 0])
+        single_gate, single_proj = edit_gate(
+            "smooth_cos", x[:1], u, None, stats, 5, 21, "layer", 0, config=GateConfig(smooth_kernel=3)
+        )
+        torch.testing.assert_close(gate_smooth[:1], single_gate)
+        torch.testing.assert_close(proj_smooth[:1], single_proj)
+
+    def test_contrastive_evidence_suppresses_retain_dominated_positions(self):
+        # 4x4 grid = 16 tokens, 4 channels: ch0=target, ch1=retain
+        x = torch.zeros(2, 16, 4)
+        x[:, :, 2] = 1.0  # neutral background
+        x[:, 0, 0] = 4.0  # pure target
+        x[:, 5, 1] = 4.0  # pure retain
+        x[:, 10, 0] = 3.0
+        x[:, 10, 1] = 3.0  # overlapping target + retain
+        u_t = torch.tensor([[1.0, 0.0, 0.0, 0.0]])
+        u_r = torch.tensor([[0.0, 1.0, 0.0, 0.0]])
+        ev = {
+            "retain_directions": u_r,
+            "target_norm": (torch.tensor(0.0), torch.tensor(0.5)),
+            "retain_norm": (torch.tensor([0.0]), torch.tensor([0.5])),
+            "contrast_bounds": (torch.tensor(0.2), torch.tensor(1.0)),
+        }
+        gate_c, _ = edit_gate(
+            "contrastive", x, u_t, None, None, 5, 21, "layer", 0,
+            config=GateConfig(smooth_kernel=1, contrast_weight=0.8), evidence=ev,
+        )
+        gate_no_c, _ = edit_gate(
+            "contrastive", x, u_t, None, None, 5, 21, "layer", 0,
+            config=GateConfig(smooth_kernel=1, contrast_weight=0.0), evidence=ev,
+        )
+        self.assertGreater(gate_c[0, 0, 0], 0.8)
+        self.assertEqual(gate_c[0, 5, 0], 0.0)
+        self.assertLess(gate_c[0, 10, 0], gate_no_c[0, 10, 0])
+        single_c, _ = edit_gate(
+            "contrastive", x[:1], u_t, None, None, 5, 21, "layer", 0,
+            config=GateConfig(smooth_kernel=1, contrast_weight=0.8), evidence=ev,
+        )
+        torch.testing.assert_close(gate_c[:1], single_c)
+
+    def test_energy_shuffle_near_zero_denominator_stays_finite(self):
+        x = torch.zeros(1, 64, 4)
+        x[0, 0, 0] = 5.0  # only one active token
+        u = torch.tensor([[1.0, 0.0, 0.0, 0.0]])
+        g = torch.zeros(1, 64, 1)
+        g[0, 0, 0] = 1.0
+        stats = tuple(torch.tensor(v) for v in (0.1, 0.5, 0.1, 0.2))
+        gate, _ = edit_gate("energy_shuffle", x, u, g, stats, 0, 21, "layer", 0)
+        self.assertTrue(torch.isfinite(gate).all())
+        self.assertLess(gate.max().item(), 10.0)
+
+    def test_controller_probe_free_and_counterfactual_shadow(self):
+        class DummyAttn(torch.nn.Module):
+            def forward(self, hidden_states, encoder_hidden_states=None):
+                return encoder_hidden_states
+
+        class DummyUNet(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.block = torch.nn.Module()
+                self.block.attn2 = DummyAttn()
+
+            def forward(self, sample, encoder_hidden_states=None):
+                return self.block.attn2(sample, encoder_hidden_states=encoder_hidden_states)
+
+        class DummyPipe:
+            def __init__(self):
+                self.unet = DummyUNet()
+
+        ctrl = Controller(DummyPipe())
+        try:
+            ctrl.method = {"direction": "same_map", "gate": "smooth_cos"}
+            self.assertFalse(ctrl.needs_attention())
+            ctrl.method = {"direction": "same_map", "gate": "contrastive", "gate_config": {"attn_blend": 0.0}}
+            self.assertFalse(ctrl.needs_attention())
+            ctrl.method = {"direction": "same_map", "gate": "contrastive", "gate_config": {"attn_blend": 0.5}}
+            self.assertTrue(ctrl.needs_attention())
+            ctrl.method = {"direction": "map", "gate": "fusion"}
+            self.assertTrue(ctrl.needs_attention())
+
+            # Test counterfactual shadow pass runs once per step without double-incrementing step.
+            ctrl.method = None
+            ctrl.step = -1
+            ctrl.visited = set()
+            seen = []
+            ctrl.capture = lambda key, x, a: seen.append((key, ctrl.shadow, float(x.mean())))
+            neg_ctx = torch.full((2, 4, 4), -2.0)
+            pos_ctx = torch.full((2, 4, 4), 3.0)
+            ctrl._counterfactual_ctx = neg_ctx
+            # Bypass attention() in capture test by setting needs_attention to False via method=None + monkeypatch
+            ctrl.attention = lambda *args, **kwargs: (torch.ones(4), torch.zeros(4))
+            ctrl.pipe.unet(torch.zeros(2, 4, 4), encoder_hidden_states=pos_ctx)
+            self.assertEqual(ctrl.step, 0)
+            self.assertEqual(len(seen), 2)
+            self.assertEqual(seen[0], ((0, "block.attn2"), True, -2.0))
+            self.assertEqual(seen[1], ((0, "block.attn2"), False, 3.0))
+        finally:
+            ctrl.close()
+
+    def test_convergent_smoke_config_validates(self):
+        path = Path(__file__).resolve().parents[1] / "reproduction/local/convergent_smoke.json"
+        cfg = json.loads(path.read_text(encoding="utf-8"))
+        validate_config(cfg)
+
 
 if __name__ == "__main__":
     unittest.main()

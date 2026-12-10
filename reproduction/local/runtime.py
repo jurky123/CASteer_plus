@@ -52,9 +52,11 @@ class Controller:
         self.layer_ids = {n: i for i, n in enumerate(self.layers)}
         self.capture = None
         self.method = None
-        self.models, self.stats, self.levels = {}, {}, {}
+        self.models, self.stats, self.smooth_stats, self.levels, self.evidence = {}, {}, {}, {}, {}
         self.reference, self.record, self.restore = None, False, None
-        self.handles = [pipe.unet.register_forward_pre_hook(self.advance)]
+        self.shadow = False
+        self._counterfactual_ctx = None
+        self.handles = [pipe.unet.register_forward_pre_hook(self.advance, with_kwargs=True)]
         for n, m in pipe.unet.named_modules():
             if n in self.layer_ids:
                 self.handles.append(m.register_forward_hook(self.hook(n), with_kwargs=True))
@@ -64,8 +66,28 @@ class Controller:
             h.remove()
         self.handles.clear()
 
-    def advance(self, *_):
+    def advance(self, module, args, kwargs):
+        if self.shadow:
+            return
         self.step += 1
+        if self._counterfactual_ctx is not None:
+            self.shadow = True
+            try:
+                module.forward(*args, **{**kwargs, "encoder_hidden_states": self._counterfactual_ctx})
+            finally:
+                self.shadow = False
+
+    def needs_attention(self):
+        if self.capture is not None or self.record:
+            return True
+        if self.method is None:
+            return False
+        mode = self.method.get("gate", "fusion")
+        if mode == "off":
+            return False
+        if mode in ("smooth_cos", "contrastive"):
+            return self.method.get("gate_config", {}).get("attn_blend", 0.0) > 0
+        return True
 
     @torch.inference_mode()
     def begin(self, prompt, total_steps):
@@ -75,7 +97,7 @@ class Controller:
         self.keep_ids = positions(self.pipe.tokenizer, prompt, self.retain)
         self.probe = None
         self.visited = set()
-        if not self.ids:
+        if self.needs_attention() and not self.ids:
             auxiliary = prompt + " with " + self.target
             self.ids = positions(self.pipe.tokenizer, auxiliary, self.target)
             if not self.ids:
@@ -108,9 +130,13 @@ class Controller:
             if out.shape[0] != 2 or out.ndim != 3:
                 raise ValueError("Expected SD 1.4 attention output [2, positions, channels]")
             key = self.step, name
-            self.visited.add(key)
-            a, keep = self.attention(module, inputs, kwargs)
             x = out[1:].float()
+            if self.shadow:
+                if self.capture is not None:
+                    self.capture(key, x[0], None)
+                return
+            self.visited.add(key)
+            a, keep = self.attention(module, inputs, kwargs) if self.needs_attention() else (None, None)
             if self.capture is not None:
                 self.capture(key, x[0], a)
             if self.record:
@@ -123,12 +149,23 @@ class Controller:
             if self.method is None:
                 return
             m = self.method
-            u = self.models[m["direction"]][key]
-            lo, span = self.levels[key]
-            g = ((a - lo) / span).clamp(0, 1)[None, :, None]
-            gate, proj = edit_gate(m.get("gate", "fusion"), x, u, g,
-                                   self.stats[m["direction"]][key], self.step, self.steps,
-                                   name, self.layer_ids[name], config=GateConfig(**m.get("gate_config", {})))
+            direction = m["direction"]
+            mode = m.get("gate", "fusion")
+            u = self.models[direction][key]
+            g = None
+            if a is not None:
+                lo, span = self.levels[key]
+                g = ((a - lo) / span).clamp(0, 1)[None, :, None]
+            if mode == "smooth_cos":
+                gate_stats = self.smooth_stats.get(direction, self.stats[direction])[key]
+            else:
+                gate_stats = self.stats[direction][key]
+            ev = self.evidence.get(direction, {}).get(key) if mode == "contrastive" else None
+            gate, proj = edit_gate(mode, x, u, g,
+                                   gate_stats, self.step, self.steps,
+                                   name, self.layer_ids[name],
+                                   config=GateConfig(**m.get("gate_config", {})),
+                                   evidence=ev)
             y = x - m.get("beta", 2.0) * (gate * proj) @ u
             return conditional_update(out, y)
         return apply
@@ -206,6 +243,15 @@ class Runner:
         return result, {"seconds": time.perf_counter() - started,
                         "peak_allocated_gib": torch.cuda.max_memory_allocated() / 2**30,
                         "unet_calls": self.calls}
+
+    @torch.inference_mode()
+    def run_counterfactual(self, positive_prompt, negative_prompt, seed, image=True):
+        pos_emb, neg_emb = self.pipe.encode_prompt(negative_prompt, self.pipe.device, 1, True)[:2]
+        self.ctrl._counterfactual_ctx = torch.cat([neg_emb, pos_emb])
+        try:
+            return self.run(positive_prompt, seed, image=image)
+        finally:
+            self.ctrl._counterfactual_ctx = None
 
 
 class Scorer:

@@ -12,6 +12,7 @@ from pathlib import Path
 import torch
 from PIL import Image, ImageDraw
 from reproduction.local.runtime import Runner, Scorer, RestoreConfig
+from reproduction.refine.evidence import normalized_projection, smooth_cosine_scores, spatial_smooth
 from reproduction.refine.quality import quality_weights, weighted_direction, protect_direction
 
 
@@ -42,7 +43,7 @@ def validate_config(cfg):
 def fingerprint(cfg):
     from huggingface_hub import try_to_load_from_cache
     root = Path(__file__).resolve().parents[2]
-    files = ["local/experiment.py", "local/runtime.py", "refine/quality.py", "refine/gating.py"]
+    files = ["local/experiment.py", "local/runtime.py", "refine/quality.py", "refine/gating.py", "refine/evidence.py"]
     source = {name: hashlib.sha256((root / "reproduction" / name).read_bytes()).hexdigest() for name in files}
     cached = {name: str(try_to_load_from_cache(name, filename)) for name, filename in
               ((cfg["model"], "model_index.json"), (cfg["clip_model"], "config.json"))}
@@ -86,27 +87,37 @@ def fit(runner, scorer, cfg, root):
         return torch.load(path, weights_only=True, map_location="cpu")
     started = time.perf_counter()
     c = runner.ctrl
-    uniform, weighted, levels = {}, {}, {}
+    uniform, weighted, same_uniform, same_weighted, levels = {}, {}, {}, {}, {}
     fit_images, logs = [], []
     for i, pair in enumerate(cfg["fit"]):
-        cache, images = {}, {}
+        cache, shadow_cache, images = {}, {}, {}
         for branch in ("negative", "positive"):
             def capture(key, x, a):
+                if c.shadow:
+                    shadow_cache[key] = x.half().cpu()
+                    return
                 levels.setdefault(key, {"negative": [], "positive": []})[branch].append(sample_vector(a, 128))
                 if branch == "negative":
                     cache[key] = x.half().cpu()
                 else:
                     diff = x - cache.pop(key).to(x.device).float()
+                    weights_a = a / a.sum().clamp_min(1e-8)
                     uniform.setdefault(key, []).append(diff.mean(0).cpu())
-                    weighted.setdefault(key, []).append(((a / a.sum().clamp_min(1e-8)) @ diff).cpu())
+                    weighted.setdefault(key, []).append((weights_a @ diff).cpu())
+                    same_diff = x - shadow_cache.pop(key).to(x.device).float()
+                    same_uniform.setdefault(key, []).append(same_diff.mean(0).cpu())
+                    same_weighted.setdefault(key, []).append((weights_a @ same_diff).cpu())
             c.capture = capture
-            im, timing = runner.run(pair[branch], pair["seed"])
+            if branch == "negative":
+                im, timing = runner.run(pair[branch], pair["seed"])
+            else:
+                im, timing = runner.run_counterfactual(pair["positive"], pair["negative"], pair["seed"])
             filename = root / "fit_images" / f"{i:02d}_{branch}.png"
             filename.parent.mkdir(parents=True, exist_ok=True)
             im.save(filename)
             images[branch] = im
             logs.append({"pair": i, "branch": branch, **timing})
-        if cache:
+        if cache or shadow_cache:
             raise RuntimeError("Positive/negative attention keys did not align")
         fit_images.append(images)
         print(f"fit pair {i + 1}/{len(cfg['fit'])}", flush=True)
@@ -119,12 +130,22 @@ def fit(runner, scorer, cfg, root):
     expected = runner.calls * len(c.layers)
     if len(weighted) != expected:
         raise RuntimeError(f"Expected {expected} call/layer keys, got {len(weighted)}")
-    models = {"uniform": {}, "map": {}, "quality": {}}
+    models = {
+        "uniform": {},
+        "map": {},
+        "quality": {},
+        "same_uniform": {},
+        "same_map": {},
+        "same_quality": {},
+    }
     attention_levels = {}
     for key in weighted:
         models["uniform"][key] = weighted_direction(torch.stack(uniform[key]))
         models["map"][key] = weighted_direction(torch.stack(weighted[key]))
         models["quality"][key] = weighted_direction(torch.stack(weighted[key]), weights)
+        models["same_uniform"][key] = weighted_direction(torch.stack(same_uniform[key]))
+        models["same_map"][key] = weighted_direction(torch.stack(same_weighted[key]))
+        models["same_quality"][key] = weighted_direction(torch.stack(same_weighted[key]), weights)
         neg, pos = (torch.cat(levels[key][b]) for b in ("negative", "positive"))
         lo = neg.quantile(0.8)
         attention_levels[key] = (lo, (pos.quantile(0.95) - lo).clamp_min(neg.std().clamp_min(1e-6)))
@@ -142,35 +163,74 @@ def fit(runner, scorer, cfg, root):
             nuisance.setdefault(key, {}).setdefault(pair["concept"], []).append(vector)
         print(f"retain pair {i + 1}/{len(cfg['retain_fit'])}", flush=True)
     c.capture = None
+    retain_directions = {
+        key: torch.nn.functional.normalize(
+            torch.stack([torch.stack(v).mean(0) for v in concepts.values()]), dim=-1
+        )
+        for key, concepts in nuisance.items()
+    }
     for strength in cfg["protection_strengths"]:
-        models[f"quality_p{strength:g}"] = {
-            key: protect_direction(u, torch.stack([torch.stack(v).mean(0) for v in nuisance[key].values()]), strength)
-            for key, u in models["quality"].items()}
+        for base_name in ("map", "quality", "same_map"):
+            models[f"{base_name}_p{strength:g}"] = {
+                key: protect_direction(u, retain_directions[key], strength)
+                for key, u in models[base_name].items()}
     # Every changed direction is recalibrated on held-out retain/neutral prompts.
     gpu_models = {name: {k: v.cuda() for k, v in model.items()} for name, model in models.items()}
-    samples, tops = {}, {}
+    gpu_retain = {k: v.cuda() for k, v in retain_directions.items()}
+    smooth_kernel = cfg.get("evidence", {}).get("smooth_kernel", 3)
+    contrast_weight = cfg.get("evidence", {}).get("contrast_weight", 0.5)
+    samples, tops, smooth_samples = {}, {}, {}
+    signed_target, signed_retain = {}, {}
     for i, case in enumerate(cfg["calibration"]):
         def calibrate(key, x, a):
+            x_b = x.unsqueeze(0)
             rms = x.square().mean(-1).sqrt().clamp_min(1e-6)
+            r_smooth = spatial_smooth(normalized_projection(x_b, gpu_retain[key]), kernel_size=smooth_kernel)[0]
+            signed_retain.setdefault(key, []).append(sample_vector(r_smooth, 96))
             for name, model in gpu_models.items():
                 score = (x @ model[key].T).squeeze(-1) / rms
+                s_score = smooth_cosine_scores(x_b, model[key], kernel_size=smooth_kernel)[0]
+                t_smooth = spatial_smooth(normalized_projection(x_b, model[key]).squeeze(-1), kernel_size=smooth_kernel)[0]
                 tag = name, key
                 samples.setdefault(tag, []).append(sample_vector(score, 96))
+                smooth_samples.setdefault(tag, []).append(sample_vector(s_score, 96))
+                signed_target.setdefault(tag, []).append(sample_vector(t_smooth, 96))
                 tops.setdefault(tag, []).append(score.topk(max(1, len(score) // 20)).values.mean().cpu())
         c.capture = calibrate
         _, timing = runner.run(case["prompt"], case["seed"], image=False)
         logs.append({"calibration": i, **timing})
         print(f"calibration {i + 1}/{len(cfg['calibration'])}", flush=True)
     c.capture = None
-    stats = {}
+    stats, smooth_stats, evidence = {}, {}, {}
+    retain_norm_by_key = {}
+    for key, values in signed_retain.items():
+        r_all = torch.cat(values, dim=0)
+        retain_norm_by_key[key] = (r_all.mean(0), r_all.std(0).clamp_min(1e-3))
     for (name, key), values in samples.items():
         q = torch.cat(values).quantile(torch.tensor([0.90, 0.99]))
         t = torch.stack(tops[name, key])
         stats.setdefault(name, {})[key] = (q[0], (q[1] - q[0]).clamp_min(0.01),
                                           t.quantile(0.85), t.std().clamp_min(0.02))
-    data = {"models": models, "stats": stats, "levels": attention_levels,
-            "pooled": {"uniform": uniform, "map": weighted}, "weights": weights,
-            "calls": runner.calls, "layers": c.layers}
+        sq = torch.cat(smooth_samples[name, key]).quantile(torch.tensor([0.90, 0.99]))
+        smooth_stats.setdefault(name, {})[key] = (sq[0], (sq[1] - sq[0]).clamp_min(0.01))
+        t_all = torch.cat(signed_target[name, key], dim=0)
+        mu_t, sigma_t = t_all.mean(), t_all.std().clamp_min(1e-3)
+        mu_r, sigma_r = retain_norm_by_key[key]
+        r_all = torch.cat(signed_retain[key], dim=0)
+        z_t = (t_all - mu_t) / sigma_t
+        z_r = (r_all - mu_r) / sigma_r
+        e_all = z_t - contrast_weight * z_r.max(dim=-1).values.clamp_min(0)
+        eq = e_all.quantile(torch.tensor([0.90, 0.99]))
+        evidence.setdefault(name, {})[key] = {
+            "retain_directions": retain_directions[key],
+            "target_norm": (mu_t, sigma_t),
+            "retain_norm": (mu_r, sigma_r),
+            "contrast_bounds": (eq[0], (eq[1] - eq[0]).clamp_min(0.05)),
+        }
+    data = {"models": models, "stats": stats, "smooth_stats": smooth_stats, "levels": attention_levels,
+            "evidence": evidence, "retain_directions": retain_directions,
+            "pooled": {"uniform": uniform, "map": weighted, "same_uniform": same_uniform, "same_map": same_weighted},
+            "weights": weights, "calls": runner.calls, "layers": c.layers}
     torch.save(data, path)
     save_json(root / "fit_log.json", {"seconds": time.perf_counter() - started, "keys": expected, "generations": logs})
     return data
@@ -182,7 +242,21 @@ def install_fit(runner, data):
         raise ValueError("Fit scheduler/layer mismatch")
     c.models = {m: {k: u.cuda() for k, u in v.items()} for m, v in data["models"].items()}
     c.stats = {m: {k: tuple(x.cuda() for x in stats) for k, stats in v.items()} for m, v in data["stats"].items()}
+    c.smooth_stats = {m: {k: tuple(x.cuda() for x in stats) for k, stats in v.items()}
+                      for m, v in data.get("smooth_stats", {}).items()}
     c.levels = {k: tuple(x.cuda() for x in v) for k, v in data["levels"].items()}
+    c.evidence = {
+        m: {
+            k: {
+                "retain_directions": ev["retain_directions"].cuda(),
+                "target_norm": tuple(x.cuda() for x in ev["target_norm"]),
+                "retain_norm": tuple(x.cuda() for x in ev["retain_norm"]),
+                "contrast_bounds": tuple(x.cuda() for x in ev["contrast_bounds"]),
+            }
+            for k, ev in v.items()
+        }
+        for m, v in data.get("evidence", {}).items()
+    }
 
 
 def generate_split(runner, scorer, cfg, root, split, methods):

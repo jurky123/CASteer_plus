@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 import math
 import torch
+from reproduction.refine.evidence import bounded_gate, contrastive_evidence, smooth_cosine_scores
 
 
 @dataclass(frozen=True)
@@ -13,16 +14,23 @@ class GateConfig:
     presence_floor: float = 0.45
     early_boost: float = 0.2
     max_gain: float = 2.0
+    smooth_kernel: int = 3
+    contrast_weight: float = 0.5
+    attn_blend: float = 0.0
 
     def __post_init__(self):
-        for name in ("floor", "fallback", "feature_weight", "presence_floor", "early_boost"):
+        for name in ("floor", "fallback", "feature_weight", "presence_floor", "early_boost", "attn_blend"):
             if not 0 <= getattr(self, name) <= 1:
                 raise ValueError(f"{name} must be in [0, 1]")
         if not math.isfinite(self.max_gain) or self.max_gain < 1:
             raise ValueError("max_gain must be finite and >= 1")
+        if not isinstance(self.smooth_kernel, int) or self.smooth_kernel < 1 or self.smooth_kernel % 2 == 0:
+            raise ValueError("smooth_kernel must be an odd positive integer")
+        if not math.isfinite(self.contrast_weight) or self.contrast_weight < 0:
+            raise ValueError("contrast_weight must be finite and >= 0")
 
 
-def edit_gate(mode, x, u, g, stats, step, steps, layer, keyid, *, config=None):
+def edit_gate(mode, x, u, g, stats, step, steps, layer, keyid, *, config=None, evidence=None):
     """Rank-one gates; reductions are per image, never across a CFG batch."""
     cfg = config or GateConfig()
     proj = (x.float() @ u.T).clamp_min(0)
@@ -31,6 +39,30 @@ def edit_gate(mode, x, u, g, stats, step, steps, layer, keyid, *, config=None):
         return torch.ones_like(proj), proj
     if mode == "gate":
         return g, proj
+    if mode == "smooth_cos":
+        lo, span = stats[0], stats[1]
+        scores = smooth_cosine_scores(x, u, kernel_size=cfg.smooth_kernel)
+        gate = bounded_gate(scores, lo, span)
+        if cfg.attn_blend > 0 and g is not None:
+            gate = 1 - (1 - cfg.attn_blend * g) * (1 - gate)
+        return gate, proj
+    if mode == "contrastive":
+        if evidence is None:
+            raise ValueError("contrastive mode requires calibrated evidence statistics")
+        score = contrastive_evidence(
+            x,
+            u,
+            evidence.get("retain_directions"),
+            evidence["target_norm"],
+            evidence.get("retain_norm"),
+            contrast_weight=cfg.contrast_weight,
+            kernel_size=cfg.smooth_kernel,
+        )
+        lo, span = evidence["contrast_bounds"]
+        gate = bounded_gate(score, lo, span)
+        if cfg.attn_blend > 0 and g is not None:
+            gate = 1 - (1 - cfg.attn_blend * g) * (1 - gate)
+        return gate, proj
     if mode in ("early", "middle", "late"):
         active = stage == ["early", "middle", "late"].index(mode)
         return (g if active else cfg.floor + (1 - cfg.floor) * g), proj
@@ -62,9 +94,8 @@ def edit_gate(mode, x, u, g, stats, step, steps, layer, keyid, *, config=None):
     if mode == "energy_shuffle":
         gen = torch.Generator(device=x.device).manual_seed(9023 + keyid + step)
         rand = gate[:, torch.randperm(gate.shape[1], generator=gen, device=x.device)]
-        scale = (
-            (proj * gate).square().sum(1, keepdim=True)
-            / (proj * rand).square().sum(1, keepdim=True).clamp_min(1e-12)
-        ).sqrt()
+        num = (proj * gate).square().sum(1, keepdim=True)
+        denom = (proj * rand).square().sum(1, keepdim=True)
+        scale = torch.where(denom > 1e-10, (num / denom.clamp_min(1e-12)).sqrt(), torch.ones_like(denom))
         gate = rand * scale
     return gate, proj
