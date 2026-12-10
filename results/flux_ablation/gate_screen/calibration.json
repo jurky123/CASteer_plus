@@ -1,0 +1,82 @@
+{
+  "prompts": [
+    [
+      "a picture of Mickey Mouse by the river",
+      691
+    ],
+    [
+      "a picture of Mickey Mouse in a library",
+      691
+    ],
+    [
+      "a picture of Mickey Mouse at the station",
+      691
+    ],
+    [
+      "a picture of a beagle by the river",
+      692
+    ],
+    [
+      "a picture of a beagle in a library",
+      692
+    ],
+    [
+      "a picture of a beagle at the station",
+      692
+    ],
+    [
+      "a picture of a mouse mascot by the river",
+      693
+    ],
+    [
+      "a picture of a mouse mascot in a library",
+      693
+    ],
+    [
+      "a picture of a mouse mascot at the station",
+      693
+    ],
+    [
+      "a picture of a cartoon cat by the river",
+      694
+    ],
+    [
+      "a picture of a cartoon cat in a library",
+      694
+    ],
+    [
+      "a picture of a cartoon cat at the station",
+      694
+    ],
+    [
+      "a picture of a landscape by the river",
+      695
+    ],
+    [
+      "a picture of a landscape in a library",
+      695
+    ],
+    [
+      "a picture of a landscape at the station",
+      695
+    ],
+    [
+      "a picture of a black and white dog by the river",
+      696
+    ],
+    [
+      "a picture of a black and white dog in a library",
+      696
+    ],
+    [
+      "a picture of a black and white dog at the station",
+      696
+    ]
+  ],
+  "keys": 228,
+  "tokens_per_peak": 51,
+  "quantiles": [
+    0.85,
+    0.99
+  ]
+}

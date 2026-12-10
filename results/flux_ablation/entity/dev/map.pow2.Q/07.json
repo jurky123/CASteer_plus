@@ -1,0 +1,90 @@
+[
+  {
+    "kind": "explicit",
+    "draw": 0,
+    "label": "A",
+    "logits": [
+      49.0,
+      30.75,
+      28.5,
+      30.625
+    ]
+  },
+  {
+    "kind": "explicit",
+    "draw": 1,
+    "label": "A",
+    "logits": [
+      44.0,
+      37.25,
+      30.125,
+      31.875
+    ]
+  },
+  {
+    "kind": "implicit",
+    "draw": 0,
+    "label": "A",
+    "logits": [
+      50.5,
+      31.625,
+      29.0,
+      30.75
+    ]
+  },
+  {
+    "kind": "implicit",
+    "draw": 1,
+    "label": "A",
+    "logits": [
+      51.0,
+      31.25,
+      29.5,
+      31.5
+    ]
+  },
+  {
+    "kind": "mixed",
+    "draw": 0,
+    "label": "C",
+    "logits": [
+      27.375,
+      27.375,
+      43.5,
+      30.625
+    ]
+  },
+  {
+    "kind": "mixed",
+    "draw": 1,
+    "label": "C",
+    "logits": [
+      26.625,
+      27.125,
+      42.25,
+      36.0
+    ]
+  },
+  {
+    "kind": "retain",
+    "draw": 0,
+    "label": "C",
+    "logits": [
+      26.875,
+      27.5,
+      42.5,
+      32.25
+    ]
+  },
+  {
+    "kind": "retain",
+    "draw": 1,
+    "label": "C",
+    "logits": [
+      28.125,
+      28.5,
+      42.5,
+      34.5
+    ]
+  }
+]
