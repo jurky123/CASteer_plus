@@ -6,7 +6,8 @@ from reproduction.flux_ablation.design import R,K,path,read
 out=R/'visuals'
 out.mkdir(exist_ok=True)
 final=['base','uniform.off','map.old']
-dev=['base','map.old','same_map.old','map.smooth','map.contrast','same_map.smooth','same_map.contrast','map.old.Q','map.old.A','map.old.Q.A']
+dev=['base','map.old','same_map.old','map.smooth','map.contrast','same_map.smooth','same_map.contrast','map.old.Q','map.hybrid','map.hybrid.Q']
+dev=[m for m in dev if (R/'dev'/m).is_dir()]
 records=[]
 for split,methods,templates in [('test',final,range(0,80,4)),('dev',dev,range(8))]:
     for i in templates:

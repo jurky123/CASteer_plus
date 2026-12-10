@@ -14,7 +14,8 @@ def save(path,value):
 def read(p):return json.loads(p.read_text())
 def parts(method):
     d,g,*mods=method.split('.')
-    return d+('_Q' if 'Q' in mods else ''),g,'A' in mods
+    if any(mod not in ('Q','repeat') for mod in mods):raise ValueError(method)
+    return d+('_Q' if 'Q' in mods else ''),g
 def cases(split,i):
     templates=DEV if split=='dev' else TEST
     for k,w in zip(K,WORDS):

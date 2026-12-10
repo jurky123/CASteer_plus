@@ -19,7 +19,7 @@ def stage_jobs(split,ms):
     return jobs
 def methods2():
     m=read(R/'selection1.json')['winner']
-    return [m,m+'.Q',m+'.A',m+'.Q.A']
+    return [m,m+'.Q']
 def tests():return list(dict.fromkeys(['base','uniform.off','map.old',read(R/'frozen.json')['winner']]))
 def ready():
     if not done('fit'):return ['fit',*stage_jobs('dev',['base'])]
@@ -39,6 +39,22 @@ def runjob(j):
     if kind=='fit':
         from reproduction.flux_ablation.fit import main
         main()
+    elif kind=='bench10':
+        from reproduction.flux_ablation.render import Renderer
+        from reproduction.flux_ablation.design import K
+        worker=Renderer();ms=['uniform.off','map.old','map.hybrid','map.hybrid.Q']
+        worker.render('dev','map.hybrid',0,benchmark_kind='mixed')
+        vals={m:{} for m in ms}
+        for i,k in enumerate(K):
+            for m in ms[i%4:]+ms[:i%4]:
+                vals[m][k]=worker.render('dev',m,0,benchmark_kind=k)
+        save(R/'hybrid'/'batch10.json',dict(template=0,draws=10,device=os.environ['CUDA_VISIBLE_DEVICES'],seconds_per_image=vals))
+    elif kind=='paired':
+        from reproduction.flux_ablation.render import Renderer
+        worker=Renderer()
+        methods=['uniform.off.repeat','map.old.repeat','map.hybrid','map.hybrid.Q']
+        for i in range(int(a[1]),int(a[1])+2):
+            for m in methods[i%4:]+methods[:i%4]:worker.render('dev',m,i)
     elif kind in ('render','judge'):
         _,split,m,idx=a;i=int(idx)
         if kind=='render':
@@ -60,6 +76,8 @@ def runjob(j):
     save(D/(j+'.json'),dict(completed=time.time(),device=os.environ.get('CUDA_VISIBLE_DEVICES')))
 def memory_mib(j):
     kind,*args=j.split('__')
+    if kind=='bench10':return 48*1024
+    if kind=='paired':return 40*1024
     if kind=='render':
         return (48 if args[0]=='test' else 40)*1024
     return {'fit':44,'judge':24,'fid':6}[kind]*1024

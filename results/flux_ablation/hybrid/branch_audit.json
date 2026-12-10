@@ -1,0 +1,14 @@
+{
+  "map.hybrid": {
+    "explicit": 16,
+    "implicit": 16,
+    "mixed": 16,
+    "retain": 16,
+    "hard": 16,
+    "unrelated": 16
+  },
+  "map.hybrid.Q": {
+    "explicit": 16,
+    "mixed": 16
+  }
+}

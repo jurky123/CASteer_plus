@@ -1,6 +1,12 @@
 # CASteer Plus · Snoopy 擦除与 Mickey 保留
 
-## FLUX 跨模态分支最新验证
+## 本轮主线
+
+FLUX.1-schnell 仅编辑跨模态分支。开发集比较显式使用原生注意力、隐式使用平滑特征证据的 Hybrid 及其 Q 质量加权变体。当前候选、生成与选型流程均已移除原生 latent 回混 A。历史结果保留原始配置。
+
+[Hybrid 开发集实测](results/flux_ablation/hybrid/RESULTS.md) · [同框配对图](results/flux_ablation/hybrid/mixed.jpg) · [开发集追加实验协议](reproduction/flux_ablation/PROTOCOL.md)
+
+## 上一轮冻结配置的独立验证
 
 FLUX.1-schnell 小规模消融冻结了前景提取＋原门控（map.old）。在每组 4,800 张的独立测试中，视觉模型抽查原生图中两角色均可辨认的 20 例，map.old 联合成功 20/20，均匀投影为 15/20。单独 Mickey FID 分别为 24.41 和 46.33，每图耗时分别为 1.422 秒和 0.804 秒。
 
