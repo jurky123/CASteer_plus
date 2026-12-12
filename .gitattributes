@@ -7,3 +7,6 @@
 /results/local_smoke/run02/*.json text eol=lf
 /results/local_smoke/run02/*.csv text eol=lf
 /results/local_smoke/run02/*.jpg binary
+/docs/*.pdf binary
+/docs/*.pptx binary
+/docs/*.zip binary

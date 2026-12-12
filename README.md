@@ -1,10 +1,20 @@
 # CASteer Plus · Snoopy 擦除与 Mickey 保留
 
-## 最终报告 · map.hybrid.Q
+## 课程项目汇报 · 在 FLUX 中擦除史努比，保留米老鼠
 
-FLUX.1-schnell 在全部 80 个测试模板和每模板 10 次采样上的 Qwen3-VL 复核结果为同框联合成功 **700/744**、隐式残存 **2/541**。原生图中可识别 Snoopy 的 541 个隐式样本中，有 467 个在编辑后仍可识别出狗且未识别出 Snoopy。单独 Mickey 的 FID 为 36.65，旧注意力门为 24.41。
+同一段码头同框提示，两种方法的 Snoopy 图文分数只差 0.04 分，只有右图保住了 Mickey。这组对照解释了为什么我们还要分别检查角色身份、画面保真和推理成本。
 
-[中文报告](docs/CASteer_plus_final_zh.md) · [PDF](docs/CASteer_plus_final_zh.pdf) · [下载完整报告包](docs/CASteer_plus_final_zh_2026-12-12.zip?raw=true) · [配对图](docs/flux_final/figures/paired.jpg) · [复核数据](docs/flux_final/data) · [分析脚本与命令](reproduction/flux_analysis/README.md)
+![原生图、均匀投影与最终版在同一份噪声下的码头同框对照](docs/flux_final/figures/opening.jpg)
+
+| 用途 | 文件 |
+|:---|:---|
+| 课堂汇报 | [可编辑 PowerPoint，含备注](docs/CASteer_plus_slides_zh.pptx?raw=true) · [投影 PDF](docs/CASteer_plus_slides_zh.pdf) · [约 10 分钟讲稿](docs/CASteer_plus_speaker_zh.md) |
+| 详细阅读 | [中文正文](docs/CASteer_plus_final_zh.md) · [带书签的报告 PDF](docs/CASteer_plus_final_zh.pdf) · [完整离线包](docs/CASteer_plus_final_zh_2026-12-12.zip?raw=true) |
+| 复核结果 | [同噪声样例](docs/flux_final/figures/paired.jpg) · [判读与统计数据](docs/flux_final/data) · [分析与排版命令](reproduction/flux_analysis/README.md) |
+
+正式测试在 FLUX.1-schnell 上比较 5 种配置，共 24,000 张图。以原生图能认出两个角色的 744 个样本为分母，均匀投影有 471 个只保留 Mickey，最终版 `map.hybrid.Q` 有 **700 个**。在原生可辨的 541 个隐式样本中，最终版残存 **2 个**，有 **467 个**去掉身份且仍能认出狗。上述身份和犬类结果均由 Qwen3-VL 自动判读。
+
+最终版相对旧门的同卡批量生成耗时从 0.432 降为 0.273 秒／图，单独 Mickey 的 clean-FID 从 24.41 升至 36.65，画面分布更偏离原生模型。下方各阶段保留当时的实验记录，早期的 20 例同框和 10 例隐式抽查需与完整判读区分。
 
 ## Hybrid 开发集实验
 
@@ -12,20 +22,20 @@ FLUX.1-schnell 仅编辑跨模态分支。开发集比较显式使用原生注�
 
 [Hybrid 开发集实测](results/flux_ablation/hybrid/RESULTS.md) · [同框配对图](results/flux_ablation/hybrid/mixed.jpg) · [开发集追加实验协议](reproduction/flux_ablation/PROTOCOL.md)
 
-## 上一轮冻结配置的独立验证
+## 旧门的独立验证与早期抽查
 
 FLUX.1-schnell 小规模消融冻结了前景提取＋原门控（map.old）。在每组 4,800 张的独立测试中，视觉模型抽查原生图中两角色均可辨认的 20 例，map.old 联合成功 20/20，均匀投影为 15/20。单独 Mickey FID 分别为 24.41 和 46.33，每图耗时分别为 1.422 秒和 0.804 秒。
 
 [结果及配对样例](results/flux_ablation/README.md) · [各方法图片预览](results/flux_ablation/previews/README.md)
 
 
-## 最新结果
+## 前期实验 · SD 与 FLUX 多指标对照
 
 在官方模板上，每种方法生成显式 Snoopy、隐式 Snoopy、双角色同框、单独 Mickey 四类图像，每类 800 张。SD 1.4 比较了 30 组，FLUX.1-schnell 比较了 12 组，含复用的对照。两个模型都没有方法在全部六项质量指标上同时超过各自的均匀投影基线。
 
 SD 融合门控将单独 Mickey 的 FID 从 100.39 降到 32.33，官方模板上相对原版改善 5/6 项。换用 80 个新模板和新噪声后，同一比较只改善 3/6 项。加入强原生轨迹回混后，独立集单独 Mickey FID 降到 2.67，同框 Snoopy 却从前景加门控的 58.67 升到 60.59。FLUX 完成了官方模板迁移；预设的独立 FLUX 加测条件未触发。
 
-[最终报告](results/refine/RESULTS.md) · [下载 Excel](results/refine/多指标改进对照.xlsx?raw=true) · [下载数据与预览包](results/refine/多指标实验数据与预览.zip?raw=true) · [42 组配对预览](results/refine/previews/README.md) · [代码与复现协议](reproduction/refine/README.md)
+[阶段报告](results/refine/RESULTS.md) · [下载 Excel](results/refine/多指标改进对照.xlsx?raw=true) · [下载数据与预览包](results/refine/多指标实验数据与预览.zip?raw=true) · [42 组配对预览](results/refine/previews/README.md) · [代码与复现协议](reproduction/refine/README.md)
 
 ## 第一轮方法对照
 
