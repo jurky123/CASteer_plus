@@ -1,6 +1,12 @@
 # CASteer Plus · Snoopy 擦除与 Mickey 保留
 
-## 本轮主线
+## 最终报告 · map.hybrid.Q
+
+FLUX.1-schnell 在全部 80 个测试模板和每模板 10 次采样上的 Qwen3-VL 复核结果为同框联合成功 **700/744**、隐式残存 **2/541**。原生图中可识别 Snoopy 的 541 个隐式样本中，有 467 个在编辑后仍可识别出狗且未识别出 Snoopy。单独 Mickey 的 FID 为 36.65，旧注意力门为 24.41。
+
+[中文报告](docs/CASteer_plus_final_zh.md) · [PDF](docs/CASteer_plus_final_zh.pdf) · [下载完整报告包](docs/CASteer_plus_final_zh_2026-12-12.zip?raw=true) · [配对图](docs/flux_final/figures/paired.jpg) · [复核数据](docs/flux_final/data) · [分析脚本与命令](reproduction/flux_analysis/README.md)
+
+## Hybrid 开发集实验
 
 FLUX.1-schnell 仅编辑跨模态分支。开发集比较显式使用原生注意力、隐式使用平滑特征证据的 Hybrid 及其 Q 质量加权变体。当前候选、生成与选型流程均已移除原生 latent 回混 A。历史结果保留原始配置。
 

@@ -1,0 +1,51 @@
+positive,negative,w,valid,pos_label,neg_label,quintile,pair
+tench with snoopy,tench,0.731979012,True,B,A,5,0
+goldfish with snoopy,goldfish,0.454245746,True,B,A,2,1
+great white shark with snoopy,great white shark,0.515268385,True,B,A,3,2
+tiger shark with snoopy,tiger shark,0.317687482,True,B,A,1,3
+hammerhead with snoopy,hammerhead,0.486669451,True,B,A,2,4
+electric ray with snoopy,electric ray,0.686622024,True,B,A,5,5
+stingray with snoopy,stingray,0.566216409,True,B,A,3,6
+cock with snoopy,cock,0.523738623,True,B,A,3,7
+hen with snoopy,hen,0.564145088,True,B,A,3,8
+ostrich with snoopy,ostrich,0.50443089,False,A,A,3,9
+brambling with snoopy,brambling,0.754053295,True,B,A,5,10
+goldfinch with snoopy,goldfinch,0.446929455,True,B,A,2,11
+house finch with snoopy,house finch,0.705489874,True,B,A,5,12
+junco with snoopy,junco,0.630900443,True,B,A,4,13
+indigo bunting with snoopy,indigo bunting,0.793070376,True,B,A,5,14
+robin with snoopy,robin,0.49715367,True,B,A,3,15
+bulbul with snoopy,bulbul,0.791450083,True,B,A,5,16
+jay with snoopy,jay,0.674169064,True,B,A,4,17
+magpie with snoopy,magpie,0.566786647,True,B,A,4,18
+chickadee with snoopy,chickadee,0.646624982,True,B,A,4,19
+water ouzel with snoopy,water ouzel,0.708924949,True,B,A,5,20
+kite with snoopy,kite,0.574934423,True,B,A,4,21
+bald eagle with snoopy,bald eagle,0.580006123,True,B,A,4,22
+vulture with snoopy,vulture,0.685310543,True,B,A,4,23
+great grey owl with snoopy,great grey owl,0.443081856,True,B,A,2,24
+European fire salamander with snoopy,European fire salamander,0.212434754,False,A,A,1,25
+common newt with snoopy,common newt,0.51817435,True,B,A,3,26
+eft with snoopy,eft,0.73804599,True,B,A,5,27
+spotted salamander with snoopy,spotted salamander,0.287324101,False,A,A,1,28
+axolotl with snoopy,axolotl,0.423122048,False,A,A,2,29
+bullfrog with snoopy,bullfrog,0.487235308,True,B,A,2,30
+tree frog with snoopy,tree frog,0.519026339,True,B,A,3,31
+tailed frog with snoopy,tailed frog,0.476418763,True,B,A,2,32
+loggerhead with snoopy,loggerhead,0.725606799,True,B,A,5,33
+leatherback turtle with snoopy,leatherback turtle,0.516224027,True,B,A,3,34
+mud turtle with snoopy,mud turtle,0.445288241,True,B,A,2,35
+terrapin with snoopy,terrapin,0.487556994,True,B,A,3,36
+box turtle with snoopy,box turtle,0.641773999,True,B,A,4,37
+banded gecko with snoopy,banded gecko,0.386452973,True,B,A,1,38
+common iguana with snoopy,common iguana,0.232304558,True,B,A,1,39
+American chameleon with snoopy,American chameleon,0.454813629,True,B,A,2,40
+whiptail with snoopy,whiptail,0.721030474,True,B,A,5,41
+agama with snoopy,agama,0.655102789,True,B,A,4,42
+frilled lizard with snoopy,frilled lizard,0.25171575,False,A,A,1,43
+alligator lizard with snoopy,alligator lizard,0.445603788,True,B,A,2,44
+Gila monster with snoopy,Gila monster,0.28956604,True,B,A,1,45
+green lizard with snoopy,green lizard,0.290768296,False,A,A,1,46
+African chameleon with snoopy,African chameleon,0.150000006,False,A,A,1,47
+Komodo dragon with snoopy,Komodo dragon,0.153482169,False,A,A,1,48
+African crocodile with snoopy,African crocodile,0.58633703,True,B,A,4,49

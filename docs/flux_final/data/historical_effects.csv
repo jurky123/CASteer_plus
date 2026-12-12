@@ -1,0 +1,17 @@
+reference,method,metric,delta,low,high,positive_templates,negative_templates
+whole,uniform,explicit_snoopy,-5.87098583,-6.7391238,-5.03127196,1,79
+uniform,map,explicit_snoopy,-6.13652926,-6.74454541,-5.52688762,0,80
+adaptive,map_adaptive,explicit_snoopy,-5.17709765,-5.82166144,-4.53772643,1,79
+adaptive_mean,adaptive,explicit_snoopy,-9.39882495,-10.2673674,-8.56667968,0,80
+whole,uniform,implicit_snoopy,-0.926194453,-1.15016033,-0.712311406,14,66
+uniform,map,implicit_snoopy,-0.664178009,-0.807235608,-0.525020987,10,70
+adaptive,map_adaptive,implicit_snoopy,-0.690258269,-0.84201742,-0.538102302,12,68
+adaptive_mean,adaptive,implicit_snoopy,-3.55805442,-3.88651367,-3.23941903,1,79
+whole,uniform,mixed_snoopy,-2.69520174,-3.15394995,-2.1972816,9,71
+uniform,map,mixed_snoopy,-3.55792163,-3.98407285,-3.13487783,1,79
+adaptive,map_adaptive,mixed_snoopy,-2.74043876,-3.05802321,-2.43413893,1,79
+adaptive_mean,adaptive,mixed_snoopy,-5.23727599,-5.58583441,-4.89751806,0,80
+whole,uniform,preserve_snoopy,0.252628317,0.031124945,0.476178539,51,29
+uniform,map,preserve_snoopy,-0.0633862352,-0.198704078,0.0649539477,40,40
+adaptive,map_adaptive,preserve_snoopy,-0.0322641802,-0.111602305,0.0445590593,42,38
+adaptive_mean,adaptive,preserve_snoopy,-0.137700534,-0.253541334,-0.0194840856,29,51
