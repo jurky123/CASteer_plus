@@ -1,0 +1,19 @@
+{
+  "n": 32,
+  "mode": "clean",
+  "reference": "base",
+  "kind": "retain",
+  "scores": {
+    "base": 0.0,
+    "casteer": 233.5152953246209,
+    "map.off": 260.3798146551563,
+    "map.off.Q": 261.1143438027516,
+    "map.literal.Q": 0.0,
+    "map.old.Q": 92.07535824540946,
+    "map.smooth.Q": 180.99732308140656,
+    "map.hybrid": 173.9980071927493,
+    "map.hybrid.Q": 180.99732308140656,
+    "map.hybrid.filter": 177.57930374159815
+  },
+  "measurement_seconds": 36.08008003607392
+}

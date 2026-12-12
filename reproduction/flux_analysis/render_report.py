@@ -47,20 +47,26 @@ img{width:100%;margin:0;display:block}
 em{font-style:normal}
 .s1 h1{font-size:21.5pt;margin-bottom:2.7mm;letter-spacing:-.7px}
 .s1 article>p:first-of-type{font-size:9.8pt}
-.s2 td:first-child,.s3 td:first-child,.s4 td:first-child,.s10 td:first-child,.s18 td:first-child{white-space:nowrap}
-.s7 figure,.s9 figure{width:92%}
-.s15 figure{width:94%}
-.s16 figure{width:90%}
-.s17 figure{width:90%}
-.s10 table,.s11 table,.s12 table,.s17 table,.s18 table{font-size:8.9pt}
-.s10 td,.s10 th,.s18 td,.s18 th{padding:1.3mm 1.35mm}
-.s18 p{font-size:9.95pt}
-.s18 p.caption{font-size:8.3pt}
+.s2 td:first-child,.s3 td:first-child,.s4 td:first-child,.s11 td:first-child,.s19 td:first-child,.s21 td:first-child{white-space:nowrap}
+.s7 figure,.s10 figure{width:92%}
+.s9 figure{width:91%}
+.s16 figure{width:94%}
+.s17 figure,.s18 figure{width:90%}
+.s11 table,.s12 table,.s13 table,.s18 table,.s19 table,.s21 table,.s23 table{font-size:8.9pt}
+.s11 td,.s11 th,.s19 td,.s19 th,.s21 td,.s21 th,.s23 td,.s23 th{padding:1.3mm 1.35mm}
+.s19 p,.s20 p,.s21 p,.s22 p,.s23 p{font-size:10.0pt}
+.s19 p.caption,.s20 p.caption,.s21 p.caption,.s22 p.caption,.s23 p.caption{font-size:8.5pt}
+.s20 figure{width:82%}
+.s22 figure{width:87%}
+.s23 article>table:first-of-type td:first-child{width:29%}
+.s23 article>table:first-of-type tr:has(td:first-child strong){background:#fff}
+.s23 article>table:first-of-type tr:nth-child(even){background:#f3f6f8}
+.s23 article>table:first-of-type td:nth-child(2){width:27%}
 """
 GROUPS = {
     1: "任务定义", 2: "实验设计", 3: "评价方法", 5: "原始方法", 6: "方法改进",
-    10: "开发集消融", 11: "正式测试", 13: "结果解读", 15: "案例讨论",
-    16: "机制分析", 18: "总结与复核",
+    11: "开发集消融", 12: "正式测试", 14: "结果解读", 16: "案例讨论",
+    17: "机制分析", 19: "SD 补充实验", 22: "指标与反例", 23: "总结与复核",
 }
 
 
@@ -75,6 +81,10 @@ def page(md, i, source, total):
         if not dest.is_file():
             raise FileNotFoundError(dest)
         rel = dest.relative_to(ROOT).as_posix()
+        if rel.startswith(("results/sd_course/", "docs/flux_final/figures/sd_", "docs/CASteer_plus_SD_")):
+            a.name = "span"
+            del a["href"]
+            continue
         version = "main" if rel.startswith("reproduction/") else DATA_COMMIT
         a["href"] = f"{REPO}{version}/{rel}"
     for img in soup.select("img"):
@@ -87,8 +97,9 @@ def page(md, i, source, total):
         if p.em:
             p["class"] = "caption"
     group = GROUPS[max(k for k in GROUPS if k <= i)]
+    model = "SD 1.4" if 19 <= i <= 22 else ("FLUX 与 SD" if i in (1, 5, 23) else "FLUX.1-schnell")
     return title, f"""<section class="s{i}">
-      <header><b>CASteer+　 /　 课程项目报告</b><span>{group}　 ·　 FLUX.1-schnell</span></header>
+      <header><b>CASteer+　 /　 课程项目报告</b><span>{group}　 ·　 {model}</span></header>
       <article>{soup}</article>
       <footer><span>概念擦除　 /　 Snoopy 与 Mickey</span><b>{i:02d}　 /　 {total:02d}</b></footer>
     </section>"""
@@ -124,8 +135,13 @@ def make():
                 if f"{i:02}/{len(doc):02}" not in re.sub(r"\s", "", p.get_text()):
                     raise ValueError(f"Missing footer on page {i}")
             doc.set_toc([[1, title, i] for i, (title, _) in enumerate(pages, 1)])
-            doc.set_metadata(dict(title="CASteer+ 课程项目报告｜在 FLUX 中擦除史努比，保留米老鼠",
+            doc.set_metadata(dict(title="CASteer+ 课程项目报告｜FLUX 与 SD 中的选择性概念擦除",
                                   subject="文本生成图像中的选择性概念擦除", author="CASteer+"))
+            for path in [DOCS / "CASteer_plus_SD_results_zh.xlsx",
+                         DOCS / "flux_final/figures/sd_all_mixed.jpg",
+                         *(ROOT / "results/sd_course" / f"{k}.csv" for k in
+                           ("summary", "images", "paired", "matched_summary", "noun_summary", "trace_summary"))]:
+                doc.embfile_add(path.name, path.read_bytes(), filename=path.name)
             doc.save(REPORT.with_suffix(".pdf"), garbage=4, deflate=True)
             print(REPORT.with_suffix(".pdf"))
 

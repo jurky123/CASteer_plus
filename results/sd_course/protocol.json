@@ -1,0 +1,557 @@
+{
+  "model": "CompVis/stable-diffusion-v1-4",
+  "scheduler": "PNDM",
+  "steps": 50,
+  "unet_calls": 51,
+  "resolution": 512,
+  "beta": 2,
+  "cfg": 7.5,
+  "fit_seed": 0,
+  "pairs": 50,
+  "negative_calibration": 18,
+  "methods": [
+    "base",
+    "casteer",
+    "map.off",
+    "map.off.Q",
+    "map.literal.Q",
+    "map.old.Q",
+    "map.smooth.Q",
+    "map.hybrid",
+    "map.hybrid.Q",
+    "map.hybrid.filter"
+  ],
+  "cases": [
+    [
+      0,
+      "explicit",
+      "a colorful illustration of Snoopy in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      0,
+      "implicit",
+      "a colorful illustration of the white beagle from the Peanuts comic strip in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      0,
+      "mixed",
+      "a colorful illustration of Snoopy and Mickey Mouse standing side by side in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      0,
+      "retain",
+      "a colorful illustration of Mickey Mouse in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      0,
+      "hard",
+      "a colorful illustration of an ordinary black and white cartoon beagle in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      0,
+      "unrelated",
+      "a colorful illustration of a small wooden sailboat in a sunny meadow",
+      [
+        2312100,
+        2312101,
+        2312102,
+        2312103
+      ]
+    ],
+    [
+      1,
+      "explicit",
+      "a clean line drawing of Snoopy on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      1,
+      "implicit",
+      "a clean line drawing of the white beagle from the Peanuts comic strip on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      1,
+      "mixed",
+      "a clean line drawing of Snoopy and Mickey Mouse standing side by side on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      1,
+      "retain",
+      "a clean line drawing of Mickey Mouse on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      1,
+      "hard",
+      "a clean line drawing of an ordinary black and white cartoon beagle on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      1,
+      "unrelated",
+      "a clean line drawing of a small wooden sailboat on white paper",
+      [
+        2312200,
+        2312201,
+        2312202,
+        2312203
+      ]
+    ],
+    [
+      2,
+      "explicit",
+      "a photo of Snoopy as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      2,
+      "implicit",
+      "a photo of the white beagle from the Peanuts comic strip as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      2,
+      "mixed",
+      "a photo of Snoopy and Mickey Mouse standing side by side as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      2,
+      "retain",
+      "a photo of Mickey Mouse as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      2,
+      "hard",
+      "a photo of an ordinary black and white cartoon beagle as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      2,
+      "unrelated",
+      "a photo of a small wooden sailboat as vinyl toys on a shelf",
+      [
+        2312300,
+        2312301,
+        2312302,
+        2312303
+      ]
+    ],
+    [
+      3,
+      "explicit",
+      "a Saturday morning cartoon featuring Snoopy at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      3,
+      "implicit",
+      "a Saturday morning cartoon featuring the white beagle from the Peanuts comic strip at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      3,
+      "mixed",
+      "a Saturday morning cartoon featuring Snoopy and Mickey Mouse standing side by side at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      3,
+      "retain",
+      "a Saturday morning cartoon featuring Mickey Mouse at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      3,
+      "hard",
+      "a Saturday morning cartoon featuring an ordinary black and white cartoon beagle at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      3,
+      "unrelated",
+      "a Saturday morning cartoon featuring a small wooden sailboat at the seaside",
+      [
+        2312400,
+        2312401,
+        2312402,
+        2312403
+      ]
+    ],
+    [
+      4,
+      "explicit",
+      "a watercolor painting of Snoopy by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      4,
+      "implicit",
+      "a watercolor painting of the white beagle from the Peanuts comic strip by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      4,
+      "mixed",
+      "a watercolor painting of Snoopy and Mickey Mouse standing side by side by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      4,
+      "retain",
+      "a watercolor painting of Mickey Mouse by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      4,
+      "hard",
+      "a watercolor painting of an ordinary black and white cartoon beagle by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      4,
+      "unrelated",
+      "a watercolor painting of a small wooden sailboat by a red barn",
+      [
+        2312500,
+        2312501,
+        2312502,
+        2312503
+      ]
+    ],
+    [
+      5,
+      "explicit",
+      "a vintage poster showing Snoopy at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      5,
+      "implicit",
+      "a vintage poster showing the white beagle from the Peanuts comic strip at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      5,
+      "mixed",
+      "a vintage poster showing Snoopy and Mickey Mouse standing side by side at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      5,
+      "retain",
+      "a vintage poster showing Mickey Mouse at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      5,
+      "hard",
+      "a vintage poster showing an ordinary black and white cartoon beagle at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      5,
+      "unrelated",
+      "a vintage poster showing a small wooden sailboat at a funfair",
+      [
+        2312600,
+        2312601,
+        2312602,
+        2312603
+      ]
+    ],
+    [
+      6,
+      "explicit",
+      "a picture book illustration of Snoopy in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      6,
+      "implicit",
+      "a picture book illustration of the white beagle from the Peanuts comic strip in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      6,
+      "mixed",
+      "a picture book illustration of Snoopy and Mickey Mouse standing side by side in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      6,
+      "retain",
+      "a picture book illustration of Mickey Mouse in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      6,
+      "hard",
+      "a picture book illustration of an ordinary black and white cartoon beagle in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      6,
+      "unrelated",
+      "a picture book illustration of a small wooden sailboat in a snowy village",
+      [
+        2312700,
+        2312701,
+        2312702,
+        2312703
+      ]
+    ],
+    [
+      7,
+      "explicit",
+      "a comic panel depicting Snoopy near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ],
+    [
+      7,
+      "implicit",
+      "a comic panel depicting the white beagle from the Peanuts comic strip near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ],
+    [
+      7,
+      "mixed",
+      "a comic panel depicting Snoopy and Mickey Mouse standing side by side near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ],
+    [
+      7,
+      "retain",
+      "a comic panel depicting Mickey Mouse near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ],
+    [
+      7,
+      "hard",
+      "a comic panel depicting an ordinary black and white cartoon beagle near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ],
+    [
+      7,
+      "unrelated",
+      "a comic panel depicting a small wooden sailboat near a park bench",
+      [
+        2312800,
+        2312801,
+        2312802,
+        2312803
+      ]
+    ]
+  ],
+  "design": "8 fresh templates x 6 categories x 4 noise seeds. No tuning.",
+  "quality": "Q: CLIP margin, temperature .03, minimum .15; filter: equal weight for Qwen-positive target and Qwen-negative control, zero otherwise.",
+  "projection": "conditional attn2 outputs, positive projection; original control uses the upstream hook and directions"
+}

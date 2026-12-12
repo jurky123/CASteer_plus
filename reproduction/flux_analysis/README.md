@@ -1,4 +1,4 @@
-# FLUX 最终报告的补充分析
+# FLUX 主实验与 SD 补充分析
 
 [报告正文](../../docs/CASteer_plus_final_zh.md) · [PDF](../../docs/CASteer_plus_final_zh.pdf) · [复算表](../../docs/flux_final/data) · [图件](../../docs/flux_final/figures)
 
@@ -8,7 +8,7 @@
 
 [可编辑幻灯片](../../docs/CASteer_plus_slides_zh.pptx) · [投影 PDF](../../docs/CASteer_plus_slides_zh.pdf) · [带时长的讲稿](../../docs/CASteer_plus_speaker_zh.md)
 
-课程报告第 1–4 页介绍任务和指标，第 5–10 页说明原始 CASteer 与四项改进，第 11–15 页对照效果及失败案例，第 16–18 页分析误伤、门槛和证据边界。正式测试的身份判读使用 `docs/flux_final/data/full_counts.csv`。早期 `hybrid_full/summary.csv` 中的身份比例来自抽查，课程报告只使用该表的连续指标和原有 FID。
+课程报告第 1–4 页介绍任务和指标，第 5–10 页说明原始 CASteer 与三项改进，第 11–18 页展示 FLUX 消融、正式对照及失败分析，第 19–22 页对照 SD 原版并讨论指标反例，第 23 页总结证据边界。演示文稿包含 15 页主讲和 6 页备答。另见 [SD 脚本与复核说明](../sd_course/README.md)、[逐图对照](../../docs/CASteer_plus_SD_gallery_zh.html)和[结果表](../../docs/CASteer_plus_SD_results_zh.xlsx)。正式测试的身份判读使用 `docs/flux_final/data/full_counts.csv`。早期 `hybrid_full/summary.csv` 中的身份比例来自抽查，课程报告只使用该表的连续指标和原有 FID。
 
 在发布仓库或离线包根目录运行以下命令。第一条只需要 Python 3.10 或更高版本的标准库。它会通过原始标签确定分母，复算身份、犬类、图文分数和同卡耗时，核对文中关键结果，并检查相对链接、讲稿和 PowerPoint 备注。
 
@@ -23,9 +23,9 @@ python -m reproduction.flux_analysis.verify_course --pdf
 
 渲染正文还需要 Chrome 或 Chromium。建议安装 Noto Sans CJK SC 字体。PowerPoint 的标题、说明、表格和备注都能直接编辑，原始对照图和统计图以图片嵌入。讲稿与 PowerPoint 备注由 `course_slides.py` 同步生成。若直接编辑演示文件，请另存一份，避免脚本覆盖手工修改。
 
-离线包提供正文所用的图件和统计表，也包含重画开场与手算示例所用的原图。在解压目录设置 `export FLUX_RAW="$PWD/results/flux_ablation"` 后，可用下文的制图环境运行 `python -m reproduction.flux_analysis.course_figures`。重跑全部图像判读或重算 Inception 特征需要完整实验树与模型权重。
+离线包提供正文所用的图件和统计表，也包含重画开场与手算示例所用的原图。在解压目录设置 `export FLUX_RAW="$PWD/results/flux_ablation" SD_COURSE_RAW="$PWD/results/sd_course"` 后，可用下文的制图环境运行 `python -m reproduction.flux_analysis.course_figures`。重跑全部图像判读或重算 Inception 特征需要完整实验树与模型权重。
 
-用 `python -m reproduction.flux_analysis.package_course` 重建离线包。该命令使用解压目录内的图件与数据，或从 `FLUX_RAW` 读取回放矩阵与五张示例原图。
+用 `python -m reproduction.flux_analysis.package_course` 重建离线包。该命令优先使用解压目录内的图件与数据，缺失的原始样本和特征从 `FLUX_RAW` 与 `SD_COURSE_RAW` 指向的计算目录读取。SD 图件使用 `python -m reproduction.sd_course.figures` 重画。
 
 ## 实验机复算
 

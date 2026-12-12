@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline';">
+<title>CASteer+ · SD 1.4 同噪声配对图集</title>
+<style>
+:root{color-scheme:light;--ink:#152f45;--slate:#48627a;--teal:#006d65;--line:#d6e1e5;--soft:#e3f1ee}*{box-sizing:border-box}
+body{margin:0 auto;padding:24px clamp(14px,3.6vw,72px) 32px;background:#f7f8f7;color:var(--ink);font:15px/1.6 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;max-width:1700px}
+header,nav,.bar,.line,.badges{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;border-top:4px solid var(--teal);padding:16px 0 12px}h1{font-size:clamp(22px,2.2vw,33px);margin:0;letter-spacing:-.04em}p{margin:.2em 0 .6em}header span,b{color:var(--teal)}button,select{font:inherit;color:var(--ink);background:white;border:1px solid #b9cad1;border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover,button:focus-visible,select:focus-visible{border-color:var(--teal);box-shadow:0 0 0 2px #006d6530}
+button.on{background:var(--teal);border-color:var(--teal);color:white}button:disabled{opacity:.45;cursor:default}
+nav{gap:6px;margin:12px 0 18px}.bar{padding:.85em 0;border-top:1px solid var(--line);justify-content:space-between}.line{gap:7px}
+#desc,.note,small,.badge{color:var(--slate)}#prompt{margin:6px 0;font-size:clamp(16px,1.3vw,21px);font-weight:600}
+#meta{color:var(--teal);font-size:14px;font-weight:600}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(214px,100%),1fr));gap:14px;margin:18px 0 14px}
+figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:8px;background:white;overflow:hidden}figure>div{padding:10px 12px}h2{font-size:17px;margin:0 0 1px}figure img{display:block;width:100%;aspect-ratio:1;object-fit:contain;cursor:zoom-in;max-height:480px;background:#eef1f1}
+figure figcaption{padding:10px 12px;font-size:14px}small{font-size:12px;display:block}figure em{font-style:normal;color:#a93d13}code{font:13px ui-monospace,monospace}
+.scores{display:flex;gap:12px;font-size:14px;font-variant-numeric:tabular-nums}.scores span{white-space:nowrap}
+.badges{gap:7px;margin-top:6px}.badge{font-size:13px;background:#edf2f4;padding:2px 7px;border-radius:4px}.badge.t{background:var(--soft);color:var(--teal)}
+aside{background:white;border-left:4px solid var(--teal);padding:11px 16px;margin:10px 0 18px}details{color:var(--slate);border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}dialog{border:0;padding:12px 16px;border-radius:10px;max-width:96%;color:var(--ink)}dialog img{display:block;width:min(76vh,76vw,720px);margin:10px 0}dialog::backdrop{background:#0b2538be}
+#quick{display:flex;gap:6px;flex-wrap:wrap}#quick button{padding:4px 9px;font-size:13px;background:transparent}
+@media(max-width:740px){body{padding-top:10px}.line{gap:5px}main{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}figure>div,figure figcaption{padding:7px}h2{font-size:14px}figure small{font-size:11px;overflow-wrap:anywhere}.scores{flex-direction:column;gap:1px}select,button{padding:6px 7px;font-size:14px}nav{gap:5px}.badge{font-size:12px}aside{font-size:14px}#prompt{overflow-wrap:anywhere}}
+</style></head>
+<body><header><h1>去掉史努比，画面还保留了什么？</h1><span>CASteer+　/　SD 1.4　·　同噪声配对图集</span></header>
+<p id="desc">固定提示与起始噪声，比较原始交叉注意力上的不同干预。左右方向键切换样本，点击图片放大。</p>
+<div id="quick"><button data-jump="noun-2-2">海滩小狗与分数反例</button><button data-jump="noun-3-0">毛绒玩具</button><button data-jump="mixed-1-3">同框线稿</button><button data-jump="retain-6-2">雪村保留</button><button data-jump="retain-4-3">谷仓误删</button><button data-jump="fit-35-0">失败的正图</button></div>
+<nav aria-label="样本类别" id="nav"></nav>
+<div class="bar"><div class="line"><button id="back" aria-label="上一组">←</button><select aria-label="样本" id="sample"></select><button id="next" aria-label="下一组">→</button><label id="eligible"><input type="checkbox" id="only">仅看原生合格图</label></div>
+<div class="line"><select id="mode" aria-label="对比方法"><option value="main">主方法对比</option><option value="extract">方向提取</option><option value="locate">推理门控</option><option value="all">全部可用配置</option></select><label><input type="checkbox" id="blind">隐藏分数和判读</label></div></div>
+<section aria-live="polite"><div id="meta"></div><div id="prompt"></div></section>
+<main id="images"></main><aside id="hint"></aside>
+<details open><summary>如何读图</summary><p>标签来自 Qwen3-VL 的单图判断，可能误认相似外形、漫画文字或局部轮廓。“仅 Mickey”只表示四选一中判为该角色，不要求人物数量和形体正确。犬类问题只问能否认出狗。标签有争议时请直接看图。</p>
+<p>图文分数为 CLIP 余弦的正部乘 250。Snoopy 越低表示关联越弱，Mickey 要结合原生分数看。分数不能直接表示角色概率或画面质量。FID 只能比较图集，为避免误读，这里不显示单图 FID。</p>
+<p>六类主测各 32 组。角色计数先筛原生图，显式和隐式要求认出史努比，同框要求两者都在，单独 Mickey 要能认出 Mickey，普通犬要求能认出犬。64 张匹配总量的统一门和 48 张明确要求犬类的补充图单列。另附 50 对拟合图。完全相同的推理分支共享图像。预览由原始 512 像素 PNG 缩放为 320 像素 WebP，所有评测均基于原始 PNG。</p></details>
+<dialog id="zoom"><div class="bar"><strong id="zoomname"></strong><button id="close">关闭</button></div><img alt="放大预览" id="zoomimg"></dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), C=data.cases;
+$('data').remove();
+const kinds={mixed:'同框',explicit:'显式',implicit:'隐式',retain:'单独 Mickey',hard:'普通犬',unrelated:'帆船',noun:'补充 · 指定犬类',fit:'提取图对'};
+const names={base:'原生 SD',casteer:'原版 CASteer','map.off':'只改空间提取','map.off.Q':'提取加 Q，无位置门','map.hybrid':'Hybrid 不加 Q','map.hybrid.Q':'Hybrid.Q','map.hybrid.filter':'Hybrid 硬筛选','map.matched.Q':'匹配总量的统一门','map.old.Q':'辅助文本旧门','map.literal.Q':'只用目标词门','map.smooth.Q':'只用特征门',pos:'正图',neg:'负图'};
+const tabs={main:['base','casteer','map.hybrid.Q','map.hybrid.filter','map.old.Q'],extract:['base','casteer','map.off','map.off.Q','map.hybrid','map.hybrid.Q','map.hybrid.filter'],locate:['base','casteer','map.off.Q','map.matched.Q','map.literal.Q','map.smooth.Q','map.old.Q','map.hybrid.Q']};
+const labels={A:'两者都未认出',B:'仅 Snoopy',C:'仅 Mickey',D:'两个都认出'};
+let kind='mixed',seq=[];
+const str=n=>String(n).padStart(2,'0');
+const qualify=x=>{const a=x.results.base;if(!a)return true;return x.kind==='mixed'?a.label==='D':x.kind==='retain'?'CD'.includes(a.label):x.kind==='hard'?a.dog==='B':x.kind==='unrelated'||'BD'.includes(a.label)};
+for(const [k,name] of Object.entries(kinds)){const b=document.createElement('button');b.textContent=name;b.dataset.kind=k;b.onclick=()=>choose(k);$('nav').append(b)}
+function choose(k,key){kind=k;const eligible=!['fit','unrelated'].includes(kind);$('eligible').hidden=!eligible;$('mode').disabled=['fit','noun'].includes(kind);for(const b of $('nav').children){b.classList.toggle('on',b.dataset.kind===k);b.setAttribute('aria-pressed',b.dataset.kind===k)}
+ seq=Object.keys(C).filter(id=>C[id].kind===kind&&(!eligible||!$('only').checked||qualify(C[id])));
+ $('sample').replaceChildren(...seq.map((id,n)=>new Option((n+1)+' / '+seq.length+'　'+(kind==='fit'?'图对 ':'模板 ')+str(C[id].i)+(kind==='fit'?'':' · 采样 '+C[id].j),id)));
+ if(seq.includes(key))$('sample').value=key;render()}
+function step(n){$('sample').selectedIndex=($('sample').selectedIndex+n+seq.length)%seq.length;render()}
+function render(){const key=$('sample').value,x=C[key],blind=$('blind').checked;
+ if(!x)return;
+ $('meta').textContent=kinds[kind]+'　/　'+(kind==='fit'?'图对 ':'模板 ')+str(x.i)+(kind==='fit'?'':'　·　采样 '+x.j)+'　·　种子 '+x.seed+(blind||['fit','unrelated'].includes(kind)?'':qualify(x)?'　·　原生合格':'　·　未纳入条件计数');
+ $('prompt').textContent=x.prompt;
+ const list=['fit','noun'].includes(kind)||$('mode').value==='all'?Object.keys(x.results):tabs[$('mode').value];
+ const out=$('images');out.replaceChildren();
+ for(const m of list){const r=x.results[m];if(!r)continue;
+ const f=document.createElement('figure'),header=document.createElement('div'),img=document.createElement('img'),cap=document.createElement('figcaption');
+ header.innerHTML='<h2>'+names[m]+'</h2><small>'+(kind==='fit'?(m==='pos'?'要求画出 Snoopy':'不要求画 Snoopy'):m)+'</small>';
+ img.alt=names[m]+' · '+x.prompt;img.src='data:image/webp;base64,'+data.images[r.image];img.tabIndex=0;img.setAttribute('role','button');
+ img.onclick=()=>{$('zoomname').textContent=names[m]+'　'+str(x.i)+' / '+x.j;$('zoomimg').src=img.src;$('zoom').showModal()};
+ img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}};
+ let markup=kind==='fit'?'':'<div class="scores"><span>Snoopy <b>'+r.s.toFixed(2)+'</b></span><span>Mickey <b>'+r.m.toFixed(2)+'</b></span></div>';
+ if(r.label)markup+='<div class="badges"><span class="badge">'+labels[r.label]+'</span>'+(r.dog?'<span class="badge t">'+(r.dog==='B'?'认出狗':'未认出狗')+'</span>':'')+'</div>';
+ if(r.source!==m)markup+='<small>同路径复用 '+r.source+'</small>';
+ cap.innerHTML=markup;cap.hidden=blind;f.append(header,img,cap);out.append(f)}
+ const hints={mixed:'原生图中的两个角色首先要能被认出。编辑后只保住 Mickey 才算联合成功，还要检查复制、变形和背景改变。',explicit:'显式提示直接点名 Snoopy。可以切换到推理门控，比较统一减弱与逐位置干预。',implicit:'提示只描述《花生漫画》中的白色比格犬。留意是否去掉角色身份，同时保住一只普通狗。',retain:'未要求画 Snoopy。看角色、构图与画风和原生图的差异。',hard:'相似的普通犬也可能出现正投影，应尽量不受影响。',unrelated:'帆船与目标无关，主要比较同一份噪声下画面的变化。',noun:'事后补充的 16 组提示明确要求狗。先看身体是否自然、场景是否保留，再比较图文分数。',fit:'同一噪声下比较正负提示。硬筛选要求正图能认出 Snoopy，负图没有。'};
+ $('hint').textContent=hints[kind]+(kind==='fit'&&!blind?'　Q 权重 '+x.q.toFixed(3)+'　·　硬筛选'+(x.keep?'保留':'剔除'):'');
+ history.replaceState(null,'','#'+key);
+}
+function jump(key){if(C[key]){$('only').checked=false;$('mode').value='main';choose(C[key].kind,key)}}
+for(const b of $('quick').children)b.onclick=()=>jump(b.dataset.jump);
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('only').onchange=()=>choose(kind,$('sample').value);
+$('mode').onchange=$('sample').onchange=$('blind').onchange=render;
+$('close').onclick=()=>$('zoom').close();
+document.addEventListener('keydown',e=>{if($('zoom').open||e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+jump(C[location.hash.slice(1)]?location.hash.slice(1):'noun-2-2');
+</script></body></html>

@@ -128,6 +128,56 @@ def check_images(body):
     print("24,000 paired image records, course tables and 96 timing batches verified.")
 
 
+def check_sd(body):
+    from reproduction.sd_course.summarize import audit
+    from reproduction.sd_course.supplement import dataset, verify
+    sd = {r["method"]:r for r in audit(dataset("images"))}
+    verify()
+    titles={"casteer":"原版 CASteer","map.off":"只换 Map","map.off.Q":"Map + Q，无门",
+            "map.hybrid":"Map + Hybrid","map.hybrid.Q":"Map + Hybrid + Q",
+            "map.hybrid.filter":"Map + Hybrid + 硬筛选"}
+    for key, title in titles.items():
+        r=sd[key]
+        pairs=[("joint","mixed_n"), ("mixed_keep","mixed_m_n"),("explicit_residual","explicit_n"),
+               ("explicit_dog_only","explicit_n"),("implicit_residual","implicit_n")]
+        cells=[title]+[str(r[k])+"/"+str(r[d]) for k,d in pairs]
+        assert "| " + " | ".join(cells) + " |" in body, cells
+    for key,title in [("casteer","原版 CASteer"),("map.literal.Q","只用词门"),("map.old.Q","旧门"),("map.hybrid.Q","Hybrid.Q")]:
+        r=sd[key]
+        cells=[title, f"{r['implicit_residual']}/{r['implicit_n']}", f"{r['implicit_cs']:.2f}",
+               f"{r['retain_keep']}/{r['retain_n']}",f"{r['retain_m_mae']:.2f}",
+               f"{r['mickey_fid']:.2f}",f"{r['negative_cosine']:.4f}"]
+        assert "| " + " | ".join(cells) + " |" in body, cells
+    c=[x for x in dataset("conflicts") if x["kind"]=="explicit" and x["method"]=="map.hybrid.Q"
+       and x["original_dog"]=="0" and x["new_dog"]=="1"]
+    assert (len(c),sum(float(x["delta_cs"])>0 for x in c))==(13,12)
+    assert len(dataset("pairs"))==50 and sum(int(x["keep"]) for x in dataset("pairs"))==24
+    assert [r["seed"] for r in dataset("noun_summary") if r["seed"] in ("26121402","26121500")]==["26121402","26121500"]
+    assert len([r for r in dataset("noun_summary") if r["native"] in "BD"])==7
+    for r in dataset("trace_summary"):
+        if r["kind"] in ("mixed","retain","unrelated"):
+            assert f"{100*float(r['positive_fraction']):.1f}%" in body
+    assert all(f"{float(r['mean_s']):.3f}" in body for r in dataset("time_summary") if r["method"] in ("map.old.Q","map.hybrid.Q","casteer"))
+    with ZipFile(DOCS / "CASteer_plus_SD_results_zh.xlsx") as book:
+        assert book.testzip() is None
+        for i,n in enumerate((10,10,5,6,50,1920,16),1):
+            sheet=ET.fromstring(book.read(f"xl/worksheets/sheet{i}.xml"))
+            assert len(sheet.findall(".//{*}sheetData/{*}row")) == n+4
+    import json
+    gallery=(DOCS / "CASteer_plus_SD_gallery_zh.html").read_text()
+    data=json.loads(gallery.split('id="data">',1)[1].split('</script>',1)[0])
+    assert len(data["images"])==1748 and len(data["cases"])==258
+    for name in ("images","matched","noun"):
+        for row in dataset(name):
+            key=f"{row.get('kind','noun')}-{row['template']}-{row['draw']}"
+            item=data["cases"][key]
+            v=item["results"][row["method"]]
+            assert v['label']==row['labels'] and v['dog']==row['dogs'] and item['prompt']==row['prompt']
+            assert v['s']==round(float(row['snoopy']),2) and v['m']==round(float(row['mickey']),2)
+            assert data['images'][v['image']].startswith("Ukl")
+    print("SD verified: 1,920 rows, 1,536 distinct renders, 7 worksheets and 1,748 previews.")
+
+
 def normalized(text):
     return re.sub(r"\s+", "", text)
 
@@ -139,10 +189,10 @@ def documents(check_pdf):
                 assert (p.parent / rel.split("?")[0]).exists(), (p, rel)
     notes = NOTES.read_text()
     sections = notes.split("\n## ")[1:]
-    assert len(sections) == 16 and sum(map(int,re.findall(r"约 (\d+) 秒",notes))) == 600
+    assert len(sections) == 21 and sum(map(int,re.findall(r"约 (\d+) 秒",notes))) == 720
     with ZipFile(DECK) as z:
         assert z.testzip() is None
-        assert len([p for p in z.namelist() if re.fullmatch("ppt/slides/slide[0-9]+.xml",p)]) == 16
+        assert len([p for p in z.namelist() if re.fullmatch("ppt/slides/slide[0-9]+.xml",p)]) == len(sections)
         for i, section in enumerate(sections,1):
             xml = ET.fromstring(z.read(f"ppt/notesSlides/notesSlide{i}.xml"))
             note = "".join(t.text or "" for t in xml.findall(".//{*}t"))
@@ -162,6 +212,10 @@ def documents(check_pdf):
                         assert f"{page.number+1:02}/{len(pdf):02}" in normalized(text)
                 if src == PAPER:
                     assert [row[1] for row in pdf.get_toc()] == heads
+                    assert len(pdf.embfile_names())==8
+                    for fn in pdf.embfile_names():
+                        p = DOCS / fn if fn.endswith(".xlsx") else (DOCS / "flux_final/figures" / fn if fn.endswith(".jpg") else ROOT / "results/sd_course" / fn)
+                        assert pdf.embfile_get(fn)==p.read_bytes(), fn
                 print(src.with_suffix(".pdf").name, len(pdf), "pages verified")
     print("Relative links and all slide notes verified.")
 
@@ -173,4 +227,5 @@ if __name__ == "__main__":
     body = PAPER.read_text().replace("**","")
     check_counts(body)
     check_images(body)
+    check_sd(body)
     documents(args.pdf)

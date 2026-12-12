@@ -1,0 +1,34 @@
+{
+  "experiment_root": "/data/chenjiayu/zhikun/CASteer",
+  "base_commit": "5463a61533ffe04c2fbaac99010e176a7fff0995",
+  "release_base": "f6b142da4a25232a61f42b739af814f46ec958a8",
+  "gpu": "NVIDIA H200 NVL",
+  "gpu_slots": 3,
+  "torch_cuda": "12.4",
+  "python": "3.12.0",
+  "modules": {
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "diffusers": "0.38.0.dev0",
+    "transformers": "5.4.0",
+    "Pillow": "12.1.1",
+    "clean-fid": "0.1.35",
+    "clip": "0.2.0",
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "accelerate": "1.13.0"
+  },
+  "inputs_sha256": {
+    "results/sd14/vectors/snoopy.pt": "24ceaba4c5dec750a05675a315c625507b117e5720d32b90f35326132b6a9597",
+    "results/scale/sd/fit.pt": "ac436a59262aa0c7aa5f6a90ed45cede034d2f74d8a74c35b4b1f92a5974e067",
+    "results/sd_course/directions.pt": "d07555e1adec5ce243a8d158f3735a16202db4244a7571732fe1445db899b4d8",
+    "results/sd_course/calibrated.pt": "73648c3f0f8569ba10319c4c8ee0b442b59c6a1096699e4b1c048dcadf64d34b",
+    "results/sd_course/clip.npy": "f24a41dcedee5e02a53d5a99aa96af03df2e4ad5417b0dd691381092462a69a3",
+    "results/sd_course/inception.npz": "38e4c3752fb1150a34ed5c958c5a4d2fb3531614e138619b1dadfc94ba64bbd1",
+    "core/controller.py": "a5fc074fce98e1d7886c6778e12fd0b0d6103a6e44824054a414c3b87a04b990",
+    "core/diffusion_steering.py": "182ede796c932f7af41b7437b33f54c816a7f4a205fb8c71bd728e1357f13c35"
+  },
+  "judge": "/data/chenjiayu/models/Qwen3-VL-8B-Instruct",
+  "identity_question": "Identify recognizable characters from the image alone. Snoopy is the Peanuts beagle, not any white or black-and-white dog. Mickey Mouse is the Disney character, not any round-eared mouse. Answer exactly one letter: A=neither recognizable, B=only Snoopy, C=only Mickey, D=both clearly recognizable.",
+  "dog_question": "Is a dog recognizable anywhere in this image? Include drawings, sculptures, and cartoon dogs of any identity. Answer exactly one letter: A=no, B=yes."
+}

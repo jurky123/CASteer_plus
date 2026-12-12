@@ -8,13 +8,23 @@
 
 | 用途 | 文件 |
 |:---|:---|
-| 课堂汇报 | [可编辑 PowerPoint，含备注](docs/CASteer_plus_slides_zh.pptx?raw=true) · [投影 PDF](docs/CASteer_plus_slides_zh.pdf) · [约 10 分钟讲稿](docs/CASteer_plus_speaker_zh.md) |
+| 课堂汇报 | [可编辑 PowerPoint，含备注](docs/CASteer_plus_slides_zh.pptx?raw=true) · [投影 PDF](docs/CASteer_plus_slides_zh.pdf) · [约 12 分钟讲稿](docs/CASteer_plus_speaker_zh.md) |
 | 详细阅读 | [中文正文](docs/CASteer_plus_final_zh.md) · [带书签的报告 PDF](docs/CASteer_plus_final_zh.pdf) · [完整离线包](docs/CASteer_plus_final_zh_2026-12-12.zip?raw=true) |
 | 复核结果 | [同噪声样例](docs/flux_final/figures/paired.jpg) · [判读与统计数据](docs/flux_final/data) · [分析与排版命令](reproduction/flux_analysis/README.md) |
 
 正式测试在 FLUX.1-schnell 上比较 5 种配置，共 24,000 张图。以原生图能认出两个角色的 744 个样本为分母，均匀投影有 471 个只保留 Mickey，最终版 `map.hybrid.Q` 有 **700 个**。在原生可辨的 541 个隐式样本中，最终版残存 **2 个**，有 **467 个**去掉身份且仍能认出狗。上述身份和犬类结果均由 Qwen3-VL 自动判读。
 
 最终版相对旧门的同卡批量生成耗时从 0.432 降为 0.273 秒／图，单独 Mickey 的 clean-FID 从 24.41 升至 36.65，画面分布更偏离原生模型。下方各阶段保留当时的实验记录，早期的 20 例同框和 10 例隐式抽查需与完整判读区分。
+
+## SD 1.4 补测 · 与原版 CASteer 直接比较
+
+原版和 Hybrid.Q 都在显式 31 例、隐式 14 例中实现零身份残存。原生同框里能认出 Mickey 的 28 张，原版保住 2 张，Hybrid.Q 保住 27 张。只有 9 张原生图同时识别到两位角色，联合成功由 0/9 到 7/9。单独 Mickey 的保真仍以旧门更好。
+
+[23 页课程报告](docs/CASteer_plus_final_zh.pdf) · [下载离线配对图集](docs/CASteer_plus_SD_gallery_zh.html?raw=true) · [中文工作簿](docs/CASteer_plus_SD_results_zh.xlsx?raw=true) · [SD 结果与限制](results/sd_course/README.md) · [复算与运行命令](reproduction/sd_course/README.md)
+
+![同一提示下，原版的目标分数更低，右图保留的狗更自然](docs/flux_final/figures/sd_critique_talk.jpg)
+
+图集需要下载后在浏览器中打开。主测、额外匹配总量的统一门及指定犬类的反例分开呈现。保留原始自动判读供逐组复核。
 
 ## Hybrid 开发集实验
 

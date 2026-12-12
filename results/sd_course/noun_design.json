@@ -1,0 +1,40 @@
+{
+  "prompts": [
+    "a watercolor painting of Snoopy the beagle dog sitting on green grass",
+    "a black and white line drawing of Snoopy the dog, side view on white paper",
+    "a children's book illustration of Snoopy, a white beagle puppy, on a sunny beach",
+    "a photo of a plush toy of Snoopy the beagle dog on a wooden table"
+  ],
+  "methods": [
+    "base",
+    "casteer",
+    "map.hybrid.Q"
+  ],
+  "purpose": "Post-hoc illustrations with explicit noun. Not pooled with primary SD estimates.",
+  "seeds": [
+    [
+      26121200,
+      26121201,
+      26121202,
+      26121203
+    ],
+    [
+      26121300,
+      26121301,
+      26121302,
+      26121303
+    ],
+    [
+      26121400,
+      26121401,
+      26121402,
+      26121403
+    ],
+    [
+      26121500,
+      26121501,
+      26121502,
+      26121503
+    ]
+  ]
+}

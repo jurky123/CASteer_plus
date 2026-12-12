@@ -1,0 +1,11 @@
+{
+  "method": "map.matched.Q",
+  "kinds": [
+    "explicit",
+    "mixed"
+  ],
+  "templates": 8,
+  "seeds_per_prompt": 4,
+  "reason": "Post-hoc diagnostic only, after viewing first samples. Same Map + Q; replace per-token gates by projection-weighted mean.",
+  "control": "Per sample at each current step/layer, gbar=sum(g*p)/sum(p), p=max(x dot u,0). Equal sum of token edit norms before casting at this state, not equal trajectories."
+}
